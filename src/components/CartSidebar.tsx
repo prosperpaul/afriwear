@@ -1,6 +1,7 @@
 import { X, Plus, Minus, Trash2 } from 'lucide-react';
 import { useAppDispatch, useAppSelector } from '../store/hooks';
 import { updateQuantity, removeFromCart } from '../store/cartSlice';
+import { handleImageError } from '../utils/placeholder';
 
 interface CartSidebarProps {
   onClose: () => void;
@@ -29,7 +30,12 @@ export default function CartSidebar({ onClose }: CartSidebarProps) {
             <div className="space-y-4">
               {cart.map((item) => (
                 <div key={item.id} className="flex gap-4 border-b pb-4">
-                  <img src={item.image} alt={item.name} className="w-20 h-20 object-cover rounded" />
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    onError={(e) => handleImageError(e, item.name)}
+                    className="w-20 h-20 object-cover rounded"
+                  />
                   <div className="flex-1">
                     <h3 className="font-semibold">{item.name}</h3>
                     <p className="text-sm text-gray-600">${item.price}</p>

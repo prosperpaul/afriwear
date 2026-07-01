@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import type { Product } from './types/product';
-import { sampleProducts, countries, categories } from './data/products';
+import { sampleProducts, countries, categories, priceRanges } from './data/products';
 import Header from './components/Header';
+import Hero from './components/Hero';
 import Filters from './components/Filters';
 import ProductGrid from './components/ProductGrid';
 import ProductModal from './components/ProductModal';
@@ -14,6 +15,7 @@ function App() {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCountry, setSelectedCountry] = useState('All');
   const [selectedCategory, setSelectedCategory] = useState('All');
+  const [selectedPriceRange, setSelectedPriceRange] = useState(priceRanges[0].label);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const filteredProducts = sampleProducts.filter((product) => {
@@ -22,7 +24,9 @@ function App() {
       product.country.toLowerCase().includes(searchTerm.toLowerCase());
     const matchesCountry = selectedCountry === 'All' || product.country === selectedCountry;
     const matchesCategory = selectedCategory === 'All' || product.category === selectedCategory;
-    return matchesSearch && matchesCountry && matchesCategory;
+    const priceRange = priceRanges.find((range) => range.label === selectedPriceRange);
+    const matchesPrice = priceRange ? priceRange.test(product.price) : true;
+    return matchesSearch && matchesCountry && matchesCategory && matchesPrice;
   });
 
   return (
@@ -33,7 +37,13 @@ function App() {
         onToggleMenu={() => setMobileMenuOpen(!mobileMenuOpen)}
       />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <Hero
+        onShopNow={() =>
+          document.getElementById('catalogue')?.scrollIntoView({ behavior: 'smooth' })
+        }
+      />
+
+      <div id="catalogue" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <Filters
           searchTerm={searchTerm}
           onSearchChange={setSearchTerm}
@@ -41,8 +51,11 @@ function App() {
           onCountryChange={setSelectedCountry}
           selectedCategory={selectedCategory}
           onCategoryChange={setSelectedCategory}
+          selectedPriceRange={selectedPriceRange}
+          onPriceRangeChange={setSelectedPriceRange}
           countries={countries}
           categories={categories}
+          priceRangeLabels={priceRanges.map((range) => range.label)}
           mobileMenuOpen={mobileMenuOpen}
         />
 

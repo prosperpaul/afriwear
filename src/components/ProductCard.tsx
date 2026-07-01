@@ -1,6 +1,7 @@
 import type { Product } from '../types/product';
 import { useAppDispatch } from '../store/hooks';
 import { addToCart } from '../store/cartSlice';
+import { handleImageError } from '../utils/placeholder';
 
 interface ProductCardProps {
   product: Product;
@@ -15,7 +16,12 @@ export default function ProductCard({ product, onSelect }: ProductCardProps) {
       className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer"
       onClick={() => onSelect(product)}
     >
-      <img src={product.image} alt={product.name} className="w-full h-64 object-cover" />
+      <img
+        src={product.image}
+        alt={product.name}
+        onError={(e) => handleImageError(e, product.name)}
+        className="w-full h-64 object-cover"
+      />
       <div className="p-4">
         <div className="flex justify-between items-start mb-2">
           <h3 className="text-lg font-semibold text-gray-800">{product.name}</h3>

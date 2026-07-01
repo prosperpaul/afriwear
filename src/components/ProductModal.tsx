@@ -2,6 +2,7 @@ import { X } from 'lucide-react';
 import type { Product } from '../types/product';
 import { useAppDispatch } from '../store/hooks';
 import { addToCart } from '../store/cartSlice';
+import { handleImageError } from '../utils/placeholder';
 
 interface ProductModalProps {
   product: Product;
@@ -24,6 +25,7 @@ export default function ProductModal({ product, onClose }: ProductModalProps) {
           <img
             src={product.image}
             alt={product.name}
+            onError={(e) => handleImageError(e, product.name)}
             className="w-full h-96 object-cover rounded-lg mb-4"
           />
           <div className="space-y-4">

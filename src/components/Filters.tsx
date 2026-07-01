@@ -7,8 +7,11 @@ interface FiltersProps {
   onCountryChange: (value: string) => void;
   selectedCategory: string;
   onCategoryChange: (value: string) => void;
+  selectedPriceRange: string;
+  onPriceRangeChange: (value: string) => void;
   countries: string[];
   categories: string[];
+  priceRangeLabels: string[];
   mobileMenuOpen: boolean;
 }
 
@@ -19,8 +22,11 @@ export default function Filters({
   onCountryChange,
   selectedCategory,
   onCategoryChange,
+  selectedPriceRange,
+  onPriceRangeChange,
   countries,
   categories,
+  priceRangeLabels,
   mobileMenuOpen,
 }: FiltersProps) {
   return (
@@ -60,6 +66,18 @@ export default function Filters({
           {categories.map((category) => (
             <option key={category} value={category}>
               {category}
+            </option>
+          ))}
+        </select>
+
+        <select
+          value={selectedPriceRange}
+          onChange={(e) => onPriceRangeChange(e.target.value)}
+          className="w-full md:w-auto px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500"
+        >
+          {priceRangeLabels.map((label) => (
+            <option key={label} value={label}>
+              {label}
             </option>
           ))}
         </select>
