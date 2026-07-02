@@ -1,3 +1,4 @@
+import { Plus } from 'lucide-react';
 import type { Product } from '../types/product';
 import { useAppDispatch } from '../store/hooks';
 import { addToCart } from '../store/cartSlice';
@@ -13,31 +14,39 @@ export default function ProductCard({ product, onSelect }: ProductCardProps) {
 
   return (
     <div
-      className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer"
+      className="group bg-white rounded-2xl shadow-sm ring-1 ring-espresso/5 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col"
       onClick={() => onSelect(product)}
     >
-      <img
-        src={product.image}
-        alt={product.name}
-        onError={(e) => handleImageError(e, product.name)}
-        className="w-full h-64 object-cover"
-      />
-      <div className="p-4">
-        <div className="flex justify-between items-start mb-2">
-          <h3 className="text-lg font-semibold text-gray-800">{product.name}</h3>
-          <span className="text-orange-600 font-bold">${product.price}</span>
+      <div className="relative overflow-hidden">
+        <img
+          src={product.image}
+          alt={product.name}
+          onError={(e) => handleImageError(e, product.name)}
+          className="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500"
+        />
+        <span className="absolute top-3 left-3 bg-espresso/85 text-sand-light text-xs font-medium px-3 py-1 rounded-full backdrop-blur-sm">
+          {product.country}
+        </span>
+      </div>
+
+      <div className="p-5 flex flex-col flex-1">
+        <div className="flex justify-between items-start gap-3 mb-1">
+          <h3 className="font-display text-lg font-bold text-espresso leading-snug">
+            {product.name}
+          </h3>
+          <span className="text-terracotta font-bold text-lg whitespace-nowrap">
+            ${product.price}
+          </span>
         </div>
-        <p className="text-sm text-gray-600 mb-3">
-          {product.country} • {product.category}
-        </p>
+        <p className="text-sm text-espresso/60 mb-4">{product.category}</p>
         <button
           onClick={(e) => {
             e.stopPropagation();
             dispatch(addToCart(product));
           }}
-          className="w-full bg-orange-600 text-white py-2 rounded-lg hover:bg-orange-700 transition"
+          className="mt-auto w-full flex items-center justify-center gap-2 bg-espresso text-sand-light py-2.5 rounded-full font-medium hover:bg-terracotta transition-colors"
         >
-          Add to Cart
+          <Plus size={16} /> Add to Cart
         </button>
       </div>
     </div>
