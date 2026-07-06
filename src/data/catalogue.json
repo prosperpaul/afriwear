@@ -1,0 +1,181 @@
+[
+  { "name": "Karakou", "country": "Algeria", "category": "Women", "price": 140, "description": "Algiers velvet jacket and skirt with gold fetla embroidery." },
+  { "name": "Burnous", "country": "Algeria", "category": "Men", "price": 120, "description": "Hooded woollen cloak worn by Algerian men for ceremony." },
+  { "name": "Haik", "country": "Algeria", "category": "Women", "price": 90, "description": "Traditional white body wrap draped over the shoulders." },
+  { "name": "Djellaba", "country": "Algeria", "category": "Unisex", "price": 85, "description": "Long loose-fitting robe with a pointed hood." },
+
+  { "name": "Samakaka Ensemble", "country": "Angola", "category": "Unisex", "price": 80, "description": "Outfit in Angola's iconic red, black and white Samakaka print." },
+  { "name": "Angolan Wax Dress", "country": "Angola", "category": "Women", "price": 70, "description": "Fitted dress in vibrant African wax print with a headwrap." },
+
+  { "name": "Grand Boubou", "country": "Benin", "category": "Unisex", "price": 95, "description": "Flowing three-piece robe worn across the Beninese south." },
+  { "name": "Ankara Ensemble", "country": "Benin", "category": "Women", "price": 75, "description": "Tailored wax-print top and wrapper with headtie." },
+
+  { "name": "Leteisi Dress", "country": "Botswana", "category": "Women", "price": 85, "description": "German-print (shweshwe) dress, a national favourite in Botswana." },
+  { "name": "Makgabe Beaded Skirt", "country": "Botswana", "category": "Women", "price": 60, "description": "Traditional beaded and leather skirt worn for celebrations." },
+
+  { "name": "Faso Dan Fani", "country": "Burkina Faso", "category": "Unisex", "price": 90, "description": "Handwoven cotton cloth outfit, a symbol of Burkinabè pride." },
+  { "name": "Grand Boubou", "country": "Burkina Faso", "category": "Men", "price": 95, "description": "Wide embroidered ceremonial robe over matching trousers." },
+
+  { "name": "Umushanana", "country": "Burundi", "category": "Women", "price": 70, "description": "Draped wrap and sash worn over one shoulder for ceremonies." },
+  { "name": "Imvutano", "country": "Burundi", "category": "Women", "price": 65, "description": "Elegant floor-length draped cloth in bright colours." },
+
+  { "name": "Pano di Terra", "country": "Cabo Verde", "category": "Unisex", "price": 75, "description": "Handwoven strip-cloth wrap central to Cape Verdean heritage." },
+
+  { "name": "Toghu", "country": "Cameroon", "category": "Unisex", "price": 160, "description": "Royal black velvet robe with dense colourful embroidery." },
+  { "name": "Kaba Ngondo", "country": "Cameroon", "category": "Women", "price": 80, "description": "Loose flowing gown popular among coastal Cameroonian women." },
+  { "name": "Gandoura", "country": "Cameroon", "category": "Men", "price": 85, "description": "Embroidered tunic robe worn in northern Cameroon." },
+
+  { "name": "Wax Wrapper Dress", "country": "Central African Republic", "category": "Women", "price": 65, "description": "Bright wax-print blouse and wrapper set." },
+  { "name": "Grand Boubou", "country": "Central African Republic", "category": "Men", "price": 90, "description": "Flowing embroidered men's ceremonial robe." },
+
+  { "name": "Chadian Boubou", "country": "Chad", "category": "Men", "price": 85, "description": "Wide embroidered robe worn over loose trousers." },
+  { "name": "Toub", "country": "Chad", "category": "Women", "price": 70, "description": "Long draped body wrap in flowing fabric." },
+
+  { "name": "Shiromani", "country": "Comoros", "category": "Women", "price": 70, "description": "Large printed wrap worn over the head and body." },
+  { "name": "Kandu", "country": "Comoros", "category": "Men", "price": 65, "description": "White ankle-length robe worn with an embroidered cap." },
+
+  { "name": "Liputa", "country": "Republic of the Congo", "category": "Women", "price": 70, "description": "Wax-print blouse and wrapper, a Congolese staple." },
+  { "name": "Raffia Cloth Wrap", "country": "Republic of the Congo", "category": "Unisex", "price": 95, "description": "Woven raffia-fibre cloth with geometric motifs." },
+
+  { "name": "Kuba Cloth Ensemble", "country": "DR Congo", "category": "Unisex", "price": 130, "description": "Outfit featuring the famed Kuba raffia embroidery." },
+  { "name": "Liputa", "country": "DR Congo", "category": "Women", "price": 70, "description": "Colourful wax-print two-piece with headwrap." },
+  { "name": "Libaya", "country": "DR Congo", "category": "Women", "price": 60, "description": "Loose matching blouse and wrapper for everyday wear." },
+
+  { "name": "Baoulé Cloth", "country": "Côte d'Ivoire", "category": "Unisex", "price": 100, "description": "Handwoven Baoulé strip-cloth in bold patterns." },
+  { "name": "Grand Boubou", "country": "Côte d'Ivoire", "category": "Men", "price": 95, "description": "Embroidered flowing robe for ceremonies." },
+  { "name": "Kita Cloth Wrap", "country": "Côte d'Ivoire", "category": "Unisex", "price": 90, "description": "Prestige woven cloth similar to Ghanaian kente." },
+
+  { "name": "Dirac", "country": "Djibouti", "category": "Women", "price": 75, "description": "Long, light, flowing dress worn over a full-length slip." },
+  { "name": "Macawiis", "country": "Djibouti", "category": "Men", "price": 55, "description": "Sarong-style wrap worn around the waist." },
+
+  { "name": "Galabeya", "country": "Egypt", "category": "Men", "price": 65, "description": "Ankle-length Egyptian robe with long sleeves." },
+  { "name": "Baladi Dress", "country": "Egypt", "category": "Women", "price": 85, "description": "Traditional folk dress often used for the raqs baladi dance." },
+  { "name": "Assiut Shawl", "country": "Egypt", "category": "Women", "price": 90, "description": "Sheer shawl embellished with hammered metal thread." },
+
+  { "name": "Guinea Wax Dress", "country": "Equatorial Guinea", "category": "Women", "price": 65, "description": "Vibrant wax-print dress with a matching headtie." },
+  { "name": "Grand Boubou", "country": "Equatorial Guinea", "category": "Men", "price": 90, "description": "Loose embroidered robe for formal occasions." },
+
+  { "name": "Zuria", "country": "Eritrea", "category": "Women", "price": 110, "description": "White cotton dress with colourful woven trim." },
+  { "name": "Netsela", "country": "Eritrea", "category": "Unisex", "price": 60, "description": "Handwoven white cotton shawl with patterned border." },
+
+  { "name": "Emahiya", "country": "Eswatini", "category": "Unisex", "price": 80, "description": "Traditional printed cloth wrapped and worn for ceremonies." },
+  { "name": "Sidvwashi Dress", "country": "Eswatini", "category": "Women", "price": 70, "description": "Bright printed dress worn at Swazi cultural events." },
+
+  { "name": "Habesha Kemis", "country": "Ethiopia", "category": "Women", "price": 110, "description": "Elegant white dress with a woven tibeb border." },
+  { "name": "Netela", "country": "Ethiopia", "category": "Unisex", "price": 55, "description": "Handwoven cotton shawl draped over the shoulders." },
+  { "name": "Gabi", "country": "Ethiopia", "category": "Men", "price": 75, "description": "Thick handwoven cotton wrap worn like a toga." },
+
+  { "name": "Gabonese Wax Ensemble", "country": "Gabon", "category": "Women", "price": 70, "description": "Wax-print top and wrapper in bright hues." },
+  { "name": "Raffia Skirt", "country": "Gabon", "category": "Unisex", "price": 65, "description": "Woven raffia skirt used in traditional dance." },
+
+  { "name": "Grand Boubou", "country": "Gambia", "category": "Men", "price": 90, "description": "Embroidered flowing robe worn for Friday prayers and events." },
+  { "name": "Kaftan", "country": "Gambia", "category": "Women", "price": 70, "description": "Long embroidered gown in rich fabric." },
+
+  { "name": "Kente Cloth", "country": "Ghana", "category": "Unisex", "price": 130, "description": "Iconic Ashanti handwoven cloth in gold-rich geometric patterns." },
+  { "name": "Fugu Smock", "country": "Ghana", "category": "Men", "price": 60, "description": "Handwoven striped batakari smock from northern Ghana." },
+  { "name": "Kaba and Slit", "country": "Ghana", "category": "Women", "price": 85, "description": "Tailored blouse and long fitted skirt in wax print." },
+  { "name": "Adinkra Cloth", "country": "Ghana", "category": "Unisex", "price": 95, "description": "Cloth stamped with symbolic Adinkra motifs." },
+
+  { "name": "Grand Boubou", "country": "Guinea", "category": "Men", "price": 90, "description": "Wide ceremonial robe over matching trousers." },
+  { "name": "Bazin Riche", "country": "Guinea", "category": "Women", "price": 105, "description": "Damask gown with a glossy finish and embroidery." },
+
+  { "name": "Pano di Pinti", "country": "Guinea-Bissau", "category": "Unisex", "price": 80, "description": "Handwoven strip-cloth central to Bissau-Guinean culture." },
+
+  { "name": "Kitenge Dress", "country": "Kenya", "category": "Women", "price": 65, "description": "Colourful East African kitenge print dress." },
+  { "name": "Kanga Wrap", "country": "Kenya", "category": "Women", "price": 40, "description": "Printed cotton wrap bearing a Swahili proverb." },
+  { "name": "Maasai Shuka", "country": "Kenya", "category": "Unisex", "price": 50, "description": "Signature red chequered Maasai blanket-cloth." },
+
+  { "name": "Basotho Blanket", "country": "Lesotho", "category": "Unisex", "price": 120, "description": "Iconic patterned wool blanket worn as a cloak." },
+  { "name": "Mokorotlo Hat", "country": "Lesotho", "category": "Unisex", "price": 35, "description": "Conical straw hat that is a national symbol." },
+  { "name": "Seshoeshoe Dress", "country": "Lesotho", "category": "Women", "price": 75, "description": "Dress made from indigo shweshwe printed cotton." },
+
+  { "name": "Lappa Suit", "country": "Liberia", "category": "Women", "price": 70, "description": "Matching top and wrapper in bright African fabric." },
+  { "name": "Country Cloth Gown", "country": "Liberia", "category": "Men", "price": 90, "description": "Handwoven country-cloth gown for elders and chiefs." },
+
+  { "name": "Jard", "country": "Libya", "category": "Men", "price": 85, "description": "White woollen body wrap worn over a tunic." },
+  { "name": "Rida", "country": "Libya", "category": "Women", "price": 95, "description": "Silk wrap traditionally woven with gold thread." },
+
+  { "name": "Lamba", "country": "Madagascar", "category": "Unisex", "price": 70, "description": "Woven silk or cotton wrap worn across the body." },
+  { "name": "Malabary", "country": "Madagascar", "category": "Men", "price": 60, "description": "Loose embroidered tunic of the Malagasy coast." },
+
+  { "name": "Chitenje Outfit", "country": "Malawi", "category": "Women", "price": 55, "description": "Wrap-and-blouse set in bright chitenje cloth." },
+
+  { "name": "Bogolan Mudcloth", "country": "Mali", "category": "Unisex", "price": 115, "description": "Hand-painted mudcloth with symbolic earth-toned motifs." },
+  { "name": "Grand Boubou", "country": "Mali", "category": "Men", "price": 100, "description": "Majestic embroidered robe worn for celebrations." },
+  { "name": "Bazin Riche", "country": "Mali", "category": "Women", "price": 110, "description": "Glossy damask gown with intricate embroidery." },
+
+  { "name": "Daraa", "country": "Mauritania", "category": "Men", "price": 80, "description": "Wide flowing blue or white boubou of the desert." },
+  { "name": "Melhfa", "country": "Mauritania", "category": "Women", "price": 65, "description": "Long light body wrap in vivid colours." },
+
+  { "name": "Sega Dress", "country": "Mauritius", "category": "Women", "price": 60, "description": "Flowing wide-skirt Creole dress worn for the Sega dance." },
+
+  { "name": "Kaftan", "country": "Morocco", "category": "Women", "price": 95, "description": "Luxurious embroidered gown, often beaded." },
+  { "name": "Djellaba", "country": "Morocco", "category": "Unisex", "price": 90, "description": "Hooded woven robe worn day to day." },
+  { "name": "Takchita", "country": "Morocco", "category": "Women", "price": 150, "description": "Two-layer ceremonial gown fastened with a wide belt." },
+  { "name": "Gandoura", "country": "Morocco", "category": "Men", "price": 70, "description": "Light sleeveless summer tunic." },
+
+  { "name": "Capulana Dress", "country": "Mozambique", "category": "Women", "price": 60, "description": "Dress and wrap made from vibrant capulana cloth." },
+
+  { "name": "Herero Dress", "country": "Namibia", "category": "Women", "price": 140, "description": "Voluminous Victorian-style gown with a horn-shaped hat." },
+  { "name": "Ovambo Attire", "country": "Namibia", "category": "Women", "price": 80, "description": "Pink-and-purple striped traditional Owambo outfit." },
+
+  { "name": "Grand Boubou", "country": "Niger", "category": "Men", "price": 95, "description": "Embroidered flowing robe for ceremonies." },
+  { "name": "Tuareg Tagelmust", "country": "Niger", "category": "Men", "price": 70, "description": "Indigo veil-and-robe of the desert Tuareg." },
+
+  { "name": "Agbada", "country": "Nigeria", "category": "Men", "price": 150, "description": "Grand three-piece Yoruba robe with matching cap." },
+  { "name": "Dashiki", "country": "Nigeria", "category": "Men", "price": 45, "description": "Vibrant pullover shirt with embroidered neckline." },
+  { "name": "Isiagu", "country": "Nigeria", "category": "Men", "price": 70, "description": "Igbo ceremonial shirt with the signature lion-head motif." },
+  { "name": "Buba and Iro", "country": "Nigeria", "category": "Women", "price": 90, "description": "Yoruba blouse and wrapper set with gele headtie." },
+  { "name": "Aso Oke Ensemble", "country": "Nigeria", "category": "Women", "price": 160, "description": "Handwoven prestige cloth outfit for weddings." },
+  { "name": "Ankara Gown", "country": "Nigeria", "category": "Women", "price": 80, "description": "Bold African wax-print gown tailored to any occasion." },
+
+  { "name": "Umushanana", "country": "Rwanda", "category": "Women", "price": 75, "description": "Draped wrap with a sash over one shoulder for ceremonies." },
+
+  { "name": "Santomean Wax Dress", "country": "São Tomé and Príncipe", "category": "Women", "price": 65, "description": "Flowing dress in bright African wax print worn island-wide." },
+  { "name": "Tchiloli Costume", "country": "São Tomé and Príncipe", "category": "Unisex", "price": 95, "description": "Ornate costume from the island's traditional Tchiloli theatre." },
+
+  { "name": "Sega Creole Dress", "country": "Seychelles", "category": "Women", "price": 60, "description": "Bright wide-skirt dress worn for Moutya and Sega." },
+
+  { "name": "Grand Boubou", "country": "Senegal", "category": "Unisex", "price": 95, "description": "Elegant flowing Senegalese robe with fine embroidery." },
+  { "name": "Kaftan", "country": "Senegal", "category": "Men", "price": 85, "description": "Embroidered long tunic worn over trousers." },
+  { "name": "Taille Basse", "country": "Senegal", "category": "Women", "price": 90, "description": "Fitted top and matching wrapper in rich fabric." },
+  { "name": "Bazin Riche", "country": "Senegal", "category": "Women", "price": 120, "description": "Glossy damask gown with hand embroidery." },
+
+  { "name": "Ronko", "country": "Sierra Leone", "category": "Men", "price": 85, "description": "Earth-dyed warrior shirt believed to offer protection." },
+  { "name": "Country Cloth Gown", "country": "Sierra Leone", "category": "Men", "price": 90, "description": "Handwoven country-cloth gown worn by chiefs." },
+
+  { "name": "Dirac", "country": "Somalia", "category": "Women", "price": 75, "description": "Long, light, billowing dress over a full slip." },
+  { "name": "Guntiino", "country": "Somalia", "category": "Women", "price": 65, "description": "Single cloth draped over the shoulder and waist." },
+  { "name": "Macawiis", "country": "Somalia", "category": "Men", "price": 50, "description": "Sarong worn with a light shirt and koofiyad cap." },
+
+  { "name": "Shweshwe Dress", "country": "South Africa", "category": "Women", "price": 75, "description": "Indigo-dyed shweshwe print dress with geometric detail." },
+  { "name": "Xhosa Umbhaco", "country": "South Africa", "category": "Women", "price": 95, "description": "Ochre-trimmed white cloth outfit with beadwork." },
+  { "name": "Zulu Isidwaba", "country": "South Africa", "category": "Women", "price": 85, "description": "Pleated leather skirt worn with beaded adornments." },
+  { "name": "Madiba Shirt", "country": "South Africa", "category": "Men", "price": 55, "description": "Loose silky print shirt made famous by Nelson Mandela." },
+
+  { "name": "Dinka Beaded Corset", "country": "South Sudan", "category": "Women", "price": 90, "description": "Striking beaded corset denoting status among the Dinka." },
+  { "name": "Jalabiya", "country": "South Sudan", "category": "Men", "price": 60, "description": "Long light robe worn in the South Sudanese heat." },
+
+  { "name": "Jalabiya", "country": "Sudan", "category": "Men", "price": 60, "description": "Ankle-length white robe worn with a turban." },
+  { "name": "Sudanese Toub", "country": "Sudan", "category": "Women", "price": 80, "description": "Long single cloth wrapped elegantly around the body." },
+
+  { "name": "Kanga", "country": "Tanzania", "category": "Women", "price": 40, "description": "Printed cotton wrap carrying a Swahili proverb." },
+  { "name": "Kanzu", "country": "Tanzania", "category": "Men", "price": 65, "description": "White embroidered robe worn on the Swahili coast." },
+  { "name": "Kitenge Ensemble", "country": "Tanzania", "category": "Unisex", "price": 60, "description": "Tailored outfit in bold kitenge print." },
+
+  { "name": "Kente Cloth", "country": "Togo", "category": "Unisex", "price": 120, "description": "Handwoven prestige cloth of the Ewe people." },
+  { "name": "Batakari", "country": "Togo", "category": "Men", "price": 60, "description": "Handwoven smock worn in northern Togo." },
+
+  { "name": "Jebba", "country": "Tunisia", "category": "Men", "price": 90, "description": "Sleeveless silk tunic worn over a shirt and trousers." },
+  { "name": "Sefsari", "country": "Tunisia", "category": "Women", "price": 70, "description": "Light silk veil-wrap draped over the body." },
+  { "name": "Tunisian Kaftan", "country": "Tunisia", "category": "Women", "price": 130, "description": "Embroidered ceremonial gown for weddings." },
+
+  { "name": "Gomesi", "country": "Uganda", "category": "Women", "price": 85, "description": "Floor-length dress with pointed shoulders and a sash." },
+  { "name": "Kanzu", "country": "Uganda", "category": "Men", "price": 65, "description": "White embroidered robe worn for formal occasions." },
+  { "name": "Bark Cloth Robe", "country": "Uganda", "category": "Unisex", "price": 100, "description": "Robe made from traditional Buganda bark cloth." },
+
+  { "name": "Chitenge Outfit", "country": "Zambia", "category": "Women", "price": 55, "description": "Wrap-and-top set in colourful chitenge cloth." },
+
+  { "name": "Ndebele Attire", "country": "Zimbabwe", "category": "Women", "price": 80, "description": "Bright wrap with bold beadwork and geometric colour." },
+  { "name": "Retso Wrap", "country": "Zimbabwe", "category": "Women", "price": 65, "description": "Black-and-white striped cloth of the Shona people." }
+]
