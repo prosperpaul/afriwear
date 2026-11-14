@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>AfriWear — Luxury Pan-African Marketplace</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-container": "#714800", "inverse-primary": "#ffb59c", "tertiary": "#4c5a38", "on-surface-variant": "#59413a", "tertiary-container": "#64734e", "surface": "#fff8f6", "on-tertiary-fixed-variant": "#3d4b2a", "on-tertiary-container": "#e7f8ca", "secondary": "#835400", "surface-dim": "#fad2be", "surface-tint": "#aa3600", "primary-container": "#c1440e", "on-tertiary-fixed": "#131f04", "on-secondary": "#ffffff", "outline-variant": "#e1bfb5", "on-error": "#ffffff", "on-surface": "#2b160a", "secondary-fixed": "#ffddb5", "tertiary-fixed": "#d8e9bc", "surface-container-low": "#fff1eb", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#ffb956", "outline": "#8d7168", "on-primary-fixed-variant": "#822800", "inverse-surface": "#432b1d", "error": "#ba1a1a", "on-secondary-fixed": "#2a1800", "inverse-on-surface": "#ffede5", "on-primary-fixed": "#390c00", "secondary-container": "#feb64e", "on-secondary-fixed-variant": "#643f00", "on-primary": "#ffffff", "background": "#fff8f6", "surface-variant": "#ffdbca", "surface-container-lowest": "#ffffff", "on-background": "#2b160a", "surface-container-high": "#ffe2d5", "primary-fixed": "#ffdbcf", "primary-fixed-dim": "#ffb59c", "tertiary-fixed-dim": "#bccda1", "on-error-container": "#93000a", "surface-container-highest": "#ffdbca", "surface-bright": "#fff8f6", "primary": "#9b3100", "error-container": "#ffdad6", "surface-container": "#ffeae0", "on-primary-container": "#ffeee9" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin": "3rem", "space-xs": "0.25rem", "gutter-mobile": "1rem", "gutter": "1.5rem", "margin-mobile": "1.25rem", "space-sm": "0.5rem", "space-lg": "1.75rem", "space-xl": "3rem" }, "fontFamily": { "display-md": [ "Playfair Display" ], "label-md": [ "Plus Jakarta Sans" ], "display-md-mobile": [ "Playfair Display" ], "headline-lg": [ "Playfair Display" ], "headline-md": [ "Playfair Display" ], "body-md": [ "Plus Jakarta Sans" ], "headline-sm": [ "Playfair Display" ], "display-lg": [ "Playfair Display" ], "label-lg": [ "Plus Jakarta Sans" ], "body-sm": [ "Plus Jakarta Sans" ], "label-sm": [ "Plus Jakarta Sans" ], "display-lg-mobile": [ "Playfair Display" ], "body-lg": [ "Plus Jakarta Sans" ] }, "fontSize": { "display-md": [ "44px", { "lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "500" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" } ], "display-md-mobile": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "500" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "fontWeight": "600" } ], "headline-md": [ "26px", { "lineHeight": "34px", "fontWeight": "500" } ], "body-md": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "headline-sm": [ "22px", { "lineHeight": "28px", "fontWeight": "600" } ], "display-lg": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-lg": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "body-sm": [ "14px", { "lineHeight": "20px", "fontWeight": "400" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "700" } ], "display-lg-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_12px_rgba(43,22,10,0.05)]"><div class="h-20 w-full px-margin-mobile lg:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-1.5 px-space-md py-1.5 rounded-full bg-inverse-surface shadow-sm" data-path="afriwear-home-page" href="#"><span class="font-headline-sm text-headline-sm tracking-tight text-surface-container-lowest font-medium">Afri</span><span class="font-headline-sm text-headline-sm tracking-tight text-secondary-container font-bold">Wear</span></a><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary font-bold underline underline-offset-8 decoration-2 decoration-primary-container"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="afriwear-the-collection-shop" href="#">Shop</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="regions" href="#">Regions</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="stories" href="#">Stories</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="sell-on-afriwear" href="#">Sell on AfriWear</a></nav></div><div class="hidden md:flex flex-1 max-w-md mx-space-sm items-center relative"><span class="material-symbols-outlined absolute left-space-md text-on-surface-variant pointer-events-none text-[20px]">search</span><input class="w-full pl-11 pr-space-md py-2 bg-surface-container-low rounded-full font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary-container transition-all" placeholder="Explore 54 nations of artisanal luxury..." type="search"/></div><div class="flex items-center gap-space-sm"><div class="hidden lg:flex items-center gap-1.5 bg-surface-container-low px-space-sm py-1 rounded-full"><span class="material-symbols-outlined text-[16px] text-on-surface-variant">payments</span><select aria-label="Currency Selector" class="bg-transparent font-label-sm text-label-sm text-on-surface font-semibold focus:outline-none cursor-pointer pr-1"><option value="USD">USD $</option><option value="GBP">GBP £</option><option value="EUR">EUR €</option><option value="NGN">NGN ₦</option><option value="GHS">GHS ₵</option><option value="KES">KES KSh</option><option value="ZAR">ZAR R</option></select></div><div class="hidden lg:flex items-center gap-1 bg-surface-container-low px-space-sm py-1 rounded-full"><span class="material-symbols-outlined text-[16px] text-on-surface-variant">translate</span><select aria-label="Language Selector" class="bg-transparent font-label-sm text-label-sm text-on-surface font-semibold focus:outline-none cursor-pointer pr-1"><option value="EN">EN</option><option value="FR">FR</option><option value="AR">AR</option><option value="SW">SW</option><option value="PT">PT</option></select></div><a aria-label="Wishlist" class="p-2 text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center" data-path="wishlist" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span></a><a aria-label="Shopping Cart" class="flex items-center gap-2 bg-surface-container-high hover:bg-surface-container-highest px-3 py-1.5 rounded-full transition-colors" data-path="cart" href="#"><span class="material-symbols-outlined text-primary text-[20px]">shopping_bag</span><span class="font-label-sm text-label-sm text-primary font-bold">3</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-1"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="w-full h-1 flex"><div class="h-full flex-1 bg-primary-container"></div><div class="h-full flex-1 bg-secondary-container"></div><div class="h-full flex-1 bg-inverse-surface"></div><div class="h-full flex-1 bg-tertiary-container"></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-20rem)]"><div class="flex flex-col w-full">
+<!-- Sub-header Kente Warp Accent Stripe -->
+<div class="w-full h-1 flex">
+<div class="h-full flex-1 bg-primary-container"></div>
+<div class="h-full flex-1 bg-secondary-container"></div>
+<div class="h-full flex-1 bg-inverse-surface"></div>
+<div class="h-full flex-1 bg-tertiary-container"></div>
+<div class="h-full flex-1 bg-secondary"></div>
+</div>
+<!-- Breadcrumb Navigation Bar -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-sm bg-surface-container-low/60 backdrop-blur-sm">
+<div class="max-w-[1440px] mx-auto flex items-center justify-between">
+<nav aria-label="Breadcrumbs" class="flex items-center gap-2 font-label-md text-label-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[15px]">storefront</span>
+<span>Shop</span>
+</a>
+<span class="text-outline-variant font-normal">/</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">West Africa</a>
+<span class="text-outline-variant font-normal">/</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Ghana Heritage Guild</a>
+<span class="text-outline-variant font-normal">/</span>
+<span class="text-primary font-bold">Royal Ashanti Kente Cloth Set</span>
+</nav>
+<div class="hidden md:flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-tertiary font-bold tracking-wider uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span>
+          Archival Loom Lot No. 82
+        </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sovereign Edition: 1 of 8</span>
+</div>
+</div>
+</section>
+<!-- Main Hero Product Commerce Grid -->
+<section class="w-full px-margin-mobile lg:px-margin pt-space-md pb-space-xl">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl items-start">
+<!-- LEFT COLUMN: Multi-Angle Interactive Gallery (7 Cols Desktop) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Main Showcase Frame -->
+<div class="relative w-full rounded-2xl overflow-hidden bg-surface-container shadow-xl group aspect-[3/4] max-h-[820px]">
+<img class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Editorial luxury studio full-length portrait of a regal Ghanaian royal couple standing gracefully draped in an opulent gold and terracotta Ashanti Kente cloth ceremonial set with intricate Adwinasa sacred weave patterns, heavy polished 24k gold bead royal necklaces, matching ornate crowns, and traditional ceremonial staff against a sun-drenched warm sand textured wall background." id="mainGalleryImage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAACs2rvH9mKH9gzk0PgSM4_h7buiGUgK7yBORCoqA18OjrY6plIs4-iATykI4w4zwNa2Q79YHvHIDWfsFoIjZekV6Sr57lLXZinJktrPNLEHMCTrycDEGplQFUmVrPrKlbF_ApLXTIXzkTzZYUyddJ4iCy4kInoo2MgYHqE4GbBT5xZjs_2PLL88dxCjvMzg4B5zC9HhugM0irestUbHq6V9AlaubBb_ngupsvpJY"/>
+<!-- Floating Provenance Hologram Badge -->
+<div class="absolute top-space-md left-space-md flex flex-col gap-2 z-10">
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-inverse-surface/90 backdrop-blur-md text-surface font-label-sm text-label-sm font-semibold tracking-wider uppercase shadow-md">
+<span class="material-symbols-outlined text-secondary-container text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+              Bonwire Royal Handloom · 100% Certified
+            </span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-tertiary/90 backdrop-blur-md text-on-tertiary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">compost</span>
+              Natural Plant &amp; Mineral Dye
+            </span>
+</div>
+<!-- Top-right Expand Lookbook trigger -->
+<div class="absolute top-space-md right-space-md flex items-center gap-2 z-10">
+<button class="w-10 h-10 rounded-full bg-surface/90 hover:bg-surface text-on-surface shadow-md backdrop-blur-md flex items-center justify-center transition-all hover:scale-110 active:scale-95 cursor-pointer" onclick="alert('Interactive Editorial High-Res Fullscreen Lookbook Viewer Launched.')" title="Expand High-Resolution Lookbook" type="button">
+<span class="material-symbols-outlined text-[20px]">fullscreen</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface/90 hover:bg-surface text-on-surface shadow-md backdrop-blur-md flex items-center justify-center transition-all hover:scale-110 active:scale-95 cursor-pointer" onclick="this.classList.toggle('text-primary'); this.classList.toggle('bg-primary-fixed');" title="Save to Curated Wishlist" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<!-- Bottom Micro-Interaction Overlay: Loom Macro Indicator -->
+<div class="absolute bottom-space-md left-space-md right-space-md p-space-sm rounded-xl bg-surface/85 backdrop-blur-md shadow-lg flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-variant flex items-center justify-center text-primary overflow-hidden shrink-0">
+<span class="material-symbols-outlined text-[24px]">pinch</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Tactile Fidelity</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Hover image to inspect 4-ply mulberry silk &amp; unbleached warp threads</span>
+</div>
+</div>
+<div class="hidden sm:flex items-center gap-1.5 px-3 py-1 bg-surface-container-high rounded-full font-label-sm text-label-sm font-bold text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary">view_in_ar</span>
+              AR Lookbook Fit
+            </div>
+</div>
+</div>
+<!-- Thumbnail Rail & Gallery Indicators -->
+<div class="w-full flex items-center justify-between gap-space-sm">
+<div class="grid grid-cols-4 gap-space-sm w-full" id="thumbnailTrack">
+<!-- Thumb 1 -->
+<button class="relative rounded-xl overflow-hidden aspect-[4/3] ring-2 ring-primary-container transition-all cursor-pointer group bg-surface-container" onclick="updateMainImage('placeholder', 'Editorial luxury studio full-length portrait of a regal Ghanaian royal couple in gold and terracotta Ashanti Kente cloth with royal regalia', this)" type="button">
+<img class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-300" data-alt="Ashanti royal ceremonial couple front view wearing full Kente cloth regalia with gold crown and ceremonial bead necklaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb3HGFEHcBQhqtfGBHGXuz4AZtGdVfrIWsxiBa9PGVceYct-zemi1CAEcnH1qS1U9kxdHtQA4BWTsCdjOGWsqpKogTRV706TdAhAjJxdRb6fFXtp_DW4gm8FoXBbeLKNjXm1DlPD4RMwSZ5EZc6toMfVgBdmS5sYUVXtnJtSpzKjvdIFe8Xz00QujLA2BCpMPif28-n1gpOVy40UDs7hsjM37aZoNCcFiMobid3T6f"/>
+<span class="absolute bottom-1 left-1.5 text-[10px] font-bold text-surface bg-inverse-surface/80 px-1.5 py-0.5 rounded backdrop-blur-sm">01 Ceremonial</span>
+</button>
+<!-- Thumb 2 -->
+<button class="relative rounded-xl overflow-hidden aspect-[4/3] ring-0 hover:ring-2 hover:ring-secondary transition-all cursor-pointer group bg-surface-container" onclick="updateMainImage('placeholder', 'Macro closeup shot of master weaver hands manipulating a wooden loom shuttle threading golden yellow and terracotta silk threads in an ancient Ghanaian village studio in Bonwire', this)" type="button">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" data-alt="Macro closeup of artisan hands operating wooden loom shuttle with vibrant gold and earthy terracotta silk warp threads on traditional Ghanaian Bonwire loom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUpJFqCBBfsFEo0qoLceIibCt2EjLTw48TBEXW9nxKancG1PwL64HraSg0Su9U-3PKpCT22WYvhCB_kxNPmUzjK6OB1pPPekR7S2ZoOeaDv0Ep5exwJ1q6WjgfKm_kBHiWtgTU3LHtjxuPlGGefVMUw6ifVJ_iF1pMGO8gC-k9uZHOs4GAFkD4xaQlsFkWxHrdRQVc0wACAEY4rY835Zh1G22mpE6yWFajENf6zoUV"/>
+<span class="absolute bottom-1 left-1.5 text-[10px] font-bold text-surface bg-inverse-surface/80 px-1.5 py-0.5 rounded backdrop-blur-sm">02 Loom Macro</span>
+</button>
+<!-- Thumb 3 -->
+<button class="relative rounded-xl overflow-hidden aspect-[4/3] ring-0 hover:ring-2 hover:ring-secondary transition-all cursor-pointer group bg-surface-container" onclick="updateMainImage('placeholder', 'Close-up editorial fashion detail of draped heavy silk Kente fabric over shoulder adorned with carved Ashanti lost-wax 24 karat gold royal rings and layered beadwork', this)" type="button">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" data-alt="High-detail shot of draped shoulder folded Kente wrap exhibiting geometric Adwinasa gold weave and royal bead necklace ornaments" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsTscawgTRxDvLCyOs1tcBlEzTbqzkPQs2KWHlUE-kbWS645Iw5aLWOksctUE3Hy2NylgNWkm14EPWUx87Bwx9BxYbQptpUTmr-Pp9PESWmSN44eS65L7NogIr5XuE4dXfcIA0PzL0NxusMkmofZDe-qxtoXCo5mE-7sQMw8OKsxD0YjpH5-pbQ4a5Vhos0S5j5-uZD8CNV1wDAhmLzIQOIzjncTFCXy8Fzjch6k1k"/>
+<span class="absolute bottom-1 left-1.5 text-[10px] font-bold text-surface bg-inverse-surface/80 px-1.5 py-0.5 rounded backdrop-blur-sm">03 Draped Weft</span>
+</button>
+<!-- Thumb 4 -->
+<button class="relative rounded-xl overflow-hidden aspect-[4/3] ring-0 hover:ring-2 hover:ring-secondary transition-all cursor-pointer group bg-surface-container" onclick="updateMainImage('placeholder', 'Bonwire village weaving workshop with master guild elders and apprentices setting up hand-carved mahogany loom warp beams in soft morning Ghanaian sunlight', this)" type="button">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" data-alt="Artisan loom studio in Kumasi Bonwire showing rows of wooden handlooms bathed in natural warm studio light with spools of naturally dyed thread" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl5giTBom_KTrU7m2vXgX9YgMg_K079FmbINBZyIbyFD6bmqlxFEXD16L90CQFnXrBLmMS_b-H9Rn7tpviMrn6LXCk7im_mwx4YaaQacyBakrNv2gRSi99BlMQVIM3dTtaFWaaneDJV7s70GhmxwfnOJPmnJXkgnXUe2Yt4tTs4eL6QiRFxwERAZ6T_9upUrEp5EDaOSibguFWAE4shiPtI0vlbK5xS6-GVLSjChQa"/>
+<span class="absolute bottom-1 left-1.5 text-[10px] font-bold text-surface bg-inverse-surface/80 px-1.5 py-0.5 rounded backdrop-blur-sm">04 Guild Studio</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1 px-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">lock</span>
+            Insured Worldwide White Glove Shipment via DHL Luxury Courier
+          </span>
+<span class="font-label-sm text-label-sm font-semibold text-secondary" id="galleryCounter">View 1 of 4 Angles</span>
+</div>
+</div>
+<!-- RIGHT COLUMN: Luxury Commerce Suite (5 Cols Desktop) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Sovereign Provenance & Title Block -->
+<div class="flex flex-col gap-space-xs">
+<!-- Sovereign Guild Pill -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high font-label-sm text-label-sm text-on-surface font-bold">
+<span class="text-base leading-none">🇬🇭</span>
+<span>Ghana</span>
+<span class="text-outline-variant">·</span>
+<span class="text-secondary font-semibold">Bonwire Royal Weavers Guild</span>
+</span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">
+              Seal #GH-082
+            </span>
+</div>
+<!-- Product Main Headings -->
+<h1 class="font-display-md text-display-md text-on-surface tracking-tight mt-1 leading-[1.15]">
+            Royal Ashanti Kente Cloth Set
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">
+            Handwoven Ceremonial Silk &amp; Cotton Warp Regalia
+          </p>
+<!-- Reviews Glance -->
+<div class="flex items-center gap-space-sm mt-1">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<a class="font-label-md text-label-md font-bold text-primary underline underline-offset-4 hover:text-primary-container" href="#reviewsSection">
+              5.0 (48 Reviews)
+            </a>
+<span class="text-outline-variant font-normal">·</span>
+<span class="font-label-sm text-label-sm text-tertiary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+              100% Verified Diaspora Collectors
+            </span>
+</div>
+</div>
+<!-- Price & Settlement Bar -->
+<div class="p-space-md rounded-2xl bg-surface-container-low shadow-sm flex flex-col gap-2">
+<div class="flex items-baseline justify-between">
+<div class="flex items-baseline gap-2">
+<span class="font-display-md text-headline-lg font-bold text-on-surface tracking-tight">$680</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface-variant uppercase">USD</span>
+</div>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">workspace_premium</span>
+              Museum Grade
+            </span>
+</div>
+<!-- Multi-Currency Equivalencies -->
+<div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-on-surface-variant font-body-sm text-body-sm">
+<span>Approx:</span>
+<span class="font-semibold text-on-surface">₵8,150 GHS</span>
+<span class="text-outline-variant">/</span>
+<span class="font-semibold text-on-surface">₦550,000 NGN</span>
+<span class="text-outline-variant">/</span>
+<span class="font-semibold text-on-surface">£540 GBP</span>
+<span class="text-outline-variant">/</span>
+<span class="font-semibold text-on-surface">€625 EUR</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline flex items-center gap-1.5 pt-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+            All customs duties &amp; complimentary carbon-neutral transport handled at checkout.
+          </p>
+</div>
+<!-- Sacred Motifs & Colorway Swatches -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-bold tracking-wider uppercase">
+              Sacred Weave Motif: <span class="text-primary font-bold normal-case text-body-md ml-1" id="selectedMotifLabel">Sika Futuro (Gold Royalty)</span>
+</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 Ceremonial Variants</span>
+</div>
+<div class="grid grid-cols-4 gap-2 pt-1">
+<!-- Swatch 1 Active -->
+<button class="swatch-btn flex flex-col items-center gap-1.5 p-2 rounded-xl bg-surface-container ring-2 ring-primary-container transition-all text-left cursor-pointer" onclick="selectSwatch('Sika Futuro (Gold Royalty)', this)" type="button">
+<div class="w-full h-8 rounded-lg bg-gradient-to-r from-[#FEB64E] via-[#C1440E] to-[#FEB64E] shadow-sm flex items-center justify-center">
+<span class="material-symbols-outlined text-surface text-[16px] drop-shadow">check</span>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface text-center leading-tight truncate w-full">Sika Futuro</span>
+</button>
+<!-- Swatch 2 -->
+<button class="swatch-btn flex flex-col items-center gap-1.5 p-2 rounded-xl bg-surface-container-low hover:bg-surface-container ring-0 transition-all text-left cursor-pointer" onclick="selectSwatch('Kobene (Terracotta &amp; Crimson)', this)" type="button">
+<div class="w-full h-8 rounded-lg bg-gradient-to-r from-[#83260A] via-[#C1440E] to-[#432B1D] shadow-sm"></div>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant text-center leading-tight truncate w-full">Kobene</span>
+</button>
+<!-- Swatch 3 -->
+<button class="swatch-btn flex flex-col items-center gap-1.5 p-2 rounded-xl bg-surface-container-low hover:bg-surface-container ring-0 transition-all text-left cursor-pointer" onclick="selectSwatch('Babadua (Emerald Green &amp; Gold)', this)" type="button">
+<div class="w-full h-8 rounded-lg bg-gradient-to-r from-[#4C5A38] via-[#FEB64E] to-[#3D4B2A] shadow-sm"></div>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant text-center leading-tight truncate w-full">Babadua</span>
+</button>
+<!-- Swatch 4 -->
+<button class="swatch-btn flex flex-col items-center gap-1.5 p-2 rounded-xl bg-surface-container-low hover:bg-surface-container ring-0 transition-all text-left cursor-pointer" onclick="selectSwatch('Tonton Sansan (Classic Ebony &amp; Royal Ochre)', this)" type="button">
+<div class="w-full h-8 rounded-lg bg-gradient-to-r from-[#2B160A] via-[#835400] to-[#FEB64E] shadow-sm"></div>
+<span class="font-label-sm text-label-sm font-medium text-on-surface-variant text-center leading-tight truncate w-full">Tonton Sansan</span>
+</button>
+</div>
+</div>
+<!-- Size & Bespoke Measurement Suite -->
+<div class="flex flex-col gap-space-xs pt-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<label class="font-label-md text-label-md text-on-surface font-bold tracking-wider uppercase">Ceremonial Dimensions</label>
+<!-- Unit Selector -->
+<div class="inline-flex rounded-full bg-surface-container p-0.5">
+<button class="px-2 py-0.5 rounded-full bg-surface font-label-sm text-label-sm font-bold text-on-surface shadow-xs" type="button">US / In</button>
+<button class="px-2 py-0.5 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface" type="button">UK / Cm</button>
+</div>
+</div>
+<!-- Size Protocol Modal Trigger -->
+<button class="font-label-md text-label-md text-primary font-bold hover:underline flex items-center gap-1" onclick="document.getElementById('sizeGuideModal').classList.remove('hidden')" type="button">
+<span class="material-symbols-outlined text-[17px]">straighten</span>
+              Size &amp; Drape Protocol
+            </button>
+</div>
+<!-- Size Options -->
+<div class="grid grid-cols-5 gap-2 pt-1">
+<button class="size-btn py-2.5 px-2 rounded-xl bg-surface-container-low hover:bg-surface-container font-label-md text-label-md font-bold text-on-surface text-center transition-all cursor-pointer" onclick="selectSize('S (4-Strip Youth / Petit)', this)" type="button">
+              S (4-Strip)
+            </button>
+<button class="size-btn py-2.5 px-2 rounded-xl bg-surface-container-low hover:bg-surface-container font-label-md text-label-md font-bold text-on-surface text-center transition-all cursor-pointer" onclick="selectSize('M (6-Strip Standard)', this)" type="button">
+              M (6-Strip)
+            </button>
+<button class="size-btn py-2.5 px-2 rounded-xl bg-primary text-on-primary ring-2 ring-primary-container font-label-md text-label-md font-bold text-center transition-all shadow-md cursor-pointer" onclick="selectSize('L (Full Ceremonial Royal Wrap)', this)" type="button">
+              L (Royal)
+            </button>
+<button class="size-btn py-2.5 px-2 rounded-xl bg-surface-container-low hover:bg-surface-container font-label-md text-label-md font-bold text-on-surface text-center transition-all cursor-pointer" onclick="selectSize('XL (Grand Monarch Investiture)', this)" type="button">
+              XL (Grand)
+            </button>
+<button class="size-btn py-2.5 px-1.5 rounded-xl bg-surface-container-high hover:bg-surface-variant font-label-sm text-label-sm font-bold text-secondary text-center transition-all cursor-pointer" onclick="selectSize('Bespoke Custom Fit Atelier', this)" type="button">
+              Bespoke ✨
+            </button>
+</div>
+<!-- Stock Urgency Notification -->
+<div class="flex items-center gap-2 pt-1">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-label-sm text-label-sm font-semibold text-primary">
+              Only 3 loomed sets remaining in this seasonal Elder dye-lot
+            </span>
+</div>
+</div>
+<!-- Quantity & Add to Cart Action Row -->
+<div class="flex flex-col gap-space-sm pt-2">
+<div class="flex items-center gap-space-sm">
+<!-- Stepper -->
+<div class="flex items-center bg-surface-container rounded-full p-1 shadow-sm shrink-0">
+<button class="w-9 h-9 rounded-full bg-surface hover:bg-surface-container-highest text-on-surface flex items-center justify-center font-bold transition-all cursor-pointer" onclick="let q = document.getElementById('itemQty'); if(parseInt(q.innerText)&gt;1){ q.innerText = parseInt(q.innerText)-1; }" type="button">
+                −
+              </button>
+<span class="w-10 text-center font-label-md text-label-md font-bold text-on-surface" id="itemQty">1</span>
+<button class="w-9 h-9 rounded-full bg-surface hover:bg-surface-container-highest text-on-surface flex items-center justify-center font-bold transition-all cursor-pointer" onclick="let q = document.getElementById('itemQty'); if(parseInt(q.innerText)&lt;3){ q.innerText = parseInt(q.innerText)+1; }" type="button">
+                +
+              </button>
+</div>
+<!-- Primary Add to Bag Pill -->
+<button class="flex-1 py-3.5 px-space-md rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-2.5 shadow-lg shadow-primary/20 transition-all hover:scale-[1.01] active:scale-[0.99] cursor-pointer" onclick="showToast('Royal Ashanti Kente Cloth Set added to your luxury curations.')" type="button">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span>Acquire Ceremonial Set — $680</span>
+</button>
+</div>
+<!-- Secondary Actions -->
+<div class="grid grid-cols-2 gap-space-sm">
+<button class="py-2.5 px-4 rounded-full bg-surface-container-lowest hover:bg-surface-container-low text-on-surface font-label-md text-label-md font-semibold flex items-center justify-center gap-2 transition-all shadow-sm cursor-pointer" onclick="showToast('Set added to your Private Curated Registry.')" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">favorite</span>
+<span>Curated Registry</span>
+</button>
+<button class="py-2.5 px-4 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-secondary font-label-md text-label-md font-bold flex items-center justify-center gap-2 transition-all cursor-pointer" onclick="alert('AfriWear Concierge Concierge booked. Our master stylist in Accra will contact you within 2 hours.')" type="button">
+<span class="material-symbols-outlined text-[18px]">video_camera_front</span>
+<span>Book Atelier Stylist</span>
+</button>
+</div>
+</div>
+<!-- White Glove Assurance Card -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-3 mt-1">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[22px] mt-0.5">flight_takeoff</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Express Courier to United States &amp; Worldwide</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Guaranteed delivery in 3–5 business days via temperature-controlled DHL Express diplomatic parcel.</span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">verified</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Elder Provenance Certificate Included</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Each textile is accompanied by an archival vellum scroll hand-signed by Guild Elder Osei Kwame Mensah.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial Section: The Story of This Garment -->
+<section class="w-full bg-surface-container-low py-space-xl my-space-md">
+<div class="max-w-[1440px] mx-auto px-margin-mobile lg:px-margin">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div class="max-w-2xl">
+<span class="font-label-sm text-label-sm font-bold text-secondary tracking-widest uppercase flex items-center gap-2">
+<span class="w-8 h-[2px] bg-secondary"></span>
+            Ancestral Provenance &amp; Iconography
+          </span>
+<h2 class="font-display-md text-display-md text-on-surface mt-2 tracking-tight">
+            The Sacred Grammar of Adwinasa
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2">
+            In Akan philosophy, Kente is not merely apparel; it is written poetry, historical record, and spiritual armor.
+          </p>
+</div>
+<div class="flex items-center gap-2 text-right">
+<div class="text-right">
+<p class="font-headline-sm text-headline-sm font-bold text-on-surface">300+ Years</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Unbroken Weaving Lineage</p>
+</div>
+</div>
+</div>
+<!-- Editorial Grid: 3 Pillars with rich imagery -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg items-stretch">
+<!-- Story Column 1: Text Feature (4 cols) -->
+<div class="md:col-span-4 bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between">
+<div>
+<span class="font-display-lg text-headline-lg font-bold text-primary/40 block mb-2">01</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">The Exhaustion of Mastery</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-4">
+              The central motif of this ceremonial set is known in the Bonwire dialect as <span class="font-semibold text-on-surface">"Adwinasa"</span>, literally translated as <em>"all design motifs have been exhausted."</em> It represents the pinnacle of a master weaver’s lifetime skill.
+            </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Historically commissioned exclusively for the Asantehene (Ashanti King) for sovereign assemblies, each square centimetre integrates over 40 distinct warp changes.
+            </p>
+</div>
+<div class="pt-6">
+<div class="w-full h-0.5 bg-surface-container-high mb-3"></div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Historical Register: Kumasi Archives #1720</span>
+</div>
+</div>
+<!-- Story Column 2: Photo Visual Feature (4 cols) -->
+<div class="md:col-span-4 rounded-2xl overflow-hidden shadow-md relative min-h-[380px] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Intense macro photograph of a Ghanaian weaver's weathered hands guiding wooden shuttle through bright yellow gold and terracotta dyed threads on antique Bonwire handloom in warm natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALLjTEr8IaE-QU-FjQQFhuJdyv7Y5SW5uhT6xFvjE5AvZAh3lF96cKORlOh0efH4ZCyhAK-a4WVdyKgTjpWjeYdEf5XCc_0RS_dUjx4LLf5kzZascvUmgmnnbJB5UY7drDlGR35iZPcD8ZWSfnJ_tgLakcPgB9kxWQc-F8jgNcX7IrZ4_DI64_VT5PozfvXfwAG-hq_vmdOdcbJgFnysfq7OP9CSTCvJW3BQoHC4eZ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/30 to-transparent flex flex-col justify-end p-space-md text-surface">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider font-bold">Generational Craft</span>
+<h4 class="font-headline-sm text-headline-sm font-semibold text-surface">The Rhythmic Wooden Loom</h4>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/90 mt-1">
+              Hand-spun on 4-inch narrow strip looms, then invisibly whip-stitched by hand into sovereign ceremonial swathes.
+            </p>
+</div>
+</div>
+<!-- Story Column 3: Protocol & Occasion (4 cols) -->
+<div class="md:col-span-4 bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between">
+<div>
+<span class="font-display-lg text-headline-lg font-bold text-secondary/40 block mb-2">02</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Ceremonial Protocol</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-4">
+              Adorned during momentous life transitions: traditional nuptials, royal investitures, doctoral convocations, and sovereign diplomatic delegations across the African diaspora.
+            </p>
+<ul class="flex flex-col gap-2.5 font-body-sm text-body-sm text-on-surface">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span><strong>Gentlemen:</strong> Draped over left shoulder toga-style</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span><strong>Ladies:</strong> Worn as two or three-piece wrapper ensemble</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span><strong>Jewelry Pairing:</strong> Cast 24k Ghana lost-wax gold or coral</span>
+</li>
+</ul>
+</div>
+<div class="pt-6">
+<a class="inline-flex items-center gap-1 font-label-md text-label-md font-bold text-primary hover:text-primary-container" href="#">
+<span>Read the Diaspora Styling Guide</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Master Artisan & Guild Profile Card -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-lg">
+<div class="max-w-[1440px] mx-auto rounded-3xl bg-surface-container p-space-lg md:p-space-xl shadow-lg relative overflow-hidden">
+<!-- Decorative Backdrop Geometry -->
+<div class="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-secondary-container/15 blur-3xl pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center relative z-10">
+<!-- Artisan Photo (4 cols) -->
+<div class="lg:col-span-4 flex justify-center">
+<div class="relative w-full max-w-[340px] aspect-[3/4] rounded-2xl overflow-hidden shadow-xl ring-4 ring-surface-container-lowest">
+<img alt="Elder Osei Kwame Mensah, Senior Weaver at Bonwire Royal Guild" class="w-full h-full object-cover object-top" src="https://lh3.googleusercontent.com/aida/ALJJyrB16UAN63B4telJBe1DkjMXGtIlN_guK1OgMBYb7wvR6KsSof10xtJZQ2v4y_bVXxLMt0aDUAtD-U_yyXXSEC5n7KUANWwiDEQ4QgebcUHfdw8k1a089_aZR3AqMNRTTtNCgQODLakSEQb12qTAuL36DfCEXQSKenGq8NPo7T6Xj47CMwkE7z2Il0i139pgBwY_PDijj6pZMhS2fpfRM7SZhbkiix9NvyVoBCZHMab6yg"/>
+<div class="absolute bottom-3 left-3 right-3 bg-surface/90 backdrop-blur-md rounded-xl p-2.5 flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-secondary font-bold uppercase">Loom Master</p>
+<p class="font-label-md text-label-md font-bold text-on-surface">Elder Osei Kwame Mensah</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold">
+                38 Yrs at Loom
+              </span>
+</div>
+</div>
+</div>
+<!-- Artisan Bio & Guild Credentials (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="px-3.5 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-bold tracking-wider uppercase">
+              Master Artisan Spotlight
+            </span>
+<div class="flex items-center gap-1 font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary-container text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface">4.98 Guild Score</span>
+<span>· 124 Archival Commissions</span>
+</div>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Bonwire Royal Weavers Guild · Kumasi, Ashanti Region
+          </h3>
+<blockquote class="font-headline-sm text-headline-sm text-on-surface font-normal italic leading-relaxed border-l-4 border-primary pl-4 my-1">
+            "When my shuttle passes through the warp, I am conversing with my great-grandfather who wove for King Prempeh I. The cloth remembers who you are before you wrap it around your shoulders."
+          </blockquote>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Elder Osei personally oversees the extraction of bark and mineral pigments, hand-ties the warp harnesses, and dedicates between 140 and 190 hours of manual pedal-loom labor to each 4-strip royal kente set. 100% of fair guild profit margins are deposited directly into Bonwire community educational trust funds.
+          </p>
+<div class="flex flex-wrap items-center gap-space-md pt-2">
+<a class="py-3 px-space-md rounded-full bg-inverse-surface hover:bg-inverse-surface/90 text-surface font-label-md text-label-md font-bold inline-flex items-center gap-2 shadow-md transition-all cursor-pointer" href="#">
+<span class="material-symbols-outlined text-[18px] text-secondary-container">store</span>
+<span>View Elder Mensah's Guild Archive (14 Pieces)</span>
+</a>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-tertiary text-[18px]">verified</span>
+              Fair Trade Artisan Certified via AfriWear Sovereign Foundation
+            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Details & Specifications Accordions -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-lg">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<div class="lg:col-span-4 flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm font-bold text-secondary uppercase tracking-widest">Heritage Assurance</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Atelier Specifications</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Complete transparent disclosure regarding material harvesting, dye chemistry, archival preservation, and international concierge dispatch.
+        </p>
+</div>
+<div class="lg:col-span-8 flex flex-col gap-3">
+<!-- Accordion 1: Fabric & Weave -->
+<div class="rounded-2xl bg-surface-container-low shadow-sm overflow-hidden transition-all">
+<button class="w-full p-space-md flex items-center justify-between text-left cursor-pointer hover:bg-surface-container" onclick="toggleAccordion('acc1')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">texture</span>
+</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Dimensions, Yarn Count &amp; Fiber Content</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform" id="acc1-icon">expand_more</span>
+</button>
+<div class="hidden p-space-md pt-0 text-on-surface-variant font-body-md text-body-md" id="acc1">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 py-2">
+<div class="p-3 rounded-xl bg-surface">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Composition</span>
+<p class="text-on-surface font-semibold mt-0.5">70% Hand-Spun Mulberry Silk · 30% Organic Ghanaian Cotton</p>
+</div>
+<div class="p-3 rounded-xl bg-surface">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Ceremonial Dimensions</span>
+<p class="text-on-surface font-semibold mt-0.5">Approx. 8 ft × 12 ft (96 in × 144 in) fully assembled swathe</p>
+</div>
+<div class="p-3 rounded-xl bg-surface">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Loom Strips</span>
+<p class="text-on-surface font-semibold mt-0.5">14 Interwoven narrow bands joined with hand-stitched hem</p>
+</div>
+<div class="p-3 rounded-xl bg-surface">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Colorfastness</span>
+<p class="text-on-surface font-semibold mt-0.5">Organic indigo, turmeric, madder root &amp; mineral fixative (Grade A5)</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Accordion 2: Care & Archival Storage -->
+<div class="rounded-2xl bg-surface-container-low shadow-sm overflow-hidden transition-all">
+<button class="w-full p-space-md flex items-center justify-between text-left cursor-pointer hover:bg-surface-container" onclick="toggleAccordion('acc2')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">dry_cleaning</span>
+</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Care &amp; Archival Preservation</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform" id="acc2-icon">expand_more</span>
+</button>
+<div class="hidden p-space-md pt-0 text-on-surface-variant font-body-md text-body-md" id="acc2">
+<p class="leading-relaxed mb-3">
+              Because of the natural silk filaments and vegetable dyes, this piece should never be washed in a domestic machine or submerged in water.
+            </p>
+<ul class="flex flex-col gap-2 font-body-sm text-body-sm">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[16px]">check</span>
+<span>Professional museum-grade eco dry-clean only.</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[16px]">check</span>
+<span>Store loosely rolled in the complimentary unbleached acid-free muslin storage cylinder.</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[16px]">check</span>
+<span>Low steam permitted on reverse side using a protective cotton pressing cloth.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Accordion 3: Shipping & White Glove Dispatch -->
+<div class="rounded-2xl bg-surface-container-low shadow-sm overflow-hidden transition-all">
+<button class="w-full p-space-md flex items-center justify-between text-left cursor-pointer hover:bg-surface-container" onclick="toggleAccordion('acc3')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Global White Glove Delivery &amp; Blockchain Ledger</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform" id="acc3-icon">expand_more</span>
+</button>
+<div class="hidden p-space-md pt-0 text-on-surface-variant font-body-md text-body-md" id="acc3">
+<p class="leading-relaxed mb-2">
+              Orders depart directly from our temperature-controlled Kumasi artisan warehouse. Packaged in handmade Ashanti cedar presentation cases lined with silk.
+            </p>
+<div class="p-3 bg-surface rounded-xl flex items-center justify-between text-body-sm">
+<span>Delivery Timeframe:</span>
+<span class="font-bold text-on-surface">3 to 5 business days worldwide (DHL Luxury Express)</span>
+</div>
+</div>
+</div>
+<!-- Accordion 4: Diaspora Fit Guarantee & Returns -->
+<div class="rounded-2xl bg-surface-container-low shadow-sm overflow-hidden transition-all">
+<button class="w-full p-space-md flex items-center justify-between text-left cursor-pointer hover:bg-surface-container" onclick="toggleAccordion('acc4')" type="button">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">published_with_changes</span>
+</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">30-Day Diaspora Fit Guarantee &amp; Concierge Exchange</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform" id="acc4-icon">expand_more</span>
+</button>
+<div class="hidden p-space-md pt-0 text-on-surface-variant font-body-md text-body-md" id="acc4">
+<p class="leading-relaxed">
+              We offer seamless 30-day returns or bespoke concierge adjustments. If your wedding or gala dimensions require tailoring or additional strips, our partner ateliers in London, New York, Atlanta, and Lagos provide complimentary in-person fitting consultations.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Collector Reviews & Visual Lookbook -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-xl bg-surface-container-low" id="reviewsSection">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<!-- Header & Review Breakdown -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Left Stats (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-2">
+<span class="font-label-sm text-label-sm font-bold text-secondary uppercase tracking-widest">Collector Feedback</span>
+<h3 class="font-display-md text-headline-lg text-on-surface tracking-tight">Verified Diaspora Patrons</h3>
+<div class="flex items-baseline gap-3 mt-2">
+<span class="font-display-lg text-display-lg font-bold text-on-surface">4.9</span>
+<div class="flex flex-col">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Based on 48 verified diaspora collectors</span>
+</div>
+</div>
+<!-- Progress Bars -->
+<div class="flex flex-col gap-1.5 mt-3 pr-4">
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-12">5 Star</span>
+<div class="flex-1 h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 94%"></div>
+</div>
+<span class="w-8 font-bold text-right">94%</span>
+</div>
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-12">4 Star</span>
+<div class="flex-1 h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-secondary-container rounded-full" style="width: 6%"></div>
+</div>
+<span class="w-8 font-bold text-right">6%</span>
+</div>
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+<span class="w-12">3 Star</span>
+<div class="flex-1 h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-outline-variant" style="width: 0%"></div>
+</div>
+<span class="w-8 font-bold text-right">0%</span>
+</div>
+</div>
+</div>
+<!-- Right Quick Filters (7 cols) -->
+<div class="lg:col-span-7 flex flex-col justify-end gap-3">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase mr-1">Filter by occasion:</span>
+<button class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold shadow-sm" type="button">All Occasions (48)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface hover:bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold transition-all" type="button">Weddings (32)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface hover:bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold transition-all" type="button">Black Tie Galas (11)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface hover:bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold transition-all" type="button">Coronations &amp; Investitures (5)</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+            "Every reviewer below submitted verifiable proof of event attendance and certified guild authentication registration."
+          </p>
+</div>
+</div>
+<!-- Review Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Review 1 -->
+<div class="bg-surface rounded-2xl p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">October 2024</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold leading-tight">
+              "Commanded the entire ballroom in Atlanta"
+            </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              We ordered the full ceremonial set for our traditional Ghanaian-American wedding. The silk weight and gold sheen were breathtaking under reception lighting. Elder Mensah’s signed parchment sealed the emotional gravity of the day.
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-space-md mt-space-sm border-t-0 bg-surface-container-low/50 -mx-space-md -mb-space-md p-space-md rounded-b-2xl">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary font-bold flex items-center justify-center text-label-md">
+              KA
+            </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface flex items-center gap-1">
+                Dr. Kofi &amp; Amara Boateng
+                <span class="material-symbols-outlined text-tertiary text-[15px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Atlanta, Georgia · Wedding Edition</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface rounded-2xl p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">January 2025</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold leading-tight">
+              "Worn to the Royal Albert Hall Charity Gala"
+            </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              The precision of the narrow loom stitching is extraordinary. People kept asking which Savile Row house crafted it, and I proudly explained the 300-year history of Bonwire weavers. Worth every penny of investment.
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-space-md mt-space-sm border-t-0 bg-surface-container-low/50 -mx-space-md -mb-space-md p-space-md rounded-b-2xl">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container font-bold flex items-center justify-center text-label-md">
+              OE
+            </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface flex items-center gap-1">
+                Oluwaseun E., Barrister
+                <span class="material-symbols-outlined text-tertiary text-[15px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kensington, London · Bespoke Royal</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface rounded-2xl p-space-md shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">February 2025</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold leading-tight">
+              "Delivered to Victoria Island in 48 Hours"
+            </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              White glove packaging is pristine. The cedar presentation chest keeps the herbal scent of the loom fresh. Truly the gold standard for pan-African e-commerce and luxury storytelling.
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-space-md mt-space-sm border-t-0 bg-surface-container-low/50 -mx-space-md -mb-space-md p-space-md rounded-b-2xl">
+<div class="w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary-container font-bold flex items-center justify-center text-label-md">
+              FN
+            </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface flex items-center gap-1">
+                Folashade N.
+                <span class="material-symbols-outlined text-tertiary text-[15px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ikoyi, Lagos · Standard Wrap</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- "You May Also Love" (Curated Related Pieces Carousel) -->
+<section class="w-full px-margin-mobile lg:px-margin py-space-xl">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm font-bold text-secondary uppercase tracking-widest">Pan-African High Couture</span>
+<h3 class="font-display-md text-display-md text-on-surface tracking-tight mt-1">Complete Your Regal Wardrobe</h3>
+</div>
+<a class="font-label-md text-label-md font-bold text-primary hover:text-primary-container flex items-center gap-1" href="#">
+<span>Explore All 54 Sovereign Ateliers</span>
+<span class="material-symbols-outlined text-[18px]">east</span>
+</a>
+</div>
+<!-- 4-Card Luxury Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1: Imperial Agbada -->
+<div class="group flex flex-col rounded-2xl bg-surface-container-low overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+<img alt="Imperial Agbada Gold Silk Damask, Nigeria" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrABH7lkZf9aG0DfsPETIICUwrCNSfB2Mkd-YQGTF-joLSeR6xsdCeFLgLx-foIZiY5c9vLnYrxJfBtpJPlL9UhByPypF1v4R4dtlD09nLmN27Z5qE9HTnFDM8HB1xNoQ7cvP-S81PMzQLcKsJNGZgevBTModkFwEDNh-a4QXqfkic2erTWYNlwW3uapS-2IbE2qYjfBtiseVn3bQ8T2kpem4RxMPxGm1E2Voh9IftIoAw"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-inverse-surface/85 backdrop-blur-sm text-surface font-label-sm text-label-sm font-semibold">
+              🇳🇬 Nigeria · Aso-Oke
+            </span>
+<button class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary hover:bg-primary-container text-on-primary flex items-center justify-center shadow-lg transition-transform hover:scale-110 active:scale-95 cursor-pointer" onclick="showToast('Imperial Agbada added to cart')" title="Add to shopping cart" type="button">
+<span class="material-symbols-outlined text-[20px]">keyboard_double_arrow_left</span>
+</button>
+</div>
+<div class="p-space-sm flex flex-col gap-1 flex-1 justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Lagos Royal Guild</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                Imperial Agbada Gold Silk Damask
+              </h4>
+</div>
+<div class="flex items-baseline justify-between pt-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$820 USD</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Made to Measure</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Grand Boubou Bazin Riche -->
+<div class="group flex flex-col rounded-2xl bg-surface-container-low overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+<img alt="Grand Boubou Bazin Riche, Senegal" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrA_bzZvnWfRrROy1Rb8CuLttgtZ6PdRSTSHv0z9FTH-g1F6OJaUyij6lyW3LH9UXSM8roQTKNcjHDqTFnfrsNwLfLfGNGFsnE8-a4tpaO6tUb0Sh7F8Jk3SSs_vyvRMXBNNyPNBfBW8yhClue0AMdDrdwM5LDhupE-t2izyV7SB_FkOMwXa5ledt4rZmDlghB7z-c4Mt6OO2cKtCkR2pOSeQhzNZz0qafAMq4dr0Yf5"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-inverse-surface/85 backdrop-blur-sm text-surface font-label-sm text-label-sm font-semibold">
+              🇸🇳 Senegal · Dakar
+            </span>
+<button class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary hover:bg-primary-container text-on-primary flex items-center justify-center shadow-lg transition-transform hover:scale-110 active:scale-95 cursor-pointer" onclick="showToast('Grand Boubou added to cart')" title="Add to shopping cart" type="button">
+<span class="material-symbols-outlined text-[20px]">keyboard_double_arrow_left</span>
+</button>
+</div>
+<div class="p-space-sm flex flex-col gap-1 flex-1 justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Atelier Thiès</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                Grand Boubou Bazin Riche
+              </h4>
+</div>
+<div class="flex items-baseline justify-between pt-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$590 USD</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">In Stock</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Moroccan Velvet Kaftan -->
+<div class="group flex flex-col rounded-2xl bg-surface-container-low overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+<img alt="Terracotta Moroccan Velvet Kaftan, Morocco" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrC3zvHcFGj2R2gCoIIt5ajZN_cqH9tKYxr6aHAknJH9fU8uGYNkgHNPkNMD4RGT16k1Nc9txIbDM98sYoqu7TLZK3QAWcTJS6QY95uiDFhFPibkJddC2MSrwgnlDNUC42XieG7aiHD54heyxdOGq8kx6dOx-BOKEz2HstgWEQgn6eyxOTwD__AhaB8Co6TijIhu7OOXqk6xQzxDW0wq1dpWXqazGA44OFiDKdLg_3tI1w"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-inverse-surface/85 backdrop-blur-sm text-surface font-label-sm text-label-sm font-semibold">
+              🇲🇦 Morocco · Fes
+            </span>
+<button class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary hover:bg-primary-container text-on-primary flex items-center justify-center shadow-lg transition-transform hover:scale-110 active:scale-95 cursor-pointer" onclick="showToast('Moroccan Kaftan added to cart')" title="Add to shopping cart" type="button">
+<span class="material-symbols-outlined text-[20px]">keyboard_double_arrow_left</span>
+</button>
+</div>
+<div class="p-space-sm flex flex-col gap-1 flex-1 justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Medina Embroiderers</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                Terracotta Velvet Sfifa Kaftan
+              </h4>
+</div>
+<div class="flex items-baseline justify-between pt-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$740 USD</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Hand Braided</span>
+</div>
+</div>
+</div>
+<!-- Card 4: Habesha Kemis Royal Silk Gown -->
+<div class="group flex flex-col rounded-2xl bg-surface-container-low overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="relative aspect-[3/4] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" data-alt="Editorial portrait of an elegant Ethiopian woman wearing a delicate handwoven white and gold Habesha Kemis ceremonial royal gown with colorful Tibeb geometric border embroidery in a sunlit palace room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcAGpfE3Baqy3-n2CxAy3SUsQVtUZUUAzLqcWNs9zfoa-w_4iSvPFztgXwg4e8ZGJXY9mqyzDfTqNXrsR3AYj5Vn98gDC04E9prHwR1n6nXgeZl7hbBi4LtJ0LNNVnSI8j1a9yWiElQQVgZJEhClTnyXIl4KsnPYqcrRH4p7nosyu35sTsc0oeoQxWl3MUMxg8jnxtCViFghQHqegj2MRq8SzQaTDCOOkGjEDmjUJk"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-inverse-surface/85 backdrop-blur-sm text-surface font-label-sm text-label-sm font-semibold">
+              🇪🇹 Ethiopia · Addis Ababa
+            </span>
+<button class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-primary hover:bg-primary-container text-on-primary flex items-center justify-center shadow-lg transition-transform hover:scale-110 active:scale-95 cursor-pointer" onclick="showToast('Habesha Kemis added to cart')" title="Add to shopping cart" type="button">
+<span class="material-symbols-outlined text-[20px]">keyboard_double_arrow_left</span>
+</button>
+</div>
+<div class="p-space-sm flex flex-col gap-1 flex-1 justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Sheba Guild</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                Habesha Kemis Royal Silk Gown
+              </h4>
+</div>
+<div class="flex items-baseline justify-between pt-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$610 USD</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tibeb Woven</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mobile Sticky Bottom Bar Preview Blueprint -->
+<div class="fixed bottom-0 left-0 w-full z-40 bg-surface/95 backdrop-blur-xl shadow-2xl p-space-sm flex items-center justify-between gap-space-sm md:hidden">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-11 h-11 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover object-top" data-alt="Micro thumbnail of the Royal Ashanti Kente cloth ceremonial set" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMwOGlJRjyJWj6twrnfjbWGVk8TqMnUoEa5mHL4KPNPXZv3vBCZAtM0DI0dLO74YEa3Lni05n3yxi5UC7SLCJ79LxwVoOAjou76mcDhqp-wtuzY9wU_RShedzTOKU7i2Lh8FU7YvIj9PhoU9BX0noq2NvqV1GHovgt1g96olhdonZ4wvPAFQpEPCggAM7UX-lP26uAalPDsjumGx9MCc4XlHGivZ_NV9iuHn4VzwJc"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm font-bold text-on-surface truncate">Royal Ashanti Kente</span>
+<span class="font-label-md text-label-md font-bold text-primary">$680 USD</span>
+</div>
+</div>
+<button class="py-2.5 px-5 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-bold flex items-center gap-1.5 shrink-0 shadow-md" onclick="showToast('Added to bag!')" type="button">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>Add to Bag</span>
+</button>
+</div>
+<!-- Interactive Modal: Size & Drape Protocol (Hidden by default) -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-inverse-surface/60 backdrop-blur-sm" id="sizeGuideModal">
+<div class="relative w-full max-w-2xl bg-surface rounded-3xl p-space-lg shadow-2xl overflow-y-auto max-h-[90vh]">
+<div class="flex items-center justify-between pb-space-sm border-b-0">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Ashanti Protocol</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Ceremonial Wrap &amp; Fit Protocol</h3>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center cursor-pointer" onclick="document.getElementById('sizeGuideModal').classList.add('hidden')" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-space-md mt-space-md text-on-surface-variant font-body-sm text-body-sm">
+<p>
+          Traditional Kente is delivered as an unstitched or loosely basted full royal swathe allowing customized draping according to your height, build, and event formality.
+        </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="p- space-sm p-4 rounded-2xl bg-surface-container">
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface mb-1">Men’s Full Regalia</h4>
+<p class="mb-2">Recommended for wearers 5'7" to 6'4". Measures 8ft width by 12ft length. Wraps over left shoulder leaving the right arm unencumbered in classical royal Asante fashion.</p>
+<span class="px-2 py-0.5 rounded bg-surface font-label-sm text-label-sm font-semibold text-secondary">Recommended: Size L or XL</span>
+</div>
+<div class="p-4 rounded-2xl bg-surface-container">
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface mb-1">Women’s 2-Piece Ensemble</h4>
+<p class="mb-2">Comprises 2 separate woven panels (one lower wrap skirt and one upper shawl/kaba stole). Allows custom tailoring to precise bust and hip contours.</p>
+<span class="px-2 py-0.5 rounded bg-surface font-label-sm text-label-sm font-semibold text-secondary">Recommended: Size S or M</span>
+</div>
+</div>
+<div class="p-4 rounded-2xl bg-secondary-fixed/50 flex items-start gap-3 text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px] text-secondary mt-0.5">info</span>
+<p class="text-body-sm">
+<strong>Bespoke Tailoring Concierge:</strong> Select "Bespoke" at checkout if you would like your set custom cut and lined with hypoallergenic Italian silk by our master tailors prior to dispatch.
+          </p>
+</div>
+<button class="w-full py-3 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-bold mt-2 cursor-pointer" onclick="document.getElementById('sizeGuideModal').classList.add('hidden')" type="button">
+          Confirm &amp; Return to Garment
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive Micro-Toast Notification -->
+<div class="fixed bottom-24 right-6 z-50 transform translate-y-12 opacity-0 pointer-events-none transition-all duration-300 bg-inverse-surface text-surface px-5 py-3 rounded-full shadow-2xl flex items-center gap-3 font-label-md text-label-md" id="toastNotification">
+<span class="material-symbols-outlined text-secondary-container text-[20px]">check_circle</span>
+<span id="toastMessage">Set added to collection</span>
+</div>
+<!-- Vanilla Interaction Scripts -->
+<script>
+    function updateMainImage(src, alt, btn) {
+      const img = document.getElementById('mainGalleryImage');
+      if (img) {
+        img.src = src;
+        img.setAttribute('data-alt', alt);
+      }
+      // Update active thumbnail outline
+      const track = document.getElementById('thumbnailTrack');
+      if (track) {
+        const buttons = track.getElementsByTagName('button');
+        for (let i = 0; i < buttons.length; i++) {
+          buttons[i].classList.remove('ring-2', 'ring-primary-container');
+        }
+      }
+      btn.classList.add('ring-2', 'ring-primary-container');
+    }
+
+    function selectSwatch(motifName, btn) {
+      document.getElementById('selectedMotifLabel').innerText = motifName;
+      const allSwatches = document.querySelectorAll('.swatch-btn');
+      allSwatches.forEach(s => {
+        s.classList.remove('ring-2', 'ring-primary-container', 'bg-surface-container');
+        s.classList.add('bg-surface-container-low', 'ring-0');
+        const check = s.querySelector('.material-symbols-outlined');
+        if (check) check.remove();
+      });
+      btn.classList.add('ring-2', 'ring-primary-container', 'bg-surface-container');
+      btn.classList.remove('bg-surface-container-low', 'ring-0');
+    }
+
+    function selectSize(sizeName, btn) {
+      const allSizes = document.querySelectorAll('.size-btn');
+      allSizes.forEach(s => {
+        s.classList.remove('bg-primary', 'text-on-primary', 'ring-2', 'ring-primary-container', 'shadow-md');
+        s.classList.add('bg-surface-container-low', 'text-on-surface');
+      });
+      btn.classList.remove('bg-surface-container-low', 'text-on-surface');
+      btn.classList.add('bg-primary', 'text-on-primary', 'ring-2', 'ring-primary-container', 'shadow-md');
+    }
+
+    function toggleAccordion(id) {
+      const target = document.getElementById(id);
+      const icon = document.getElementById(id + '-icon');
+      if (target.classList.contains('hidden')) {
+        target.classList.remove('hidden');
+        if (icon) icon.innerText = 'expand_less';
+      } else {
+        target.classList.add('hidden');
+        if (icon) icon.innerText = 'expand_more';
+      }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toastNotification');
+      const text = document.getElementById('toastMessage');
+      if (toast && text) {
+        text.innerText = message;
+        toast.classList.remove('translate-y-12', 'opacity-0', 'pointer-events-none');
+        setTimeout(() => {
+          toast.classList.add('translate-y-12', 'opacity-0', 'pointer-events-none');
+        }, 3200);
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-inverse-surface text-inverse-on-surface relative"><div class="w-full h-1 flex"><div class="h-full flex-1 bg-primary-container"></div><div class="h-full flex-1 bg-secondary-container"></div><div class="h-full flex-1 bg-inverse-surface"></div><div class="h-full flex-1 bg-tertiary-container"></div></div><div class="w-full px-margin-mobile lg:px-margin pt-space-xl pb-space-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-space-xl mb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-1.5"><span class="font-headline-md text-headline-md tracking-tight text-surface font-medium">Afri</span><span class="font-headline-md text-headline-md tracking-tight text-secondary-container font-bold">Wear</span></div><p class="font-body-md text-body-md text-outline-variant max-w-sm leading-relaxed">The premier digital marketplace for authentic African luxury couture, bespoke artisanal textiles, and heritage footwear across all 54 sovereign nations.</p><div class="flex items-center gap-space-sm pt-space-xs"><a aria-label="Global Network" class="w-9 h-9 rounded-full bg-surface/10 hover:bg-primary-container flex items-center justify-center text-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">public</span></a><a aria-label="Editorial Lookbook" class="w-9 h-9 rounded-full bg-surface/10 hover:bg-primary-container flex items-center justify-center text-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">auto_stories</span></a><a aria-label="Craft Hub" class="w-9 h-9 rounded-full bg-surface/10 hover:bg-primary-container flex items-center justify-center text-surface transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">diamond</span></a></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-secondary-fixed font-bold tracking-wider uppercase">Shop</span><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="afriwear-the-collection-shop" href="#">New Arrivals</a><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="afriwear-the-collection-shop" href="#">Woven Couture</a><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="afriwear-the-collection-shop" href="#">Artisanal Jewelry</a><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="regions" href="#">Regional Archives</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-secondary-fixed font-bold tracking-wider uppercase">Help</span><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="stories" href="#">Bespoke Fitting</a><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="afriwear-the-collection-shop" href="#">Global Shipping</a><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="afriwear-product-page-details" href="#">Artisan Provenance</a><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="stories" href="#">Concierge Support</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-secondary-fixed font-bold tracking-wider uppercase">Company</span><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="stories" href="#">The Manifesto</a><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="stories" href="#">Heritage Guild</a><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="stories" href="#">Sustainability</a><a class="font-body-sm text-body-sm text-outline-variant hover:text-surface transition-colors" data-path="sell-on-afriwear" href="#">Partner Boutiques</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-secondary-fixed font-bold tracking-wider uppercase">Salon Gazette</span><p class="font-body-sm text-body-sm text-outline-variant">Curated lookbooks and private salon invitations.</p><div class="flex flex-col gap-2 mt-1"><input class="px-space-md py-2 rounded-full bg-surface/10 font-body-sm text-body-sm text-surface placeholder:text-outline-variant focus:outline-none focus:ring-1 focus:ring-secondary-fixed" placeholder="Enter your email" type="email"/><button class="px-space-md py-2 rounded-full bg-primary-container hover:bg-primary font-label-md text-label-md text-on-primary font-bold transition-colors" type="button">Subscribe</button></div></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-wrap items-center gap-space-sm"><span class="font-label-sm text-label-sm text-outline-variant uppercase tracking-wider">Accepted Settlements:</span><div class="flex items-center gap-2"><span class="px-2.5 py-1 rounded bg-surface/10 font-label-sm text-label-sm font-semibold text-secondary-fixed">M-Pesa</span><span class="px-2.5 py-1 rounded bg-surface/10 font-label-sm text-label-sm font-semibold text-surface">Flutterwave</span><span class="px-2.5 py-1 rounded bg-surface/10 font-label-sm text-label-sm font-semibold text-surface">Apple Pay</span><span class="px-2.5 py-1 rounded bg-surface/10 font-label-sm text-label-sm font-semibold text-surface">Visa / MC</span></div></div><div class="font-body-sm text-body-sm text-outline-variant text-center md:text-right">© 2025 AfriWear International Ltd. All Pan-African Rights Reserved.</div></div></div></footer></body></html>

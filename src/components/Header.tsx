@@ -1,50 +1,145 @@
-import { ShoppingCart, Menu, X } from 'lucide-react';
-import { useAppSelector } from '../store/hooks';
+'use client';
 
-interface HeaderProps {
-  onCartClick: () => void;
-  mobileMenuOpen: boolean;
-  onToggleMenu: () => void;
-}
+import { useState } from 'react';
+import Link from 'next/link';
+import { usePathname, useRouter } from 'next/navigation';
+import { Menu, Search, ShoppingBag, UserRound, X } from 'lucide-react';
+import { useAppDispatch, useAppSelector } from '@/store/hooks';
+import { openCart } from '@/store/uiSlice';
+import { accountsEnabled } from '@/lib/supabase/client';
+import { initials, useUser } from './account/useUser';
 
-export default function Header({ onCartClick, mobileMenuOpen, onToggleMenu }: HeaderProps) {
+const navItems = [
+  { label: 'Shop', href: '/shop' },
+  { label: 'Regions', href: '/#regions' },
+  { label: 'Stories', href: '/#stories' },
+  { label: 'Sell on AfriWear', href: '/sell' },
+];
+
+export default function Header() {
+  const dispatch = useAppDispatch();
+  const router = useRouter();
+  const pathname = usePathname();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [query, setQuery] = useState('');
+
+  const { user } = useUser();
   const cartItemCount = useAppSelector((state) =>
     state.cart.items.reduce((sum, item) => sum + item.quantity, 0),
   );
 
-  return (
-    <header className="bg-espresso text-sand-light sticky top-0 z-50 shadow-lg">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 sm:h-20">
-          <div className="flex items-center gap-3">
-            <button onClick={onToggleMenu} className="md:hidden" aria-label="Menu">
-              {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
-            <div className="flex flex-col leading-none">
-              <h1 className="text-2xl sm:text-3xl font-display font-extrabold tracking-tight">
-                Afri<span className="text-gold">Wear</span>
-              </h1>
-              <span className="hidden sm:block text-[11px] tracking-[0.25em] uppercase text-sand/70">
-                African Traditional Wear
-              </span>
-            </div>
-          </div>
+  const search = (e: React.FormEvent) => {
+    e.preventDefault();
+    const q = query.trim();
+    router.push(q ? `/shop?q=${encodeURIComponent(q)}` : '/shop');
+    setMenuOpen(false);
+  };
 
+  const searchBox = (
+    <form onSubmit={search} role="search" className="relative flex items-center w-full">
+      <Search size={18} className="absolute left-space-md text-on-surface-variant pointer-events-none" />
+      <input
+        type="search"
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+        placeholder="Search kente, agbada, boubou…"
+        aria-label="Search the collection"
+        className="w-full h-11 pl-11 pr-space-md bg-surface-container-low rounded-full font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-primary-container transition-all"
+      />
+    </form>
+  );
+
+  return (
+    <header className="sticky top-0 z-40 w-full bg-surface/90 backdrop-blur-xl shadow-[0_1px_12px_rgba(43,22,10,0.05)]">
+      <div className="h-20 max-w-[1440px] mx-auto px-margin-mobile lg:px-margin flex items-center justify-between gap-space-md">
+        <div className="flex items-center gap-space-lg">
           <button
-            onClick={onCartClick}
-            className="relative p-2.5 hover:bg-espresso-light rounded-full transition"
-            aria-label="Open cart"
+            onClick={() => setMenuOpen(!menuOpen)}
+            className="xl:hidden w-11 h-11 -ml-space-sm flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-high"
+            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={menuOpen}
           >
-            <ShoppingCart size={24} />
-            {cartItemCount > 0 && (
-              <span className="absolute -top-0.5 -right-0.5 bg-terracotta text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">
-                {cartItemCount}
+            {menuOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
+          <Link
+            href="/"
+            className="flex items-center gap-1 px-space-md py-1.5 rounded-full bg-inverse-surface shadow-sm"
+            aria-label="AfriWear home"
+          >
+            <span className="font-headline-sm text-headline-sm tracking-tight text-surface-container-lowest font-medium">
+              Afri
+            </span>
+            <span className="font-headline-sm text-headline-sm tracking-tight text-secondary-container font-bold">
+              Wear
+            </span>
+          </Link>
+          <nav className="hidden xl:flex items-center gap-space-lg">
+            {navItems.map(({ label, href }) => {
+              const active = href === pathname;
+              return (
+                <Link
+                  key={label}
+                  href={href}
+                  className={
+                    active
+                      ? 'font-label-lg text-label-lg text-primary underline underline-offset-8 decoration-2 decoration-primary-container'
+                      : 'font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors'
+                  }
+                >
+                  {label}
+                </Link>
+              );
+            })}
+          </nav>
+        </div>
+
+        <div className="hidden md:flex flex-1 max-w-md">{searchBox}</div>
+
+        <div className="flex items-center gap-space-sm">
+          {accountsEnabled && (
+            <Link
+              href={user ? '/account' : '/account/sign-in'}
+              aria-label={user ? 'Your account' : 'Sign in'}
+              className="flex items-center gap-2 h-11 pl-1 pr-1 sm:pr-space-md rounded-full hover:bg-surface-container-high transition-colors"
+            >
+              <span className="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md">
+                {user ? initials(user) : <UserRound size={18} />}
               </span>
-            )}
+              <span className="hidden sm:inline font-label-md text-label-md text-on-surface">
+                {user ? 'Account' : 'Sign in'}
+              </span>
+            </Link>
+          )}
+          <button
+            onClick={() => dispatch(openCart())}
+            className="flex items-center gap-2 h-11 px-space-md bg-surface-container-high hover:bg-surface-container-highest rounded-full transition-colors"
+            aria-label={`Open shopping bag (${cartItemCount} items)`}
+          >
+            <ShoppingBag size={20} className="text-primary" />
+            <span className="font-label-sm text-label-sm text-primary">{cartItemCount}</span>
           </button>
         </div>
       </div>
-      <div className="h-1.5 kente-strip" />
+
+      {menuOpen && (
+        <div className="xl:hidden border-t border-outline-variant/40 bg-surface px-margin-mobile lg:px-margin py-space-md space-y-space-md">
+          <div className="md:hidden">{searchBox}</div>
+          <nav className="flex flex-col">
+            {navItems.map(({ label, href }) => (
+              <Link
+                key={label}
+                href={href}
+                onClick={() => setMenuOpen(false)}
+                className="py-space-sm font-label-lg text-label-lg text-on-surface hover:text-primary"
+              >
+                {label}
+              </Link>
+            ))}
+          </nav>
+        </div>
+      )}
+
+      <div className="h-1 kente-strip" />
     </header>
   );
 }

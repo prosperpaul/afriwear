@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_minimal_checkout" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-secondary-container": "#714800",
+          "on-secondary": "#ffffff",
+          "on-error": "#ffffff",
+          "surface": "#fff8f6",
+          "on-primary": "#ffffff",
+          "secondary-container": "#feb64e",
+          "background": "#fff8f6",
+          "error-container": "#ffdad6",
+          "on-secondary-fixed": "#2a1800",
+          "secondary-fixed": "#ffddb5",
+          "secondary": "#835400",
+          "outline-variant": "#e1bfb5",
+          "on-primary-fixed": "#390c00",
+          "outline": "#8d7168",
+          "on-secondary-fixed-variant": "#643f00",
+          "secondary-fixed-dim": "#ffb956",
+          "on-tertiary-container": "#e7f8ca",
+          "on-tertiary-fixed-variant": "#3d4b2a",
+          "on-surface-variant": "#59413a",
+          "surface-container-highest": "#ffdbca",
+          "primary": "#9b3100",
+          "surface-container-low": "#fff1eb",
+          "tertiary": "#4c5a38",
+          "error": "#ba1a1a",
+          "surface-tint": "#aa3600",
+          "on-error-container": "#93000a",
+          "on-surface": "#2b160a",
+          "on-tertiary-fixed": "#131f04",
+          "on-background": "#2b160a",
+          "inverse-on-surface": "#ffede5",
+          "surface-bright": "#fff8f6",
+          "on-primary-container": "#ffeee9",
+          "tertiary-fixed": "#d8e9bc",
+          "tertiary-fixed-dim": "#bccda1",
+          "primary-container": "#c1440e",
+          "primary-fixed-dim": "#ffb59c",
+          "primary-fixed": "#ffdbcf",
+          "surface-dim": "#fad2be",
+          "surface-variant": "#ffdbca",
+          "surface-container": "#ffeae0",
+          "on-tertiary": "#ffffff",
+          "surface-container-high": "#ffe2d5",
+          "tertiary-container": "#64734e",
+          "inverse-surface": "#432b1d",
+          "surface-container-lowest": "#ffffff",
+          "inverse-primary": "#ffb59c",
+          "on-primary-fixed-variant": "#822800"
+        },
+        "borderRadius": {
+          "DEFAULT": "1rem",
+          "lg": "2rem",
+          "xl": "3rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-xs": "0.25rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem",
+          "margin": "3rem",
+          "gutter": "1.5rem",
+          "space-lg": "1.75rem",
+          "gutter-mobile": "1rem",
+          "margin-mobile": "1.25rem",
+          "space-xl": "3rem"
+        },
+        "fontFamily": {
+          "label-md": ["Plus Jakarta Sans"],
+          "display-lg": ["Playfair Display"],
+          "label-sm": ["Plus Jakarta Sans"],
+          "body-lg": ["Plus Jakarta Sans"],
+          "headline-lg": ["Playfair Display"],
+          "label-lg": ["Plus Jakarta Sans"],
+          "display-md-mobile": ["Playfair Display"],
+          "headline-sm": ["Playfair Display"],
+          "display-lg-mobile": ["Playfair Display"],
+          "headline-md": ["Playfair Display"],
+          "display-md": ["Playfair Display"],
+          "body-sm": ["Plus Jakarta Sans"],
+          "body-md": ["Plus Jakarta Sans"]
+        },
+        "fontSize": {
+          "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600"}],
+          "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+          "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "700"}],
+          "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+          "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+          "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600"}],
+          "display-md-mobile": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+          "headline-sm": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+          "headline-md": ["26px", {"lineHeight": "34px", "fontWeight": "500"}],
+          "display-md": ["44px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+          "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+          "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+        }
+      }
+    }
+  }</script></head><body class="bg-background font-body-md text-body-md text-on-background min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 bg-inverse-surface text-inverse-on-surface shadow-[0_4px_20px_rgba(43,22,10,0.12)]"><div class="h-20 w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin flex items-center justify-between"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-1 group" data-path="cart" href="#"><span class="font-display-md text-display-md-mobile md:text-headline-lg tracking-wider text-surface">Afri</span><span class="font-display-md text-display-md-mobile md:text-headline-lg tracking-wider text-secondary-container italic">Wear</span></a><div class="h-5 w-px bg-surface-container-highest/30 hidden sm:block"></div><div class="hidden sm:flex items-center gap-space-xs text-secondary-container"><span class="material-symbols-outlined text-[18px]">lock</span><span class="font-label-sm text-label-sm uppercase tracking-widest">Secure Checkout</span></div></div><div class="flex items-center gap-space-md sm:gap-space-lg"><div class="hidden lg:flex items-center gap-space-xs text-inverse-on-surface/80"><span class="material-symbols-outlined text-[16px] text-tertiary-fixed">verified_user</span><span class="font-label-sm text-label-sm tracking-wide">256-Bit SSL Encrypted</span></div><div class="flex items-center gap-space-xs text-inverse-on-surface/90"><span class="material-symbols-outlined text-[18px] text-secondary-container">support_agent</span><div class="hidden md:flex flex-col text-left"><span class="font-label-sm text-label-sm text-inverse-on-surface/60 uppercase">Concierge Support</span><span class="font-label-md text-label-md text-surface">+233 30 200 4400</span></div></div></div></div></header><main class="w-full flex-grow pt-20 bg-background"><div class="flex flex-col w-full">
+<!-- Top Sovereign Assurance Bar -->
+<div class="w-full bg-surface-container py-space-sm">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin flex flex-wrap items-center justify-between text-on-surface-variant font-label-sm text-label-sm gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+</span>
+<span class="tracking-wide">Direct Guild Provenance: Authentic Handwoven Regalia from Bonwire &amp; Fez</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="flex items-center gap-1 text-primary font-semibold">
+<span class="material-symbols-outlined text-[16px]">lock</span> Escrow Custody Protection
+        </span>
+<span class="hidden sm:inline text-outline-variant">•</span>
+<span class="hidden sm:inline">Delivered Duty Paid (DDP London)</span>
+</div>
+</div>
+</div>
+<!-- Decorative Signature Kente Ribbon -->
+<div class="w-full h-1 flex">
+<div class="h-full flex-1 bg-primary"></div>
+<div class="h-full flex-1 bg-secondary-container"></div>
+<div class="h-full flex-1 bg-tertiary"></div>
+<div class="h-full flex-1 bg-primary-container"></div>
+<div class="h-full flex-1 bg-secondary"></div>
+</div>
+<!-- Main Editorial Checkout Canvas -->
+<div class="w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin py-space-lg lg:py-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg xl:gap-space-xl items-start">
+<!-- ================= LEFT COLUMN: STEP-BY-STEP CHECKOUT (7 Cols) ================= -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<!-- Navigation breadcrumb & contextual greeting -->
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2 font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">
+<a class="hover:text-primary transition-colors" href="#">Bag</a>
+<span>/</span>
+<span class="text-primary font-bold">Diplomatic Protocol Checkout</span>
+<span>/</span>
+<span class="text-outline-variant">Confirmation</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-high px-3 py-1 rounded-full text-secondary font-semibold">
+            Session: #AFR-9042
+          </span>
+</div>
+<!-- ================= STEP 01: CONTACT INFORMATION ================= -->
+<section class="bg-surface-container-lowest rounded-lg p-space-md sm:p-space-lg shadow-sm">
+<div class="flex items-center justify-between pb-space-sm mb-space-md">
+<div class="flex items-center gap-3">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold">
+                01
+              </span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Contact &amp; Collector Credentials</h2>
+</div>
+<span class="text-tertiary flex items-center gap-1 font-label-sm text-label-sm bg-tertiary-fixed/40 px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px]">lock_person</span> Verified Escrow Link
+            </span>
+</div>
+<!-- Express Checkout Wallet Buttons -->
+<div class="mb-space-md">
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-space-xs">
+              Express Sovereign Settlement:
+            </p>
+<div class="grid grid-cols-3 gap-space-sm">
+<button class="flex items-center justify-center gap-1.5 py-3 px-4 rounded-full bg-on-surface text-surface hover:opacity-95 transition-opacity shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">phone_iphone</span>
+<span class="font-label-md text-label-md">Apple Pay</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 py-3 px-4 rounded-full bg-[#0aa5db] text-white hover:opacity-95 transition-opacity shadow-sm" type="button">
+<span class="font-label-md text-label-md font-bold tracking-tight">Paystack</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 py-3 px-4 rounded-full bg-[#003087] text-white hover:opacity-95 transition-opacity shadow-sm" type="button">
+<span class="font-label-md text-label-md italic font-bold">PayPal</span>
+</button>
+</div>
+</div>
+<!-- Divider -->
+<div class="relative flex items-center justify-center my-space-md">
+<div class="w-full h-px bg-surface-container-high"></div>
+<span class="absolute bg-surface-container-lowest px-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">
+              Or enter diaspora collector credentials
+            </span>
+</div>
+<!-- Form Fields -->
+<div class="space-y-space-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">
+                Collector Email Address (For Provenance Ledger &amp; Tracking)
+              </label>
+<div class="relative flex items-center">
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" type="email" value="amara.okafor@diaspora-curations.co.uk"/>
+<span class="absolute right-4 text-tertiary flex items-center">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+</span>
+</div>
+</div>
+<!-- Checkbox toggles with bespoke styling -->
+<div class="space-y-space-xs pt-1">
+<label class="flex items-start gap-3 cursor-pointer group">
+<input checked="" class="mt-1 w-4 h-4 rounded text-primary accent-primary bg-surface-container-low focus:ring-0 cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant group-hover:text-on-surface transition-colors">
+                  Keep me updated on master weaver drops, loom reserving lists &amp; private salon invitations in London &amp; Lagos.
+                </span>
+</label>
+<label class="flex items-start gap-3 cursor-pointer group">
+<input checked="" class="mt-1 w-4 h-4 rounded text-primary accent-primary bg-surface-container-low focus:ring-0 cursor-pointer" id="accountToggle" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant group-hover:text-on-surface transition-colors">
+                  Create an AfriWear Collector Account for 1-click escrow checkout &amp; private vault archives.
+                </span>
+</label>
+</div>
+<!-- Revealed Password Field -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container-low mt-space-sm space-y-space-xs" id="passwordSection">
+<div class="flex items-center justify-between">
+<label class="block font-label-sm text-label-sm text-on-surface uppercase tracking-wider">
+                  Create Master Vault Password
+                </label>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">Strength: High Sovereign</span>
+</div>
+<input class="w-full rounded-full bg-surface-container-lowest px-space-md py-2.5 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary" type="password" value="••••••••••••••••"/>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden flex gap-1 pt-0.5">
+<div class="h-full w-1/3 bg-tertiary rounded-full"></div>
+<div class="h-full w-1/3 bg-tertiary rounded-full"></div>
+<div class="h-full w-1/3 bg-tertiary rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= STEP 02: SOVEREIGN SHIPPING ADDRESS ================= -->
+<section class="bg-surface-container-lowest rounded-lg p-space-md sm:p-space-lg shadow-sm">
+<div class="flex items-center justify-between pb-space-sm mb-space-md">
+<div class="flex items-center gap-3">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold">
+                02
+              </span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Delivery &amp; Destination Protocol</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">flight_takeoff</span> Direct Guild Dispatch
+            </span>
+</div>
+<div class="space-y-space-md">
+<!-- Sovereign Country Selector -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">
+                Destination Nation / Territory
+              </label>
+<div class="relative">
+<select class="w-full appearance-none rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer pr-10">
+<option selected="">United Kingdom (Direct Embassy &amp; Diplomatic Hub)</option>
+<option>United States (Atlanta, New York, DC Hub)</option>
+<option>Nigeria (Lagos Island / Abuja Diplomatic Zone)</option>
+<option>Ghana (Accra / Kumasi Guild Handover)</option>
+<option>France (Paris / Côte d'Ivoire Corridor)</option>
+</select>
+<div class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Name Fields -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">Honorific &amp; Full Name</label>
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="Dr. Amara Okafor"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">Collector Title / Reference (Optional)</label>
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" placeholder="e.g. Fellow of African Heritage Arts" type="text"/>
+</div>
+</div>
+<!-- Address 1 -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">Street Address</label>
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="42 Kensington Palace Gardens"/>
+</div>
+<!-- Address 2 -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">Suite / Apartment / Private Mews</label>
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="Apartment 4B, The Sovereign Mews"/>
+</div>
+<!-- City, Postal Code -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">City / Borough</label>
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="London"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">Postcode</label>
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="W8 4QP"/>
+</div>
+</div>
+<!-- Telephone for Courier Concierge -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">
+                Diplomatic Courier SMS Alert Phone
+              </label>
+<div class="flex">
+<span class="inline-flex items-center px-4 rounded-l-full bg-surface-container font-label-md text-label-md text-on-surface">
+                  🇬🇧 +44
+                </span>
+<input class="w-full rounded-r-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" type="tel" value="7911 123456"/>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Used solely for DHL White Glove secure delivery window pin code verification.
+              </p>
+</div>
+<!-- Save Address Toggle -->
+<label class="flex items-center gap-3 cursor-pointer pt-1">
+<input checked="" class="w-4 h-4 rounded text-primary accent-primary bg-surface-container-low cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface">Save to Collector Address Vault for future bespoke garments</span>
+</label>
+</div>
+</section>
+<!-- ================= STEP 03: DELIVERY METHOD ================= -->
+<section class="bg-surface-container-lowest rounded-lg p-space-md sm:p-space-lg shadow-sm">
+<div class="flex items-center justify-between pb-space-sm mb-space-md">
+<div class="flex items-center gap-3">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold">
+                03
+              </span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Heritage White-Glove Dispatch</h2>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[16px]">eco</span> 100% Carbon Neutral
+            </span>
+</div>
+<div class="space-y-space-md">
+<!-- Option A: DHL Express Diplomatic (Selected) -->
+<label class="block p-space-md rounded-DEFAULT bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer relative shadow-sm">
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<input checked="" class="mt-1 w-4 h-4 text-primary accent-primary" name="delivery_method" type="radio"/>
+<div>
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-headline-sm text-headline-sm text-on-surface">DHL Express Diplomatic Courier</span>
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded-full font-label-sm text-label-sm uppercase">Curator Choice</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                      Delivered in 3–5 Business Days (Estimated arrival: Oct 28 – Oct 30)
+                    </p>
+<div class="flex flex-wrap items-center gap-space-sm mt-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-tertiary">check</span> Acid-free archive box</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-tertiary">check</span> Elder Provenance Parchment</span>
+</div>
+</div>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary font-bold shrink-0">$25.00 USD</span>
+</div>
+</label>
+<!-- Option B: Bespoke Courier -->
+<label class="block p-space-md rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container-low transition-colors cursor-pointer relative shadow-sm">
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<input class="mt-1 w-4 h-4 text-primary accent-primary" name="delivery_method" type="radio"/>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Master Guild Atelier Direct (Bespoke Handover)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                      Dedicated fitting valet brings garments directly to your residence with tailoring assistance in London, Atlanta, Paris, or Lagos.
+                    </p>
+</div>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold shrink-0">$60.00 USD</span>
+</div>
+</label>
+</div>
+</section>
+<!-- ================= STEP 04: PAYMENT & ESCROW ================= -->
+<section class="bg-surface-container-lowest rounded-lg p-space-md sm:p-space-lg shadow-sm">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<div class="flex items-center gap-3">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold">
+                04
+              </span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Escrow Payment &amp; Settlement</h2>
+</div>
+<div class="flex items-center gap-1 text-tertiary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span>PCI-DSS Certified</span>
+</div>
+</div>
+<!-- Escrow Explanation Banner -->
+<div class="bg-surface-container p-space-sm sm:p-space-md rounded-DEFAULT flex items-start gap-3 mb-space-md">
+<span class="material-symbols-outlined text-secondary text-[24px] shrink-0 mt-0.5">account_balance</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block font-bold">AfriWear Sovereign Escrow Guarantee</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Your settlement is safely secured in escrow. Funds are released to the Bonwire &amp; Fez master weaver guilds only after you confirm the unboxing and tailored fit of your royal attire.
+              </p>
+</div>
+</div>
+<!-- Payment Tabs (Scriptable switch) -->
+<div class="flex border-b border-surface-container-high mb-space-md overflow-x-auto gap-2">
+<button class="tab-btn px-4 py-2.5 font-label-md text-label-md rounded-t-DEFAULT border-b-2 border-primary text-primary font-bold bg-surface-container-low transition-colors whitespace-nowrap" id="tab-btn-card" onclick="switchTab('card')" type="button">
+              💳 Credit / Debit Card
+            </button>
+<button class="tab-btn px-4 py-2.5 font-label-md text-label-md rounded-t-DEFAULT border-b-2 border-transparent text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" id="tab-btn-paystack" onclick="switchTab('paystack')" type="button">
+              ⚡ Paystack African Debit
+            </button>
+<button class="tab-btn px-4 py-2.5 font-label-md text-label-md rounded-t-DEFAULT border-b-2 border-transparent text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" id="tab-btn-mpesa" onclick="switchTab('mpesa')" type="button">
+              📱 M-Pesa Mobile Money
+            </button>
+<button class="tab-btn px-4 py-2.5 font-label-md text-label-md rounded-t-DEFAULT border-b-2 border-transparent text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap" id="tab-btn-paypal" onclick="switchTab('paypal')" type="button">
+              🅿️ PayPal
+            </button>
+</div>
+<!-- TAB 1 CONTENT: CARD -->
+<div class="payment-panel space-y-space-md" id="tab-content-card">
+<div>
+<div class="flex items-center justify-between mb-1">
+<label class="block font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Card Number</label>
+<div class="flex items-center gap-1.5 text-on-surface-variant text-[12px]">
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-semibold">VISA</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-semibold">MC</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-semibold">AMEX</span>
+</div>
+</div>
+<div class="relative flex items-center">
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary tracking-widest" type="text" value="4532 •••• •••• 8821"/>
+<span class="absolute right-4 text-secondary-container">
+<span class="material-symbols-outlined text-[20px]">credit_card</span>
+</span>
+</div>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-space-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">Expiry Date</label>
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary text-center" type="text" value="08 / 28"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">CVC / CVV</label>
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary text-center" type="password" value="•••"/>
+</div>
+<div class="col-span-2 sm:col-span-1">
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">Card Currency</label>
+<div class="rounded-full bg-surface-container px-space-md py-3 text-on-surface font-label-md text-label-md text-center font-bold">
+                  USD ($)
+                </div>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">Name on Card</label>
+<input class="w-full rounded-full bg-surface-container-low px-space-md py-3 text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary uppercase tracking-wider" type="text" value="DR AMARA OKAFOR"/>
+</div>
+</div>
+<!-- TAB 2: PAYSTACK (Hidden initially) -->
+<div class="payment-panel hidden space-y-space-md p-space-md rounded-DEFAULT bg-surface-container-low" id="tab-content-paystack">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[28px]">payments</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Paystack Pan-African Direct Debit</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Instant zero-fee local currency settlement for accounts in Nigeria (NGN), Ghana (GHS), South Africa (ZAR), and Kenya (KES).</p>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container-lowest rounded-DEFAULT flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface">Estimated Local Charge:</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">₦870,000 NGN</span>
+</div>
+</div>
+<!-- TAB 3: M-PESA (Hidden initially) -->
+<div class="payment-panel hidden space-y-space-md p-space-md rounded-DEFAULT bg-surface-container-low" id="tab-content-mpesa">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[28px]">phone_android</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">M-Pesa Express Push</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Enter your Safaricom registered phone number. A PIN prompt will instantly pop up on your mobile handset.</p>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-1 uppercase tracking-wider">M-Pesa Mobile Number</label>
+<input class="w-full rounded-full bg-surface-container-lowest px-space-md py-3 text-on-surface focus:ring-2 focus:ring-primary" placeholder="+254 7XX XXX XXX" type="tel"/>
+</div>
+</div>
+<!-- TAB 4: PAYPAL (Hidden initially) -->
+<div class="payment-panel hidden space-y-space-md p-space-md rounded-DEFAULT bg-surface-container-low text-center" id="tab-content-paypal">
+<p class="font-body-md text-body-md text-on-surface-variant">
+              You will be redirected to PayPal's high-security portal to complete your escrow authorization.
+            </p>
+</div>
+<!-- Billing address selection -->
+<div class="pt-space-md space-y-space-xs">
+<span class="block font-label-sm text-label-sm text-on-surface uppercase tracking-wider mb-2">Billing Address Protocol</span>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-4 h-4 text-primary accent-primary" name="billing_address" type="radio"/>
+<span class="font-body-md text-body-md text-on-surface">Same as Heritage Delivery Address (Kensington, London)</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="w-4 h-4 text-primary accent-primary" name="billing_address" type="radio"/>
+<span class="font-body-md text-body-md text-on-surface">Use a different international billing address</span>
+</label>
+</div>
+<!-- PRIMARY ACTION CTA -->
+<div class="mt-space-lg pt-space-sm">
+<button class="w-full group py-4 px-space-lg rounded-full bg-primary hover:bg-primary-container text-on-primary font-headline-sm text-headline-sm flex items-center justify-center gap-3 shadow-lg hover:shadow-xl transition-all" type="button">
+<span class="material-symbols-outlined text-[24px] text-secondary-container group-hover:scale-110 transition-transform">
+                verified_user
+              </span>
+<span>Authorize &amp; Place Escrow Order — $705.00 USD</span>
+</button>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 mt-space-sm text-on-surface-variant font-label-sm text-label-sm text-center">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">lock</span> 256-Bit TLS Bank-Grade Encryption
+              </span>
+<span class="hidden sm:inline">•</span>
+<span>FCA &amp; Pan-African Payment Protocol Compliant</span>
+</div>
+</div>
+</section>
+</div>
+<!-- ================= RIGHT COLUMN: STICKY ORDER SUMMARY & GUILD PROVENANCE (5 Cols) ================= -->
+<div class="lg:col-span-5 lg:sticky lg:top-28 flex flex-col gap-space-md">
+<!-- Summary Box -->
+<div class="bg-surface-container-low rounded-lg p-space-md sm:p-space-lg shadow-sm">
+<div class="flex items-center justify-between pb-space-sm mb-space-md border-b border-surface-container-high">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Curated Bag Summary</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">2 Master Artisan Garments</p>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline uppercase tracking-wider font-semibold" href="#">
+              Edit Bag
+            </a>
+</div>
+<!-- Garment Items List -->
+<div class="space-y-space-md pb-space-md border-b border-surface-container-high">
+<!-- Item 1: Royal Ashanti Kente Cloth Set -->
+<div class="flex gap-space-md items-start">
+<div class="relative w-20 h-24 rounded-DEFAULT overflow-hidden bg-surface-container shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Editorial close up of regal Ghanaian Ashanti royal couple wearing museum-grade handwoven Kente cloth rich in shimmering gold thread and sacred green geometric patterns, standing with majesty on sand background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0KuYx6kIl28GTgwlfuJcMUowpScJHfHXvUm5uqBzvSAHTOo7dkDbb4bEzLTPa5171Lje5yhoWehVnmnn-miZnfTP2vU8PZ9xGpjSWqoGWDOneSRHRpPLX0AL5iHEDdoQK2QHiGMQ4_gD21Nf140de95bl7-69JxD28eydf-4bnHEU6eQ_2dRLdDxFUTCTDK_2sbxqB20dZI33G1gT16FIyw_9Tkw99Cim6OLItYmg"/>
+<span class="absolute bottom-1 right-1 bg-surface-container-lowest/90 px-1.5 py-0.5 rounded text-[10px] font-bold text-on-surface font-label-sm">Qty 1</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h4 class="font-headline-sm text-body-lg text-on-surface font-bold truncate">Royal Ashanti Kente Regalia</h4>
+<span class="font-label-lg text-label-lg font-bold text-on-surface shrink-0">$480.00</span>
+</div>
+<p class="font-label-sm text-label-sm text-secondary font-semibold mt-0.5">Guild: Bonwire Master Weavers (Ghana)</p>
+<div class="flex items-center gap-space-sm mt-1 text-on-surface-variant font-label-sm text-label-sm">
+<span>Size: Bespoke (L)</span>
+<span>•</span>
+<span>Weave: Double-Warp Gold</span>
+</div>
+<div class="mt-2 inline-flex items-center gap-1 font-label-sm text-[10px] bg-tertiary-fixed text-on-tertiary-fixed px-2 py-0.5 rounded-full font-bold">
+<span class="material-symbols-outlined text-[12px]">verified</span> Guild Seal #GH-082 Verified
+                </div>
+</div>
+</div>
+<!-- Item 2: Terracotta Velvet Kaftan -->
+<div class="flex gap-space-md items-start">
+<div class="relative w-20 h-24 rounded-DEFAULT overflow-hidden bg-surface-container shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Fashion editorial of an African royal woman adorned in an ornate burnt terracotta velvet Moroccan kaftan with gold bullion zellij embroidery and matching crown, against warm sunlit architectural archway" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeClS__iskyzI-yUR0mxpmMT75W8MACyt88hWZIzaJcs70aXGI6BJahY04JNcxMIiHEYqo49tm7FMbx4KMSYhVmatDsLAk0Y9CHd_hrRWnqgJpmOHOyBqdsI9BCtMXIoxP_fJXCJlaNLYfdIf74aLmAQ90R8vJ5upLgU3nAtE-seuM8C9iSnpdoKM4xR3ZJgzNBFftghN5HbOGBCW941LbxTnuZe7ZdafTUyB2JgMf"/>
+<span class="absolute bottom-1 right-1 bg-surface-container-lowest/90 px-1.5 py-0.5 rounded text-[10px] font-bold text-on-surface font-label-sm">Qty 1</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h4 class="font-headline-sm text-body-lg text-on-surface font-bold truncate">Terracotta Velvet Royal Kaftan</h4>
+<span class="font-label-lg text-label-lg font-bold text-on-surface shrink-0">$180.00</span>
+</div>
+<p class="font-label-sm text-label-sm text-secondary font-semibold mt-0.5">Atelier: Fez Artisanal Collective (Morocco)</p>
+<div class="flex items-center gap-space-sm mt-1 text-on-surface-variant font-label-sm text-label-sm">
+<span>Size: Tailored Medium</span>
+<span>•</span>
+<span>Gilded Cord Trim</span>
+</div>
+<div class="mt-2 inline-flex items-center gap-1 font-label-sm text-[10px] bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded-full font-bold">
+<span class="material-symbols-outlined text-[12px]">handyman</span> Pure Handcrafted Silk Thread
+                </div>
+</div>
+</div>
+</div>
+<!-- Promo Code Form -->
+<div class="py-space-md border-b border-surface-container-high space-y-space-xs">
+<div class="flex gap-2">
+<div class="relative flex-1">
+<input class="w-full rounded-full bg-surface-container-lowest px-4 py-2.5 text-on-surface font-label-md text-label-md tracking-wider uppercase focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="DIASPORA10"/>
+<span class="absolute right-3 top-1/2 -translate-y-1/2 text-tertiary material-symbols-outlined text-[18px]">check_circle</span>
+</div>
+<button class="px-5 py-2.5 rounded-full bg-on-surface text-surface font-label-md text-label-md hover:bg-surface-container-highest hover:text-on-surface transition-colors" type="button">
+                Applied
+              </button>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-sm text-label-sm pt-1 px-1">
+<span>Inaugural Patron Privilege (-10%)</span>
+<span class="font-bold">-$66.00 USD</span>
+</div>
+</div>
+<!-- Calculations Breakdown -->
+<div class="py-space-md border-b border-surface-container-high space-y-2.5 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex justify-between items-center">
+<span>Garment Subtotal</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">$660.00 USD</span>
+</div>
+<div class="flex justify-between items-center text-tertiary">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">redeem</span> Diaspora Benefit (10%)
+              </span>
+<span class="font-medium">-$66.00 USD</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="flex items-center gap-1">
+                DHL Diplomatic Courier
+                <span class="material-symbols-outlined text-[14px] text-outline" title="Includes air-ride suspension dispatch">info</span>
+</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">$25.00 USD</span>
+</div>
+<div class="flex justify-between items-center">
+<span>Carbon-Neutral Offset</span>
+<span class="text-tertiary font-semibold uppercase text-label-sm">Complimentary</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="flex items-center gap-1">
+                UK Import VAT &amp; Duty (DDP Pre-cleared)
+                <span class="material-symbols-outlined text-[14px] text-tertiary">verified</span>
+</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">$81.00 USD</span>
+</div>
+</div>
+<!-- Total Calculation -->
+<div class="pt-space-md space-y-1">
+<div class="flex justify-between items-baseline">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Total Due</span>
+<div class="text-right">
+<span class="font-display-md text-headline-lg text-primary font-bold tracking-tight">$705.00</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase ml-1">USD</span>
+</div>
+</div>
+<div class="flex justify-between items-center font-label-sm text-label-sm text-on-surface-variant">
+<span>Approx. Currency Equivalence:</span>
+<span class="font-bold text-on-surface">£556.00 GBP / ₦870,000 NGN</span>
+</div>
+</div>
+</div>
+<!-- Heritage Assurance & Provenance Accord -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md border-l-4 border-secondary-container shadow-sm space-y-space-sm">
+<div class="flex items-center gap-2 text-on-surface font-headline-sm text-body-lg font-bold">
+<span class="material-symbols-outlined text-secondary text-[22px]">workspace_premium</span>
+<span>Artisanal Escrow Guarantee</span>
+</div>
+<ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[16px] mt-0.5">done</span>
+<span><strong>Official Elder Provenance Seal:</strong> Archival certificate handwritten with master weaver pedigree and loom coordinates in Bonwire.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[16px] mt-0.5">done</span>
+<span><strong>30-Day Diaspora Fit Guarantee:</strong> Complimentary fitting adjustments by our vetted resident master tailors in Mayfair, London.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[16px] mt-0.5">done</span>
+<span><strong>Direct Artisan Prosperity:</strong> 82% of net purchase goes directly to communal weaving families with zero predatory middlemen.</span>
+</li>
+</ul>
+<div class="pt-space-xs flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Questions regarding sizing?</span>
+<a class="text-primary font-semibold hover:underline flex items-center gap-1" href="tel:+233302004400">
+<span class="material-symbols-outlined text-[14px]">call</span> Speak with Atelier Valet
+            </a>
+</div>
+</div>
+<!-- Trust Badges Inline -->
+<div class="flex items-center justify-around py-space-sm px-space-md bg-surface-container-low rounded-full text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_box</span>
+<span>Inspected for Authenticity</span>
+</div>
+<span class="text-outline-variant">•</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span>Fair Living Wage Certified</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function switchTab(tabId) {
+    // Hide all payment tab panels
+    document.querySelectorAll('.payment-panel').forEach(panel => {
+      panel.classList.add('hidden');
+    });
+
+    // Reset button states
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.classList.remove('border-primary', 'text-primary', 'font-bold', 'bg-surface-container-low');
+      btn.classList.add('border-transparent', 'text-on-surface-variant');
+    });
+
+    // Show selected panel
+    const targetPanel = document.getElementById('tab-content-' + tabId);
+    if (targetPanel) {
+      targetPanel.classList.remove('hidden');
+    }
+
+    // Highlight active button
+    const activeBtn = document.getElementById('tab-btn-' + tabId);
+    if (activeBtn) {
+      activeBtn.classList.remove('border-transparent', 'text-on-surface-variant');
+      activeBtn.classList.add('border-primary', 'text-primary', 'font-bold', 'bg-surface-container-low');
+    }
+  }
+
+  // Account creation toggle interactivity
+  const accountToggle = document.getElementById('accountToggle');
+  const passwordSection = document.getElementById('passwordSection');
+  if (accountToggle && passwordSection) {
+    accountToggle.addEventListener('change', function() {
+      if (this.checked) {
+        passwordSection.classList.remove('hidden');
+      } else {
+        passwordSection.classList.add('hidden');
+      }
+    });
+  }
+</script></main><footer class="w-full bg-surface-container-lowest mt-space-xl shadow-[0_-4px_24px_rgba(59,36,23,0.03)]"><div class="w-full h-1 flex"><div class="h-full flex-1 bg-primary"></div><div class="h-full flex-1 bg-secondary-container"></div><div class="h-full flex-1 bg-tertiary"></div><div class="h-full flex-1 bg-inverse-surface"></div></div><div class="w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-wrap items-center justify-center md:justify-start gap-space-sm sm:gap-space-md text-on-surface-variant"><div class="flex items-center gap-1 text-tertiary font-label-sm text-label-sm bg-surface-container px-space-sm py-1 rounded-full"><span class="material-symbols-outlined text-[16px]">shield</span><span>PCI-DSS Level 1</span></div><div class="flex items-center gap-1 text-on-surface font-label-sm text-label-sm bg-surface-container px-space-sm py-1 rounded-full"><span class="material-symbols-outlined text-[16px] text-secondary">lock_reset</span><span>End-to-End Escrow Protection</span></div><div class="flex items-center gap-1 text-primary font-label-sm text-label-sm bg-surface-container px-space-sm py-1 rounded-full"><span class="material-symbols-outlined text-[16px]">public</span><span>Global Diaspora Dispatch</span></div></div><div class="flex flex-wrap items-center justify-center gap-space-sm text-on-surface-variant"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant/70 mr-1">Accepted:</span><span class="px-space-sm py-1 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface font-semibold">Visa</span><span class="px-space-sm py-1 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface font-semibold">Mastercard</span><span class="px-space-sm py-1 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface font-semibold text-tertiary">M-Pesa</span><span class="px-space-sm py-1 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface font-semibold text-secondary">Flutterwave</span><span class="px-space-sm py-1 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface font-semibold">Paystack</span><span class="px-space-sm py-1 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface font-semibold">Apple Pay</span></div></div><div class="w-full bg-surface-container-low py-space-sm"><div class="w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin flex flex-col sm:flex-row items-center justify-between text-on-surface-variant/80 font-label-sm text-label-sm gap-2"><span>© 2025 AfriWear Luxury Pan-African Marketplace. All Rights Reserved.</span><div class="flex items-center gap-space-md"><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a><a class="hover:text-primary transition-colors" href="#">Terms of Artisan Service</a><a class="hover:text-primary transition-colors" href="#">Authenticity Guarantee</a></div></div></div></footer></body></html>

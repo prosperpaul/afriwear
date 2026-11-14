@@ -4,15 +4,19 @@
 
 export interface Product {
   id: number;
+  slug: string; // used in the product page URL, e.g. "ghana-kente-cloth"
   name: string;
   country: string;
   price: number;
   image: string;
   category: string;
   description: string;
+  region: string; // region slug, e.g. "west" (see data/regions.ts)
 }
 
 // A product once it's in the cart, plus how many the buyer wants.
 export interface CartItem extends Product {
   quantity: number;
+  size?: string; // undefined = to be confirmed with the customer
+  lineId: string; // product id + size, so each size is its own bag line
 }

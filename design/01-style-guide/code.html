@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>AfriWear Design System &amp; UI Specification Hub</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container": "#ffeae0", "surface-container-lowest": "#ffffff", "on-secondary-fixed": "#2a1800", "on-surface-variant": "#59413a", "outline-variant": "#e1bfb5", "inverse-primary": "#ffb59c", "error-container": "#ffdad6", "outline": "#8d7168", "surface-tint": "#aa3600", "inverse-on-surface": "#ffede5", "tertiary-fixed-dim": "#bccda1", "primary-fixed": "#ffdbcf", "on-secondary-fixed-variant": "#643f00", "surface-bright": "#fff8f6", "inverse-surface": "#432b1d", "primary": "#9b3100", "secondary": "#835400", "on-background": "#2b160a", "on-error-container": "#93000a", "surface-container-high": "#ffe2d5", "surface-container-low": "#fff1eb", "on-primary-fixed": "#390c00", "on-tertiary-container": "#e7f8ca", "on-error": "#ffffff", "on-tertiary-fixed-variant": "#3d4b2a", "on-primary-fixed-variant": "#822800", "primary-container": "#c1440e", "surface-container-highest": "#ffdbca", "on-primary-container": "#ffeee9", "on-tertiary": "#ffffff", "surface-variant": "#ffdbca", "on-secondary-container": "#714800", "tertiary": "#4c5a38", "surface": "#fff8f6", "secondary-fixed": "#ffddb5", "on-surface": "#2b160a", "on-tertiary-fixed": "#131f04", "on-secondary": "#ffffff", "secondary-container": "#feb64e", "surface-dim": "#fad2be", "error": "#ba1a1a", "on-primary": "#ffffff", "background": "#fff8f6", "tertiary-container": "#64734e", "tertiary-fixed": "#d8e9bc", "primary-fixed-dim": "#ffb59c", "secondary-fixed-dim": "#ffb956" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-lg": "1.75rem", "space-xl": "3rem", "space-sm": "0.5rem", "margin": "3rem", "space-xs": "0.25rem", "margin-mobile": "1.25rem", "gutter": "1.5rem", "space-md": "1rem", "gutter-mobile": "1rem" }, "fontFamily": { "display-lg-mobile": [ "Playfair Display" ], "headline-md": [ "Playfair Display" ], "display-md": [ "Playfair Display" ], "headline-lg": [ "Playfair Display" ], "label-md": [ "Plus Jakarta Sans" ], "body-md": [ "Plus Jakarta Sans" ], "body-lg": [ "Plus Jakarta Sans" ], "label-lg": [ "Plus Jakarta Sans" ], "body-sm": [ "Plus Jakarta Sans" ], "label-sm": [ "Plus Jakarta Sans" ], "display-lg": [ "Playfair Display" ], "headline-sm": [ "Playfair Display" ], "display-md-mobile": [ "Playfair Display" ] }, "fontSize": { "display-lg-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "headline-md": [ "26px", { "lineHeight": "34px", "fontWeight": "500" } ], "display-md": [ "44px", { "lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "500" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "fontWeight": "600" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" } ], "body-md": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "label-lg": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "body-sm": [ "14px", { "lineHeight": "20px", "fontWeight": "400" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "700" } ], "display-lg": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "headline-sm": [ "22px", { "lineHeight": "28px", "fontWeight": "600" } ], "display-md-mobile": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "500" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_4px_20px_rgba(59,36,23,0.06)]"><div class="w-full max-w-7xl mx-auto px-margin-mobile lg:px-margin"><div class="h-20 flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><img alt="AfriWear Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXYaMKSDOAgsnNib85EcdyFgpHBEo68_xFlyBFPdl4Zy7tJeHOBVGs-1dzgIfPoAXztw223EHraeA6HLd44LJW4AR3ff_T6KddgAlE2LcT4_lewfpMWJgq8eGTwdanmzhG_gOaREo2WZIFd8czuILE7EWM26NOyuBjAwZhmJkjfmslDI3beB8y3fS8yrd3c09hk865xMZyYaUzyHhbZgDS8lHW8Hp1JDrdATZOXkCh"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold hidden sm:inline-block">AfriWear</span><span class="font-label-sm text-label-sm uppercase tracking-widest px-space-sm py-space-xs rounded-full bg-surface-container-high text-on-surface-variant font-semibold">Design System Hub</span></div><div class="flex-1 max-w-md hidden md:block"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-space-md text-outline text-body-md pointer-events-none">search</span><input class="w-full pl-11 pr-space-md py-space-sm rounded-full bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm shadow-[0_2px_8px_rgba(59,36,23,0.04)] focus:outline-none" placeholder="Search components, design tokens, specs..." type="text"/></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-sm font-label-md text-label-md text-on-surface-variant"><div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-low"><span class="material-symbols-outlined text-body-sm text-outline">payments</span><select aria-label="Currency Selector" class="bg-transparent text-on-surface font-label-md text-label-md cursor-pointer focus:outline-none pr-space-xs"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="EUR">EUR (€)</option><option value="NGN">NGN (₦)</option><option value="GHS">GHS (₵)</option><option value="KES">KES (KSh)</option><option value="ZAR">ZAR (R)</option></select></div><div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-low"><span class="material-symbols-outlined text-body-sm text-outline">language</span><select aria-label="Language Selector" class="bg-transparent text-on-surface font-label-md text-label-md cursor-pointer focus:outline-none pr-space-xs"><option value="EN">EN</option><option value="FR">FR</option><option value="AR">AR</option><option value="SW">SW</option><option value="PT">PT</option></select></div></div><nav class="hidden lg:flex items-center gap-space-md" data-active-classes="text-primary font-bold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="shop" href="#">Shop</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="regions" href="#">Regions</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="stories" href="#">Stories</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="sell-on-afriwear" href="#">Sell on AfriWear</a></nav><div class="flex items-center gap-space-sm pl-space-xs"><button aria-label="Account" class="p-space-sm rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-headline-sm">person</span></button><button aria-label="Shopping Cart" class="relative p-space-sm rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-headline-sm">shopping_bag</span><span class="absolute top-1 right-1 flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold">3</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ml-space-xs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcQ7yxN0pYUSpsmBuMF_QFM7gsIPNi9qoyyDOW4MDzXWxKVLXTHV3MlQU6ikkl1TVG68Doi_-JmeGYHLv0WApNLIc4gombuQXipMpjWBTTr31uqYT5lRSduJ02qvolVRCNYleBzPFKv_PlPDko_dvfDg4y0uCEzSRCQiCRxm5WzNNLiIKJrLmUpySDt97HVU5CstLrbqDDnuCbh3fb3icbAcvpGR6ZMrbyYVbGBGOg"/></div></div></div><div class="h-12 flex items-center justify-between overflow-x-auto whitespace-nowrap"><nav class="flex items-center gap-space-sm py-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-full shadow-[0_2px_8px_rgba(193,68,14,0.25)]"><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="foundations-color" href="#">Foundations &amp; Color</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="typography" href="#">Typography</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="buttons-forms" href="#">Buttons &amp; Forms</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="badges-chips" href="#">Badges &amp; Chips</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="header-mobile-nav" href="#">Header &amp; Mobile Nav</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="product-cards" href="#">Product Cards</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="footer" href="#">Footer</a></nav><div class="hidden md:flex items-center gap-space-xs pl-space-md"><span class="w-2 h-2 rounded-full bg-tertiary"></span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">v2.4 Live Spec</span></div></div></div><div class="w-full h-[3px] flex"><span class="flex-1 bg-primary-container"></span><span class="flex-1 bg-secondary-container"></span><span class="flex-1 bg-inverse-surface"></span><span class="flex-1 bg-tertiary-container"></span></div></header><main class="w-full pt-32 bg-surface min-h-screen"><div class="flex flex-col w-full text-on-surface">
+<!-- SIGNATURE KENTE WOVEN BAND -->
+<div class="w-full h-1.5 flex shadow-sm">
+<div class="h-full flex-1 bg-primary-container"></div>
+<div class="h-full flex-1 bg-secondary-container"></div>
+<div class="h-full flex-1 bg-inverse-surface"></div>
+<div class="h-full flex-1 bg-tertiary"></div>
+</div>
+<!-- SECTION 1: HERO HEADER & SYSTEM OVERVIEW -->
+<section class="w-full max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-xl">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter pb-space-lg">
+<div class="max-w-3xl space-y-space-md">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold uppercase tracking-widest shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+          Living System Specification · Unified v1.0
+        </div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight font-bold">
+          AfriWear <span class="font-headline-lg italic font-normal text-secondary">Design System</span> &amp; UI Specification
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+          Crafting digital luxury rooted in authentic Pan-African heritage across all 54 sovereign nations. An uncompromising reconciliation of high-fashion editorial restraint, artisanal provenance, and accessible digital architecture.
+        </p>
+</div>
+<div class="flex flex-wrap gap-space-xs lg:flex-col lg:items-end">
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high text-tertiary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-body-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+          WCAG 2.1 AA Certified
+        </span>
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-body-sm">touch_app</span>
+          44px Minimum Touch Targets
+        </span>
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high text-secondary font-label-md text-label-md font-semibold">
+<span class="material-symbols-outlined text-body-sm">swap_horiz</span>
+          RTL Ready (Arabic / Haoussa)
+        </span>
+</div>
+</div>
+<!-- System Vital Metrics Bento Bar -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter pt-space-lg">
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT shadow-sm">
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Target Curations</p>
+<p class="font-headline-md text-headline-md text-primary font-bold mt-1">54 Nations</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Authentic provenance registry</p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT shadow-sm">
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Atelier Scale</p>
+<p class="font-headline-md text-headline-md text-secondary font-bold mt-1">280+ Looms</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Direct-to-artisan transparent ledger</p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT shadow-sm">
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Color Fidelity</p>
+<p class="font-headline-md text-headline-md text-inverse-surface font-bold mt-1">9.4 : 1 Ratio</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Maximum editorial readability</p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT shadow-sm">
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Mobile Frame</p>
+<p class="font-headline-md text-headline-md text-tertiary font-bold mt-1">390 px Grid</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Handheld luxury tactile flow</p>
+</div>
+</div>
+</section>
+<!-- REPEATING KENTE STRIPE SEPARATOR -->
+<div class="w-full h-1 flex">
+<div class="h-full flex-1 bg-primary-container"></div>
+<div class="h-full flex-1 bg-secondary-container"></div>
+<div class="h-full flex-1 bg-inverse-surface"></div>
+<div class="h-full flex-1 bg-tertiary"></div>
+</div>
+<!-- SECTION 2: COLOUR PALETTE & DESIGN TOKENS -->
+<section class="w-full max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-xl">
+<div class="mb-space-lg">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">01 // Foundations</span>
+<span class="w-12 h-px bg-outline-variant"></span>
+</div>
+<h2 class="font-display-md text-display-md text-on-surface font-bold">Colour Archetypes &amp; Token Matrix</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
+        Warm, earth-anchored tones reminiscent of fired savannah terracotta, royal Ashanti gold bullion, and hand-spun organic linen. Every token strictly preserves WCAG AA contrast.
+      </p>
+</div>
+<!-- Swatches Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Terracotta Swatch -->
+<div class="bg-surface-container-low rounded-lg p-space-md shadow-sm flex flex-col justify-between">
+<div>
+<div class="h-32 w-full rounded-DEFAULT bg-primary-container shadow-md flex items-end p-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm font-bold text-on-primary-container bg-inverse-surface/40 backdrop-blur-md px-space-sm py-0.5 rounded-full">Primary Action</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Terracotta Core</h3>
+<p class="font-label-md text-label-md text-outline font-mono mt-1">token: bg-primary-container</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">Hex: #C1440E (Hover: #9A3412)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Contrast against Sand: <strong>5.8:1 (Pass AA)</strong></p>
+</div>
+<div class="pt-space-md mt-space-md">
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Usage</p>
+<p class="font-body-sm text-body-sm text-on-surface">CTA buttons, active cart pills, high-intent badges.</p>
+</div>
+</div>
+<!-- Gold Bullion Swatch -->
+<div class="bg-surface-container-low rounded-lg p-space-md shadow-sm flex flex-col justify-between">
+<div>
+<div class="h-32 w-full rounded-DEFAULT bg-secondary-container shadow-md flex items-end p-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm font-bold text-on-secondary-container bg-surface-container-lowest/60 backdrop-blur-md px-space-sm py-0.5 rounded-full">Luxe Accent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Ashanti Gold</h3>
+<p class="font-label-md text-label-md text-outline font-mono mt-1">token: bg-secondary-container</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">Hex: #FEB64E / #E8A33D</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Star ratings, metallic accents, couture seals.</p>
+</div>
+<div class="pt-space-md mt-space-md">
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Usage</p>
+<p class="font-body-sm text-body-sm text-on-surface">Artisan master certifications, bespoke crests.</p>
+</div>
+</div>
+<!-- Deep Espresso Swatch -->
+<div class="bg-surface-container-low rounded-lg p-space-md shadow-sm flex flex-col justify-between">
+<div>
+<div class="h-32 w-full rounded-DEFAULT bg-inverse-surface shadow-md flex items-end p-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm font-bold text-inverse-on-surface bg-surface-container-lowest/20 backdrop-blur-md px-space-sm py-0.5 rounded-full">Grounding Dark</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Deep Espresso</h3>
+<p class="font-label-md text-label-md text-outline font-mono mt-1">token: bg-inverse-surface</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">Hex: #3B2417 / #2B160A</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Contrast against Sand: <strong>11.4:1 (Pass AAA)</strong></p>
+</div>
+<div class="pt-space-md mt-space-md">
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Usage</p>
+<p class="font-body-sm text-body-sm text-on-surface">Luxury footer backdrop, display headlines, structural weight.</p>
+</div>
+</div>
+<!-- Artisan Olive Swatch -->
+<div class="bg-surface-container-low rounded-lg p-space-md shadow-sm flex flex-col justify-between">
+<div>
+<div class="h-32 w-full rounded-DEFAULT bg-tertiary-container shadow-md flex items-end p-space-sm mb-space-md">
+<span class="font-label-sm text-label-sm font-bold text-on-tertiary-container bg-surface-container-lowest/20 backdrop-blur-md px-space-sm py-0.5 rounded-full">Provenance Craft</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Artisan Olive</h3>
+<p class="font-label-md text-label-md text-outline font-mono mt-1">token: bg-tertiary-container</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">Hex: #64734E / #4C5A38</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Natural dyes, eco-linens, sustainability ledger.</p>
+</div>
+<div class="pt-space-md mt-space-md">
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Usage</p>
+<p class="font-body-sm text-body-sm text-on-surface">Verification stamps, ethical sourcing chips, organic fibers.</p>
+</div>
+</div>
+</div>
+<!-- Accessibility Matrix Table -->
+<div class="mt-space-lg bg-surface-container-lowest p-space-lg rounded-lg shadow-sm overflow-x-auto">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Accessibility &amp; Color Contrast Ledger</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tested against WCAG 2.1 conformance guidelines for regular and high-contrast viewports.</p>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider px-space-sm py-space-xs rounded-full bg-surface-container text-tertiary font-bold">
+          100% Compliant
+        </span>
+</div>
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container text-on-surface font-label-md text-label-md uppercase tracking-wider">
+<tr>
+<th class="p-space-sm rounded-l-DEFAULT">Foreground Token</th>
+<th class="p-space-sm">Background Token</th>
+<th class="p-space-sm">Contrast Ratio</th>
+<th class="p-space-sm">Large Text (&gt;18pt)</th>
+<th class="p-space-sm rounded-r-DEFAULT">Body Text (14-16pt)</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 space-y-2">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-sm font-semibold flex items-center gap-space-xs">
+<span class="w-3.5 h-3.5 rounded-full bg-primary-container"></span>
+              Terracotta (#C1440E)
+            </td>
+<td class="p-space-sm">Sand Canvas (#FFF8F6)</td>
+<td class="p-space-sm font-mono font-bold text-primary">5.2 : 1</td>
+<td class="p-space-sm text-tertiary font-bold">AAA Pass</td>
+<td class="p-space-sm text-tertiary font-bold">AA Pass</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-sm font-semibold flex items-center gap-space-xs">
+<span class="w-3.5 h-3.5 rounded-full bg-inverse-surface"></span>
+              Espresso Typography (#2B160A)
+            </td>
+<td class="p-space-sm">Sand Card Surface (#FFEAE0)</td>
+<td class="p-space-sm font-mono font-bold text-primary">11.8 : 1</td>
+<td class="p-space-sm text-tertiary font-bold">AAA Pass</td>
+<td class="p-space-sm text-tertiary font-bold">AAA Pass</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-space-sm font-semibold flex items-center gap-space-xs">
+<span class="w-3.5 h-3.5 rounded-full bg-surface-container-lowest"></span>
+              Sand Cream (#FFFFFF)
+            </td>
+<td class="p-space-sm">Terracotta Pill (#C1440E)</td>
+<td class="p-space-sm font-mono font-bold text-primary">5.4 : 1</td>
+<td class="p-space-sm text-tertiary font-bold">AAA Pass</td>
+<td class="p-space-sm text-tertiary font-bold">AA Pass</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- SECTION 3: TYPOGRAPHY SCALE -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+<div class="mb-space-lg">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">02 // Editorial Scale</span>
+<span class="w-12 h-px bg-outline-variant"></span>
+</div>
+<h2 class="font-display-md text-display-md text-on-surface font-bold">Editorial Hierarchy &amp; Authentic Garments</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
+          Paired typography pairing Playfair Display for majestic editorial authority with Plus Jakarta Sans for crystal-clear readability across all 54 country curations.
+        </p>
+</div>
+<div class="space-y-space-md">
+<!-- Display Large -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm">
+<div class="flex flex-col md:flex-row md:items-baseline justify-between gap-space-sm pb-space-sm">
+<span class="font-label-md text-label-md text-outline uppercase tracking-wider">Display Large · Playfair Display 56px / Line Height 64px</span>
+<span class="font-label-sm text-label-sm text-secondary font-mono">font-display-lg text-display-lg</span>
+</div>
+<p class="font-display-lg text-display-lg text-on-surface font-bold tracking-tight">
+            Agbada Imperial Silk Velvet
+          </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+            Featured in the Grand Couture Gala, Lagos. Triple-stitched gold bullion embroidery with hand-spun Nigerian silk thread.
+          </p>
+</div>
+<!-- Headline Large & Medium Split -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter">
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm">
+<div class="flex items-baseline justify-between pb-space-sm">
+<span class="font-label-md text-label-md text-outline uppercase tracking-wider">Headline Large · 32px</span>
+<span class="font-label-sm text-label-sm text-secondary font-mono">font-headline-lg</span>
+</div>
+<p class="font-headline-lg text-headline-lg text-on-surface font-semibold">
+              Handwoven Kente Ceremonial Blazer
+            </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Ashanti Kingdom heirloom weaving with architectural exaggerated shoulders and 24k gold button finishes.
+            </p>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm">
+<div class="flex items-baseline justify-between pb-space-sm">
+<span class="font-label-md text-label-md text-outline uppercase tracking-wider">Headline Medium · 26px</span>
+<span class="font-label-sm text-label-sm text-secondary font-mono">font-headline-md</span>
+</div>
+<p class="font-headline-md text-headline-md text-on-surface font-medium">
+              Boubou Grand Luxe Senegal
+            </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Dakar master dyer indigo baths with hand-beaten damask cotton sheen designed for royal evening ceremonies.
+            </p>
+</div>
+</div>
+<!-- Body & Label Matrix -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div>
+<span class="font-label-md text-label-md text-outline uppercase tracking-wider block mb-2">Body Large (18px)</span>
+<p class="font-body-lg text-body-lg text-on-surface">
+              Maasai Shúkà Wool Wrap handcrafted in the Great Rift Valley, dyed with natural mineral extracts.
+            </p>
+</div>
+<div>
+<span class="font-label-md text-label-md text-outline uppercase tracking-wider block mb-2">Body Medium (16px)</span>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Every fold of Habesha Kemis tells the ancient story of Tigray cotton spinners and generational family looms.
+            </p>
+</div>
+<div>
+<span class="font-label-md text-label-md text-outline uppercase tracking-wider block mb-2">Overline &amp; Labels (12px / 11px)</span>
+<p class="font-label-lg text-label-lg text-primary uppercase font-bold tracking-widest">
+              PROVENANCE CERTIFIED · KUMASI ATELIER
+            </p>
+<p class="font-label-sm text-label-sm text-outline mt-1 font-mono uppercase">
+              SKU: AFW-GH-092-2025-LUXE
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: SPACING, ELEVATION & RADIUS SCALE -->
+<section class="w-full max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-xl">
+<div class="mb-space-lg">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">03 // Geometry &amp; Tactility</span>
+<span class="w-12 h-px bg-outline-variant"></span>
+</div>
+<h2 class="font-display-md text-display-md text-on-surface font-bold">Corner Radii &amp; Warm Espresso Ambient Elevation</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
+        Tactile depth with warm amber undertones, eschewing clinical cold grey shadows for organic sun-washed warmth.
+      </p>
+</div>
+<!-- Radii Scale -->
+<div class="grid grid-cols-2 md:grid-cols-5 gap-space-md mb-space-xl">
+<div class="bg-surface-container-low p-space-md rounded-none text-center shadow-sm">
+<div class="h-16 bg-surface-container-highest rounded-none mb-space-sm flex items-center justify-center font-mono font-bold text-on-surface-variant">0px</div>
+<p class="font-label-md text-label-md font-bold text-on-surface">rounded-none</p>
+<p class="font-body-sm text-body-sm text-outline">Editorial Scrims</p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT text-center shadow-sm">
+<div class="h-16 bg-surface-container-highest rounded-DEFAULT mb-space-sm flex items-center justify-center font-mono font-bold text-on-surface-variant">16px</div>
+<p class="font-label-md text-label-md font-bold text-on-surface">rounded-DEFAULT</p>
+<p class="font-body-sm text-body-sm text-outline">Form Controls</p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-lg text-center shadow-sm">
+<div class="h-16 bg-surface-container-highest rounded-lg mb-space-sm flex items-center justify-center font-mono font-bold text-on-surface-variant">32px</div>
+<p class="font-label-md text-label-md font-bold text-on-surface">rounded-lg</p>
+<p class="font-body-sm text-body-sm text-outline">Signature Cards</p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl text-center shadow-sm">
+<div class="h-16 bg-surface-container-highest rounded-xl mb-space-sm flex items-center justify-center font-mono font-bold text-on-surface-variant">48px</div>
+<p class="font-label-md text-label-md font-bold text-on-surface">rounded-xl</p>
+<p class="font-body-sm text-body-sm text-outline">Modal Trays</p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-full text-center shadow-sm">
+<div class="h-16 bg-surface-container-highest rounded-full mb-space-sm flex items-center justify-center font-mono font-bold text-on-surface-variant">Pill</div>
+<p class="font-label-md text-label-md font-bold text-on-surface">rounded-full</p>
+<p class="font-body-sm text-body-sm text-outline">Buttons &amp; Badges</p>
+</div>
+</div>
+<!-- Shadows Scale -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-2">Rest Elevation</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Ambient Linen · shadow-sm</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+          Subtle 4px lift with amber-tinted ambient scattering: <code>rgba(59, 36, 23, 0.04)</code>. Used for quiet grid tiles.
+        </p>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-md">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider block mb-2">Active Focus</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Terracotta Hover · shadow-md</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+          Responsive lift for interactive cards: <code>rgba(193, 68, 14, 0.12)</code>. Creates physical floating depth.
+        </p>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider block mb-2">Overlay Modal</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Couture Drawer · shadow-xl</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+          High-elevation floating carts and quick-view modals: <code>rgba(43, 22, 10, 0.18)</code> for dramatic presence.
+        </p>
+</div>
+</div>
+</section>
+<!-- SECTION 5: BUTTONS & INTERACTION STATES -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+<div class="mb-space-lg">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">04 // Interactive Archetypes</span>
+<span class="w-12 h-px bg-outline-variant"></span>
+</div>
+<h2 class="font-display-md text-display-md text-on-surface font-bold">Buttons &amp; Control States Matrix</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
+          Pill-shaped touch targets adhering strictly to 44px vertical touch targets, enriched with warm terracotta glows and crisp focus rings.
+        </p>
+</div>
+<!-- State Demonstration Table -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm overflow-x-auto">
+<div class="min-w-[700px] space-y-space-lg">
+<!-- Headers -->
+<div class="grid grid-cols-5 text-outline font-label-md text-label-md uppercase tracking-wider pb-space-sm">
+<span>Archetype</span>
+<span>Default</span>
+<span>Hover Simulated</span>
+<span>Focus State</span>
+<span>Disabled</span>
+</div>
+<!-- Primary Terracotta Pill -->
+<div class="grid grid-cols-5 items-center gap-space-sm py-space-sm">
+<div>
+<p class="font-label-lg text-label-lg font-bold text-on-surface">Primary Pill</p>
+<p class="font-label-sm text-label-sm text-outline">bg-primary-container</p>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold shadow-md hover:bg-primary transition-all">
+                Acquire Piece
+              </button>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold shadow-lg scale-[1.02] transition-all">
+                Acquire Piece
+              </button>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold shadow-md outline-none ring-4 ring-secondary-container">
+                Acquire Piece
+              </button>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-surface-container-highest text-outline font-label-md text-label-md font-bold cursor-not-allowed opacity-60" disabled="">
+                Acquire Piece
+              </button>
+</div>
+</div>
+<!-- Secondary Espresso Pill -->
+<div class="grid grid-cols-5 items-center gap-space-sm py-space-sm">
+<div>
+<p class="font-label-lg text-label-lg font-bold text-on-surface">Espresso Dark</p>
+<p class="font-label-sm text-label-sm text-outline">bg-inverse-surface</p>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-inverse-surface text-inverse-on-surface font-label-md text-label-md font-bold shadow-sm hover:bg-on-background transition-all">
+                Book Atelier
+              </button>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-on-background text-inverse-on-surface font-label-md text-label-md font-bold shadow-md scale-[1.02] transition-all">
+                Book Atelier
+              </button>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-inverse-surface text-inverse-on-surface font-label-md text-label-md font-bold outline-none ring-4 ring-primary-fixed">
+                Book Atelier
+              </button>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-surface-container text-outline font-label-md text-label-md font-bold cursor-not-allowed opacity-60" disabled="">
+                Book Atelier
+              </button>
+</div>
+</div>
+<!-- Sand Ghost Pill -->
+<div class="grid grid-cols-5 items-center gap-space-sm py-space-sm">
+<div>
+<p class="font-label-lg text-label-lg font-bold text-on-surface">Ghost Sand</p>
+<p class="font-label-sm text-label-sm text-outline">bg-surface-container</p>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-surface-container text-on-surface font-label-md text-label-md font-bold hover:bg-surface-container-high transition-all">
+                View Provenance
+              </button>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-bold shadow-sm transition-all">
+                View Provenance
+              </button>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-surface-container text-on-surface font-label-md text-label-md font-bold ring-2 ring-primary">
+                View Provenance
+              </button>
+</div>
+<div>
+<button class="h-11 px-space-lg rounded-full bg-surface-container-low text-outline font-label-md text-label-md font-bold cursor-not-allowed opacity-40" disabled="">
+                View Provenance
+              </button>
+</div>
+</div>
+<!-- Icon Utility Pill -->
+<div class="grid grid-cols-5 items-center gap-space-sm py-space-sm">
+<div>
+<p class="font-label-lg text-label-lg font-bold text-on-surface">Icon Buttons</p>
+<p class="font-label-sm text-label-sm text-outline">44px tap area</p>
+</div>
+<div>
+<button class="w-11 h-11 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-all">
+<span class="material-symbols-outlined text-headline-sm">favorite</span>
+</button>
+</div>
+<div>
+<button class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-md scale-105 transition-all">
+<span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div>
+<button class="w-11 h-11 rounded-full bg-surface-container flex items-center justify-center text-on-surface ring-4 ring-secondary-container">
+<span class="material-symbols-outlined text-headline-sm">share</span>
+</button>
+</div>
+<div>
+<button class="w-11 h-11 rounded-full bg-surface-container-highest text-outline flex items-center justify-center opacity-40 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined text-headline-sm">tune</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: FORM CONTROLS & SEARCH BAR -->
+<section class="w-full max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-xl">
+<div class="mb-space-lg">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">05 // Form &amp; Query Controls</span>
+<span class="w-12 h-px bg-outline-variant"></span>
+</div>
+<h2 class="font-display-md text-display-md text-on-surface font-bold">Curated Inputs, Autocomplete &amp; States</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
+        Tactile form components engineered for luxury checkout workflows, multi-currency switching, and intelligent textile search.
+      </p>
+</div>
+<!-- Search Bar with Live Suggest Dropdown Preview -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm mb-space-lg">
+<label class="font-label-md text-label-md uppercase tracking-wider text-outline block mb-space-xs">Live Interactive Search Component</label>
+<div class="relative max-w-3xl">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-space-md text-primary text-headline-sm pointer-events-none">search</span>
+<input class="w-full pl-14 pr-32 py-space-md rounded-full bg-surface-container-low text-on-surface font-body-md text-body-md shadow-sm focus:outline-none focus:ring-2 focus:ring-primary" type="text" value="Royal Ashanti"/>
+<button class="absolute right-space-xs px-space-md py-space-xs rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold hover:bg-primary transition-colors">
+            Search
+          </button>
+</div>
+<!-- Autocomplete Flyout -->
+<div class="mt-space-xs p-space-sm rounded-DEFAULT bg-surface-container-low shadow-xl">
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-outline px-space-sm py-space-xs">Artisan Textile Recommendations</p>
+<div class="space-y-1">
+<div class="flex items-center justify-between p-space-sm rounded-DEFAULT bg-surface-container hover:bg-surface-container-high cursor-pointer transition-colors">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-headline-sm">checkroom</span>
+<div>
+<p class="font-label-lg text-label-lg font-bold text-on-surface">Royal Ashanti Kente Peplum Blazer</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Accra Atelier · Gold Silk Weft</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-secondary px-space-sm py-0.5 rounded-full bg-surface-container-lowest">$480 USD</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-DEFAULT hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-headline-sm">token</span>
+<div>
+<p class="font-label-lg text-label-lg font-bold text-on-surface">Ashanti Brass Adinkra Cuff</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lost-wax cast brass · Kumasi Guild</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface-variant px-space-sm py-0.5 rounded-full bg-surface-container-lowest">$195 USD</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Inputs & Toggles Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Input States -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm space-y-space-md">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Standard Text Fields</h4>
+<div>
+<label class="font-label-md text-label-md text-on-surface font-semibold block mb-1">Default Idle</label>
+<input class="w-full px-space-md py-space-sm rounded-DEFAULT bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" placeholder="e.g. Amara Okafor" type="text"/>
+</div>
+<div>
+<label class="font-label-md text-label-md text-on-surface font-semibold block mb-1">Filled Active</label>
+<input class="w-full px-space-md py-space-sm rounded-DEFAULT bg-surface-container text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" type="email" value="amara.okafor@diaspora-curations.co.uk"/>
+</div>
+<div>
+<div class="flex justify-between items-center mb-1">
+<label class="font-label-md text-label-md text-error font-semibold">Validation Error State</label>
+<span class="font-label-sm text-label-sm text-error font-mono">Invalid format</span>
+</div>
+<input class="w-full px-space-md py-space-sm rounded-DEFAULT bg-error-container text-on-error-container font-body-md text-body-md focus:outline-none ring-2 ring-error shadow-sm" type="text" value="London NW1 9999"/>
+<p class="font-body-sm text-body-sm text-error mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-body-sm">error</span>
+            Please enter a valid shipping address in Accra or London.
+          </p>
+</div>
+</div>
+<!-- Select Dropdowns -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm space-y-space-md">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Pan-African Locales</h4>
+<div>
+<label class="font-label-md text-label-md text-on-surface font-semibold block mb-1">Sovereign Origin Filter</label>
+<div class="relative">
+<select aria-label="Sovereign Origin Filter" class="w-full appearance-none px-space-md py-space-sm rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm pr-10">
+<option>🇬🇭 Ghana · Ashanti &amp; Volta Weaving</option>
+<option>🇳🇬 Nigeria · Yoruba Aso-Oke Guild</option>
+<option>🇪🇹 Ethiopia · Shemma &amp; Kemis Weavers</option>
+<option>🇰🇪 Kenya · Kikuyu &amp; Maasai Beading</option>
+<option>🇸🇳 Senegal · Saint-Louis Indigo Masters</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-md top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<div>
+<label class="font-label-md text-label-md text-on-surface font-semibold block mb-1">Settlement Currency</label>
+<div class="relative">
+<select aria-label="Settlement Currency" class="w-full appearance-none px-space-md py-space-sm rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm pr-10">
+<option>USD ($) · Global Clearing</option>
+<option>GBP (£) · United Kingdom Express</option>
+<option>EUR (€) · European Union</option>
+<option>GHS (₵) · Bank of Ghana Direct</option>
+<option>NGN (₦) · Central Bank of Nigeria</option>
+<option>KES (KSh) · Kenya Shilling (M-Pesa)</option>
+<option>ZAR (R) · South African Rand</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-md top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<div>
+<label class="font-label-md text-label-md text-on-surface font-semibold block mb-1">Bespoke Fitting Schedule</label>
+<input class="w-full px-space-md py-space-sm rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" type="date" value="2025-11-20"/>
+</div>
+</div>
+<!-- Checkboxes & Radios -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm space-y-space-md">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Tactile Selections</h4>
+<div class="space-y-space-sm">
+<p class="font-label-md text-label-md text-outline uppercase tracking-wider">Provenance Verification</p>
+<label class="flex items-center gap-space-sm cursor-pointer">
+<input checked="" class="w-5 h-5 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Artisan Certified Handloom Only</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer">
+<input checked="" class="w-5 h-5 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Natural Mineral &amp; Botanical Dyes</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer">
+<input class="w-5 h-5 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">CO₂ Neutral DHL Express Delivery</span>
+</label>
+</div>
+<div class="pt-space-xs space-y-space-sm">
+<p class="font-label-md text-label-md text-outline uppercase tracking-wider">Garment Construction</p>
+<div class="flex items-center gap-space-md">
+<label class="flex items-center gap-space-xs cursor-pointer">
+<input checked="" class="accent-primary" name="tailor_mode" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface">Ready-to-Wear</span>
+</label>
+<label class="flex items-center gap-space-xs cursor-pointer">
+<input class="accent-primary" name="tailor_mode" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface">Bespoke Sizing</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: BADGES, CHIPS, TOASTS & SKELETONS -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+<div class="mb-space-lg">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">06 // Micro-Components</span>
+<span class="w-12 h-px bg-outline-variant"></span>
+</div>
+<h2 class="font-display-md text-display-md text-on-surface font-bold">Badges, Filter Chips, Toasts &amp; Shimmer Skeletons</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
+          Precision chips celebrating regional craftsmanship, live inventory states, and seamless loading indicators.
+        </p>
+</div>
+<!-- Badges and Filter Chips Bento -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter mb-space-lg">
+<!-- Provenance & Status Badges -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm space-y-space-md">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Sovereign Origin &amp; Status Badges</h4>
+<div>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-2">Regional Country Pills</p>
+<div class="flex flex-wrap gap-space-xs">
+<span class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container font-label-md text-label-md font-bold text-on-surface shadow-sm">
+                🇬🇭 Ghana (Ashanti Region)
+              </span>
+<span class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container font-label-md text-label-md font-bold text-on-surface shadow-sm">
+                🇳🇬 Nigeria (Yoruba Guild)
+              </span>
+<span class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container font-label-md text-label-md font-bold text-on-surface shadow-sm">
+                🇪🇹 Ethiopia (Habesha Kemis)
+              </span>
+<span class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container font-label-md text-label-md font-bold text-on-surface shadow-sm">
+                🇰🇪 Kenya (Kikuyu Beadwork)
+              </span>
+</div>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-2">Curation Inventory Badges</p>
+<div class="flex flex-wrap gap-space-xs">
+<span class="px-space-md py-1 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold shadow-sm">
+                New Runway Arrival
+              </span>
+<span class="px-space-md py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md font-bold shadow-sm">
+                Bespoke Made-to-Order
+              </span>
+<span class="px-space-md py-1 rounded-full bg-surface-container-high text-primary font-label-md text-label-md font-bold">
+                Low Stock (Only 2 Loomed)
+              </span>
+<span class="px-space-md py-1 rounded-full bg-surface-container-highest text-outline font-label-md text-label-md font-bold">
+                Archived / Out of Stock
+              </span>
+</div>
+</div>
+</div>
+<!-- Interactive Fabric Filter Chips -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm space-y-space-md">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Heritage Fabric Filter Chips</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tap to filter catalog by sacred textile heritage.</p>
+<div class="flex flex-wrap gap-space-sm pt-2">
+<button class="px-space-md py-space-xs rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold shadow-md flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-body-sm">check</span>
+              Kente (Ashanti)
+            </button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container font-label-md text-label-md font-medium transition-colors">
+              Bogolan / Mudcloth (Mali)
+            </button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container font-label-md text-label-md font-medium transition-colors">
+              Adire Indigo (Nigeria)
+            </button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container font-label-md text-label-md font-medium transition-colors">
+              Shweshwe (Lesotho)
+            </button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container font-label-md text-label-md font-medium transition-colors">
+              Barkcloth (Uganda)
+            </button>
+</div>
+</div>
+</div>
+<!-- Live Floating Toast Notification Preview -->
+<div class="bg-inverse-surface text-inverse-on-surface p-space-md rounded-DEFAULT shadow-xl flex flex-col md:flex-row items-center justify-between gap-space-md mb-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined text-headline-sm">shopping_bag</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg font-bold text-inverse-on-surface">Added to Shopping Bag</p>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/80">Handwoven Royal Peplum Kente Blazer · Size 38 · London Express Curation</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md font-bold">
+            Checkout $480
+          </button>
+<button class="p-space-xs text-inverse-on-surface/70 hover:text-inverse-on-surface">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+</div>
+<!-- Shimmer Loading Skeleton Preview -->
+<div class="bg-surface-container-lowest p-space-lg rounded-lg shadow-sm">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-md">Shimmering Atelier Skeleton State</h4>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-low p-space-md rounded-lg animate-pulse space-y-space-md">
+<div class="w-full aspect-[3/4] bg-surface-container-highest rounded-DEFAULT"></div>
+<div class="h-4 bg-surface-container-highest rounded w-3/4"></div>
+<div class="h-3 bg-surface-container-highest rounded w-1/2"></div>
+<div class="h-8 bg-surface-container-highest rounded-full w-full"></div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-lg animate-pulse space-y-space-md hidden md:block">
+<div class="w-full aspect-[3/4] bg-surface-container-highest rounded-DEFAULT"></div>
+<div class="h-4 bg-surface-container-highest rounded w-2/3"></div>
+<div class="h-3 bg-surface-container-highest rounded w-1/3"></div>
+<div class="h-8 bg-surface-container-highest rounded-full w-full"></div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-lg animate-pulse space-y-space-md hidden md:block">
+<div class="w-full aspect-[3/4] bg-surface-container-highest rounded-DEFAULT"></div>
+<div class="h-4 bg-surface-container-highest rounded w-4/5"></div>
+<div class="h-3 bg-surface-container-highest rounded w-2/5"></div>
+<div class="h-8 bg-surface-container-highest rounded-full w-full"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: HEADER & NAVIGATION ARCHITECTURE (DESKTOP + MOBILE DRAWER) -->
+<section class="w-full max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-xl">
+<div class="mb-space-lg">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">07 // Structural Navigation</span>
+<span class="w-12 h-px bg-outline-variant"></span>
+</div>
+<h2 class="font-display-md text-display-md text-on-surface font-bold">Header Architecture &amp; Mobile Drawer Mock</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
+        Multi-currency, multilingual navigation designed for seamless transcontinental diaspora luxury shopping.
+      </p>
+</div>
+<!-- Side-by-Side: Full Desktop Bar + 390px Mobile Drawer Mock -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter items-start">
+<!-- Desktop Navigation Spec Box -->
+<div class="xl:col-span-8 bg-surface-container-lowest p-space-lg rounded-lg shadow-sm space-y-space-md">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Desktop Navigation Blueprint</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Live component representation with currency toggles and region gateways.</p>
+<!-- Rendered Mini Desktop Header -->
+<div class="w-full rounded-DEFAULT bg-surface-bright p-space-md shadow-md">
+<div class="flex items-center justify-between border-b border-surface-container pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Afri<span class="text-secondary">Wear</span></span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-surface-container text-tertiary">Official</span>
+</div>
+<div class="flex items-center gap-space-md font-label-md text-label-md text-on-surface-variant">
+<span class="text-primary font-bold">Shop</span>
+<span class="hover:text-on-surface cursor-pointer">Regions (54)</span>
+<span class="hover:text-on-surface cursor-pointer">Stories</span>
+<span class="hover:text-on-surface cursor-pointer">Sell On Collective</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface font-bold">USD $</span>
+<span class="font-label-sm text-label-sm px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface font-bold">EN</span>
+<span class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-label-sm">3</span>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-md font-label-sm text-label-sm text-outline">
+<span>West Africa · Kente &amp; Aso-Oke</span>
+<span>·</span>
+<span>East Africa · Shemma &amp; Shúkà</span>
+<span>·</span>
+<span>Southern Africa · Shweshwe</span>
+<span>·</span>
+<span>North Africa · Moroccan Velvet</span>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-DEFAULT">
+<h5 class="font-label-lg text-label-lg font-bold text-on-surface mb-1">RTL Support Protocol Note</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            When toggling to <strong>العربية (Arabic)</strong>, the layout flips direction using <code>dir="rtl"</code>, mirroring the drawer slide direction and aligning brand logos to the right margin.
+          </p>
+</div>
+</div>
+<!-- Mobile Navigation Drawer Preview (390px simulated) -->
+<div class="xl:col-span-4 flex justify-center">
+<div class="w-[360px] sm:w-[390px] rounded-2xl bg-surface-container-low p-space-md shadow-2xl">
+<div class="flex items-center justify-between pb-space-sm border-b border-outline-variant">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Afri<span class="text-secondary">Wear</span></span>
+<button class="p-1 rounded-full bg-surface-container text-on-surface">
+<span class="material-symbols-outlined text-body-md">close</span>
+</button>
+</div>
+<div class="py-space-md space-y-space-sm">
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Continental Curations</p>
+<div class="space-y-1">
+<div class="flex justify-between items-center p-space-sm rounded-DEFAULT bg-surface-container text-on-surface font-semibold">
+<span>Shop All 54 Nations</span>
+<span class="material-symbols-outlined text-body-sm">arrow_forward</span>
+</div>
+<div class="flex justify-between items-center p-space-sm rounded-DEFAULT hover:bg-surface-container text-on-surface font-semibold">
+<span>West African Haute Couture</span>
+<span class="material-symbols-outlined text-body-sm">chevron_right</span>
+</div>
+<div class="flex justify-between items-center p-space-sm rounded-DEFAULT hover:bg-surface-container text-on-surface font-semibold">
+<span>Ethiopian Shemma Habesha</span>
+<span class="material-symbols-outlined text-body-sm">chevron_right</span>
+</div>
+<div class="flex justify-between items-center p-space-sm rounded-DEFAULT hover:bg-surface-container text-on-surface font-semibold">
+<span>Artisan Direct Sourcing Collective</span>
+<span class="material-symbols-outlined text-body-sm">chevron_right</span>
+</div>
+</div>
+<div class="pt-space-md">
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-outline mb-space-xs">Currency &amp; Language</p>
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="p-space-sm bg-surface-container-lowest rounded-DEFAULT text-center font-label-md text-label-md font-bold text-on-surface">
+                  🇬🇭 GHS (₵)
+                </div>
+<div class="p-space-sm bg-surface-container-lowest rounded-DEFAULT text-center font-label-md text-label-md font-bold text-on-surface">
+                  English (EN)
+                </div>
+</div>
+</div>
+<div class="pt-space-md">
+<button class="w-full h-11 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold shadow-md">
+                View Shopping Bag (3)
+              </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 9: LUXURY PRODUCT CARD COMPONENT SPECIFICATION -->
+<section class="w-full bg-surface-container py-space-xl">
+<div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+<div class="mb-space-lg">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">08 // Signature Components</span>
+<span class="w-12 h-px bg-outline-variant"></span>
+</div>
+<h2 class="font-display-md text-display-md text-on-surface font-bold">Product Card Component Specification</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
+          Four distinct lifecycle states rendered on the signature warm sand card surface with 3:4 portrait crops.
+        </p>
+</div>
+<!-- 4 Side-by-Side Product Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- State A: Default Luxury Card -->
+<div class="bg-surface-container-low rounded-lg p-space-md shadow-sm flex flex-col justify-between group hover:shadow-xl transition-all duration-300">
+<div>
+<div class="relative w-full aspect-[3/4] rounded-DEFAULT overflow-hidden mb-space-md bg-surface-container-highest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stunning modern high fashion African luxury portrait of a model wearing a tailored Royal Ashanti Kente Peplum Blazer with exaggerated structured shoulders and heavy gold chain adinkra jewelry, warm savannah terracotta studio lighting, crisp editorial styling, sharp focus, 8k quality" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwXS1tkBu-_GJjWd9PriIGEwf9dqYFiKxm8cn7qcRnFIf_vxQ3MQ-dyrqh5eJW0Cctl8P62oowagYLAFMtyVA7_kbSNlcVyRe8r8vlZ2X-gmgqHCVc8asStWpYWANMzkq7C_U6CxAoVcI7tqtqMZun5_0WHoO7SQ1viUIuaZ_5pYKfpNy_u-fQNLkmEti28JqdD9HbXQzQaFlBI9CnSVwavaeYg69oIM_Zm88zovW1"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-surface-bright/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm font-bold shadow-sm">
+                  🇬🇭 Ghana (Ashanti)
+                </span>
+</div>
+<button class="absolute top-space-sm right-space-sm w-9 h-9 rounded-full bg-surface-bright/90 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-body-md">favorite</span>
+</button>
+</div>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Naa Densua Atelier · Accra</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1 line-clamp-1">Royal Ashanti Peplum Blazer</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-2">Hand-loomed cotton warp and genuine silk weft with bespoke gold button closure.</p>
+</div>
+<div class="pt-space-md mt-space-md">
+<div class="flex items-baseline justify-between mb-space-sm">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$480 USD</span>
+<span class="font-label-sm text-label-sm text-outline">₵5,800 GHS</span>
+</div>
+<button class="w-full h-11 rounded-full bg-surface-container-highest text-on-surface font-label-md text-label-md font-bold hover:bg-primary-container hover:text-on-primary-container transition-all">
+              View Atelier Details
+            </button>
+</div>
+</div>
+<!-- State B: Hover / Quick View Active -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-xl flex flex-col justify-between relative ring-2 ring-primary">
+<div>
+<div class="relative w-full aspect-[3/4] rounded-DEFAULT overflow-hidden mb-space-md bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Editorial lookbook photograph showcasing the intricate geometric warp and weft patterns of a luxury Ghanaian kente cloth blazer with bold yellow ochre, deep cobalt blue, and rich terracotta bands, natural sunbeams casting soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjjZ_kFIVOMgam0kMbWFDQv6dsMM32YbTlhtaU2xXbIbx3UjD-8MxEz4WHDNdewJgiNYYxFNEk7aewFiHKKnMccgjQyAcgLJiklZHDL0-DRIBqwcsSY_bKN1nwvPkGskAZ1hm9fQK_T15aIvSB2GoJJSd1noK8IUhHb_KbRGwUq7btqJf8vWAR1tJMwG-nSaeluX8PPeYCpmm263uIsv4fNcF0dXQFXQ5q84BXVYsZ"/>
+<!-- Quick View Floating Action Overlay -->
+<div class="absolute inset-0 bg-inverse-surface/60 backdrop-blur-xs flex flex-col justify-end p-space-md text-inverse-on-surface">
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold mb-1">Select Size (EU/UK)</p>
+<div class="flex gap-1 mb-space-md">
+<span class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold text-label-sm">36</span>
+<span class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-label-sm shadow-md">38</span>
+<span class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold text-label-sm">40</span>
+<span class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center font-bold text-label-sm">42</span>
+</div>
+<button class="w-full h-10 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold flex items-center justify-center gap-space-xs shadow-lg">
+<span class="material-symbols-outlined text-body-sm">shopping_bag</span> Add to Bag
+                </button>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-bold">Quick-View State Active</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">Royal Ashanti Peplum Blazer</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Ready for same-day dispatch from Accra.</p>
+</div>
+<div class="pt-space-md mt-space-md">
+<div class="flex items-baseline justify-between">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$480 USD</span>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">Express Available</span>
+</div>
+</div>
+</div>
+<!-- State C: Out of Stock / Waitlist -->
+<div class="bg-surface-container-low rounded-lg p-space-md shadow-sm flex flex-col justify-between opacity-90">
+<div>
+<div class="relative w-full aspect-[3/4] rounded-DEFAULT overflow-hidden mb-space-md bg-surface-container-highest">
+<img class="w-full h-full object-cover grayscale-[30%]" data-alt="High-fashion Nigerian male model dressed in an opulent imperial silk Yoruba Agbada with intricate metallic gold embroidery along the chest and neckline, deep espresso background with warm terracotta ambient light, stately and regal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALYPBf0KnEOs-cWMwl3emRfXokzJLzM2QDWQmOkHphdKO7q6elaOfzg9sYIe7B_gk7EA_gPD_2_sIVjUCYpMVcjxqLIxTckWfnDPiL28_VQXHuWeTVsZ4b1fPTzGYj6DP-oyGaBpc5FIJb2vQTEhUFVgCzUMz_AeIpgaNMvy1MQNC1eLPS08CFo3IwAnr6-kYP_K-4iP2dFRaGmK-D747_NdVIXiQawoR-xyoR_ZXV"/>
+<div class="absolute top-space-sm left-space-sm">
+<span class="px-space-sm py-1 rounded-full bg-inverse-surface text-inverse-on-surface font-label-sm text-label-sm font-bold shadow-md">
+                  🇳🇬 Nigeria (Yoruba)
+                </span>
+</div>
+<div class="absolute inset-0 bg-surface-dim/40 backdrop-blur-[1px] flex items-center justify-center">
+<span class="px-space-md py-space-xs rounded-full bg-inverse-surface/90 text-inverse-on-surface font-label-sm text-label-sm font-bold tracking-widest uppercase">
+                  Loom Cycle Filled
+                </span>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Aso-Oke Master Guild · Ibadan</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1 line-clamp-1">Imperial Silk Yoruba Agbada</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Next looming reservation window opening December 2025.</p>
+</div>
+<div class="pt-space-md mt-space-md">
+<div class="flex items-baseline justify-between mb-space-sm">
+<span class="font-headline-sm text-headline-sm text-outline line-through font-bold">$620 USD</span>
+<span class="font-label-sm text-label-sm text-error font-semibold">Sold Out</span>
+</div>
+<button class="w-full h-11 rounded-full bg-inverse-surface text-inverse-on-surface font-label-md text-label-md font-bold hover:bg-on-background transition-all">
+              Notify When Loomed
+            </button>
+</div>
+</div>
+<!-- State D: Artisanal Coming Soon Placeholder Tile -->
+<div class="bg-surface-container-highest/60 rounded-lg p-space-md shadow-sm flex flex-col justify-between">
+<div>
+<div class="relative w-full aspect-[3/4] rounded-DEFAULT bg-surface-container flex flex-col items-center justify-center p-space-md text-center mb-space-md">
+<div class="w-16 h-16 rounded-full bg-secondary-container/40 flex items-center justify-center text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-headline-lg">auto_awesome</span>
+</div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Atelier Looming</p>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">Ethiopian Shemma Tunic</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">Raw handspun Tigray cotton awaiting final loom certification.</p>
+</div>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">🇪🇹 Ethiopia · Addis Ababa Atelier</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">Shemma Royal Tunic</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">High-resolution studio photography launching with Winter Capsule.</p>
+</div>
+<div class="pt-space-md mt-space-md">
+<button class="w-full h-11 rounded-full bg-surface-container text-on-surface font-label-md text-label-md font-bold hover:bg-surface-container-high transition-all">
+              Request Lookbook Invite
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 10: SIGNATURE FOOTER SPECIFICATION -->
+<section class="w-full max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-xl">
+<div class="mb-space-lg">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary font-bold">09 // Global Closure</span>
+<span class="w-12 h-px bg-outline-variant"></span>
+</div>
+<h2 class="font-display-md text-display-md text-on-surface font-bold">Signature Footer Architecture</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
+        Rendered specification of the live production footer embracing deep espresso groundings and multi-carrier diaspora fulfillment reassurance.
+      </p>
+</div>
+<!-- Live Rendered Footer Archetype -->
+<div class="rounded-xl overflow-hidden shadow-2xl bg-inverse-surface text-inverse-on-surface">
+<!-- 4-Color Kente Stripe -->
+<div class="w-full h-1.5 flex">
+<div class="h-full flex-1 bg-primary-container"></div>
+<div class="h-full flex-1 bg-secondary-container"></div>
+<div class="h-full flex-1 bg-outline"></div>
+<div class="h-full flex-1 bg-tertiary"></div>
+</div>
+<div class="p-space-lg lg:p-space-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-gutter pb-space-xl border-b border-inverse-on-surface/10">
+<!-- Brand Info -->
+<div class="lg:col-span-2 space-y-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-display-md text-headline-lg font-bold text-inverse-on-surface">Afri<span class="text-secondary-container">Wear</span></span>
+</div>
+<p class="font-body-md text-body-md text-inverse-on-surface/80 max-w-md">
+              Connecting sovereign African artisanal masters with the global fashion diaspora. Every textile is authenticated for heritage provenance, fair master compensation, and handloom mastery.
+            </p>
+<div class="flex items-center gap-space-sm text-inverse-on-surface/70">
+<span class="material-symbols-outlined text-secondary-container">flight_takeoff</span>
+<span class="font-label-md text-label-md">DHL Express Global Delivery across 190+ Countries</span>
+</div>
+</div>
+<!-- Col 1 -->
+<div>
+<h5 class="font-label-lg text-label-lg font-bold text-secondary-container uppercase tracking-wider mb-space-md">Continental Curations</h5>
+<ul class="space-y-space-sm font-body-sm text-body-sm text-inverse-on-surface/80">
+<li class="hover:text-inverse-on-surface cursor-pointer">Ashanti Kente (Ghana)</li>
+<li class="hover:text-inverse-on-surface cursor-pointer">Yoruba Aso-Oke (Nigeria)</li>
+<li class="hover:text-inverse-on-surface cursor-pointer">Habesha Kemis (Ethiopia)</li>
+<li class="hover:text-inverse-on-surface cursor-pointer">Mali Bogolan Mudcloth</li>
+<li class="hover:text-inverse-on-surface cursor-pointer">Swahili Kangas (East Coast)</li>
+</ul>
+</div>
+<!-- Col 2 -->
+<div>
+<h5 class="font-label-lg text-label-lg font-bold text-secondary-container uppercase tracking-wider mb-space-md">Client Care &amp; Bespoke</h5>
+<ul class="space-y-space-sm font-body-sm text-body-sm text-inverse-on-surface/80">
+<li class="hover:text-inverse-on-surface cursor-pointer">Private Salon Fittings</li>
+<li class="hover:text-inverse-on-surface cursor-pointer">Made-to-Measure Protocol</li>
+<li class="hover:text-inverse-on-surface cursor-pointer">DHL Express Tracking</li>
+<li class="hover:text-inverse-on-surface cursor-pointer">Provenance Authentication</li>
+<li class="hover:text-inverse-on-surface cursor-pointer">Atelier Concierge</li>
+</ul>
+</div>
+<!-- Newsletter Signup Column -->
+<div>
+<h5 class="font-label-lg text-label-lg font-bold text-secondary-container uppercase tracking-wider mb-space-md">Diaspora Salon</h5>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/80 mb-space-sm">
+              Receive seasonal lookbooks and private loom reservation windows.
+            </p>
+<div class="space-y-2">
+<input class="w-full px-space-md py-space-sm rounded-full bg-inverse-on-surface/10 text-inverse-on-surface placeholder:text-inverse-on-surface/40 font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-secondary-container" placeholder="Your luxury email" type="email"/>
+<button class="w-full h-10 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold shadow-md hover:bg-primary transition-all">
+                Join Salon
+              </button>
+</div>
+</div>
+</div>
+<!-- Accepted Currencies & Payments -->
+<div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-inverse-on-surface/60 font-label-sm text-label-sm">
+<div class="flex items-center gap-space-md">
+<span>Accepted Settlement:</span>
+<span class="px-2 py-0.5 rounded bg-inverse-on-surface/10 text-inverse-on-surface">M-Pesa Kenya</span>
+<span class="px-2 py-0.5 rounded bg-inverse-on-surface/10 text-inverse-on-surface">Flutterwave Africa</span>
+<span class="px-2 py-0.5 rounded bg-inverse-on-surface/10 text-inverse-on-surface">Apple Pay</span>
+<span class="px-2 py-0.5 rounded bg-inverse-on-surface/10 text-inverse-on-surface">Visa / Mastercard Luxe</span>
+</div>
+<p>© 2025 AfriWear Luxury Holdings Ltd. All 54 Sovereign Nations Represented.</p>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface-variant"><div class="w-full h-[3px] flex"><span class="flex-1 bg-primary-container"></span><span class="flex-1 bg-secondary-container"></span><span class="flex-1 bg-inverse-surface"></span><span class="flex-1 bg-tertiary-container"></span></div><div class="w-full max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-lg mb-space-xl"><div><div class="flex items-center gap-space-sm mb-space-md"><img alt="AfriWear Brand Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXYaMKSDOAgsnNib85EcdyFgpHBEo68_xFlyBFPdl4Zy7tJeHOBVGs-1dzgIfPoAXztw223EHraeA6HLd44LJW4AR3ff_T6KddgAlE2LcT4_lewfpMWJgq8eGTwdanmzhG_gOaREo2WZIFd8czuILE7EWM26NOyuBjAwZhmJkjfmslDI3beB8y3fS8yrd3c09hk865xMZyYaUzyHhbZgDS8lHW8Hp1JDrdATZOXkCh"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">AfriWear</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">Curated modern African luxury fashion bridging artisanal provenance, conscious craftsmanship, and high-fashion editorial restraint for a global audience.</p><div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container text-tertiary font-label-sm text-label-sm font-semibold"><span class="material-symbols-outlined text-body-sm">verified</span>Artisan Certified Atelier</div></div><div><h4 class="font-label-lg text-label-lg font-bold text-on-surface uppercase tracking-wider mb-space-md">Design Spec Hub</h4><ul class="space-y-space-sm font-body-sm text-body-sm"><li class="hover:text-primary transition-colors cursor-pointer">Foundations &amp; Color Tokens</li><li class="hover:text-primary transition-colors cursor-pointer">Editorial Typography Matrix</li><li class="hover:text-primary transition-colors cursor-pointer">Button &amp; Control Archetypes</li><li class="hover:text-primary transition-colors cursor-pointer">Provenance Badges &amp; Chips</li><li class="hover:text-primary transition-colors cursor-pointer">Card Components &amp; Aspect Ratios</li></ul></div><div><h4 class="font-label-lg text-label-lg font-bold text-on-surface uppercase tracking-wider mb-space-md">Marketplace</h4><ul class="space-y-space-sm font-body-sm text-body-sm"><li class="hover:text-primary transition-colors cursor-pointer">Artisan Direct Sourcing</li><li class="hover:text-primary transition-colors cursor-pointer">Regional Weaving Collectives</li><li class="hover:text-primary transition-colors cursor-pointer">Bespoke Trunk Shows</li><li class="hover:text-primary transition-colors cursor-pointer">Sell on AfriWear Collective</li><li class="hover:text-primary transition-colors cursor-pointer">Sustainability &amp; Provenance Ledger</li></ul></div><div><h4 class="font-label-lg text-label-lg font-bold text-on-surface uppercase tracking-wider mb-space-md">Newsletter &amp; Atelier Notes</h4><p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Subscribe to receive seasonal lookbooks and architectural updates from our artisan communities.</p><div class="flex items-center rounded-full bg-surface-container-lowest p-1 shadow-[0_2px_8px_rgba(59,36,23,0.04)]"><input class="w-full px-space-md py-space-xs bg-transparent text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none" placeholder="Enter your email" type="email"/><button class="px-space-md py-space-xs rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold transition-all hover:bg-primary hover:text-on-primary" type="button">Join</button></div></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-outline"><p>© 2025 AfriWear Luxury Design Systems. Rooted in artisanal heritage, engineered for the global runway.</p><div class="flex items-center gap-space-md"><span class="cursor-pointer hover:text-on-surface transition-colors">Privacy Policy</span><span class="cursor-pointer hover:text-on-surface transition-colors">Terms of Curation</span><span class="cursor-pointer hover:text-on-surface transition-colors">Ethical Sourcing Protocol</span></div></div></div></footer></body></html>

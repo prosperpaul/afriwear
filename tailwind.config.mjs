@@ -1,0 +1,140 @@
+// AfriWear design tokens.
+// Source of truth: design/01-style-guide/DESIGN.md (exported from Stitch).
+// Token names match Stitch's exported code exactly, so designed pages can be
+// ported with minimal changes.
+
+const display = ['var(--font-display)', 'Georgia', 'serif'];
+const body = ['var(--font-sans)', 'system-ui', 'sans-serif'];
+
+/** @type {import("tailwindcss").Config} */
+const config = {
+  content: ['./src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        // --- Stitch design-system tokens ---
+        surface: '#fff8f6',
+        'surface-dim': '#fad2be',
+        'surface-bright': '#fff8f6',
+        'surface-container-lowest': '#ffffff',
+        'surface-container-low': '#fff1eb',
+        'surface-container': '#ffeae0',
+        'surface-container-high': '#ffe2d5',
+        'surface-container-highest': '#ffdbca',
+        'surface-variant': '#ffdbca',
+        'surface-tint': '#aa3600',
+        background: '#fff8f6',
+        'on-background': '#2b160a',
+        'on-surface': '#2b160a',
+        'on-surface-variant': '#59413a',
+        'inverse-surface': '#432b1d',
+        'inverse-on-surface': '#ffede5',
+        'inverse-primary': '#ffb59c',
+        outline: '#8d7168',
+        'outline-variant': '#e1bfb5',
+        primary: '#9b3100',
+        'on-primary': '#ffffff',
+        'primary-container': '#c1440e',
+        'on-primary-container': '#ffeee9',
+        'primary-fixed': '#ffdbcf',
+        'primary-fixed-dim': '#ffb59c',
+        'on-primary-fixed': '#390c00',
+        'on-primary-fixed-variant': '#822800',
+        secondary: '#835400',
+        'on-secondary': '#ffffff',
+        'secondary-container': '#feb64e',
+        'on-secondary-container': '#714800',
+        'secondary-fixed': '#ffddb5',
+        'secondary-fixed-dim': '#ffb956',
+        'on-secondary-fixed': '#2a1800',
+        'on-secondary-fixed-variant': '#643f00',
+        tertiary: '#4c5a38',
+        'on-tertiary': '#ffffff',
+        'tertiary-container': '#64734e',
+        'on-tertiary-container': '#e7f8ca',
+        'tertiary-fixed': '#d8e9bc',
+        'tertiary-fixed-dim': '#bccda1',
+        'on-tertiary-fixed': '#131f04',
+        'on-tertiary-fixed-variant': '#3d4b2a',
+        error: '#ba1a1a',
+        'on-error': '#ffffff',
+        'error-container': '#ffdad6',
+        'on-error-container': '#93000a',
+
+        // --- Brand aliases (plain names, same palette) ---
+        terracotta: { light: '#E2711D', DEFAULT: '#C1440E', dark: '#9A3412' },
+        gold: { light: '#F2C14E', DEFAULT: '#E8A33D', dark: '#C98A2B' },
+        espresso: { light: '#5C3A21', DEFAULT: '#3B2417', dark: '#2A1A10' },
+        sand: { light: '#FBF3E4', DEFAULT: '#F7EAD3', dark: '#EFDCBB' },
+        olive: '#5C6B47',
+      },
+      borderRadius: {
+        sm: '0.5rem',
+        DEFAULT: '1rem',
+        md: '1.5rem',
+        lg: '2rem',
+        xl: '3rem',
+        full: '9999px',
+      },
+      spacing: {
+        gutter: '1.5rem',
+        'gutter-mobile': '1rem',
+        margin: '3rem',
+        'margin-mobile': '1.25rem',
+        'space-xs': '0.25rem',
+        'space-sm': '0.5rem',
+        'space-md': '1rem',
+        'space-lg': '1.75rem',
+        'space-xl': '3rem',
+      },
+      fontFamily: {
+        display,
+        sans: body,
+        'display-lg': display,
+        'display-lg-mobile': display,
+        'display-md': display,
+        'display-md-mobile': display,
+        'headline-lg': display,
+        'headline-md': display,
+        'headline-sm': display,
+        'body-lg': body,
+        'body-md': body,
+        'body-sm': body,
+        'label-lg': body,
+        'label-md': body,
+        'label-sm': body,
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'display-lg-mobile': ['36px', { lineHeight: '44px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '40px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '34px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.04em', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.06em', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.08em', fontWeight: '700' }],
+      },
+      keyframes: {
+        'fade-in': { from: { opacity: '0' }, to: { opacity: '1' } },
+        'slide-in-right': { from: { transform: 'translateX(100%)' }, to: { transform: 'translateX(0)' } },
+      },
+      animation: {
+        'fade-in': 'fade-in 200ms ease-out',
+        'slide-in-right': 'slide-in-right 300ms cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+      boxShadow: {
+        // Warm espresso-tinted shadows from DESIGN.md.
+        card: '0px 8px 24px -4px rgba(59, 36, 23, 0.06), 0px 2px 6px -1px rgba(59, 36, 23, 0.04)',
+        'card-hover': '0px 18px 36px -8px rgba(59, 36, 23, 0.12), 0px 4px 12px -2px rgba(59, 36, 23, 0.06)',
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;

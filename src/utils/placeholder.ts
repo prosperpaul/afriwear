@@ -1,5 +1,5 @@
 // Generates a branded AfriWear placeholder image as an inline SVG data URI.
-// Used as an <img> onError fallback so a missing/slow photo never shows a
+// Used by ProductImage as a fallback so a missing/slow photo never shows a
 // broken-image icon on the live site — it degrades to a warm, woven-pattern
 // tile that looks intentional. (Real vendor photos replace the files in
 // public/products/.)
@@ -33,12 +33,3 @@ export function placeholderImage(name: string): string {
   return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
 }
 
-// Attach to an <img> via onError. Clears itself first so a failing fallback
-// can't loop.
-export function handleImageError(
-  e: React.SyntheticEvent<HTMLImageElement>,
-  name: string,
-): void {
-  e.currentTarget.onerror = null;
-  e.currentTarget.src = placeholderImage(name);
-}

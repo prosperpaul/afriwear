@@ -1,12 +1,18 @@
 import { configureStore } from '@reduxjs/toolkit';
 import cartReducer from './cartSlice';
+import uiReducer from './uiSlice';
 
-export const store = configureStore({
-  reducer: {
-    cart: cartReducer,
-  },
-});
+// A factory instead of a singleton: with Next.js, each request on the server
+// must get its own store. The client creates one in StoreProvider.
+export const makeStore = () =>
+  configureStore({
+    reducer: {
+      cart: cartReducer,
+      ui: uiReducer,
+    },
+  });
 
 // Inferred types for the whole store — used by the typed hooks.
-export type RootState = ReturnType<typeof store.getState>;
-export type AppDispatch = typeof store.dispatch;
+export type AppStore = ReturnType<typeof makeStore>;
+export type RootState = ReturnType<AppStore['getState']>;
+export type AppDispatch = AppStore['dispatch'];

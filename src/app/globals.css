@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body-md text-body-md antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  /* Signature woven kente divider: four equal bands of terracotta, gold,
+     espresso and olive (see design/01-style-guide/DESIGN.md). */
+  .kente-strip {
+    background: linear-gradient(
+      90deg,
+      #c1440e 0 25%,
+      #feb64e 25% 50%,
+      #432b1d 50% 75%,
+      #4c5a38 75% 100%
+    );
+  }
+}
+
+/* Respect visitors who prefer less motion. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-slide-in-right {
+    animation: none;
+  }
+}
+
+/* Printing an order confirmation: just the page content. */
+@media print {
+  body > div > header,
+  body > div > footer {
+    display: none;
+  }
+}
