@@ -29,3 +29,6 @@ out
 next-env.d.ts
 *.tsbuildinfo
 .vercel
+
+# Photos not used on the site (unknown source or spare copies)
+unused-photos/
