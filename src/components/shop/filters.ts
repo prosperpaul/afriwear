@@ -40,6 +40,7 @@ export function applyFilters(products: Product[], f: ShopFilters, sort: SortKey)
     case 'name':
       return [...result].sort((a, b) => a.name.localeCompare(b.name));
     default:
-      return result;
+      // Featured: pieces with a photo first, otherwise catalogue order.
+      return [...result].sort((a, b) => Number(!!b.hasPhoto) - Number(!!a.hasPhoto));
   }
 }

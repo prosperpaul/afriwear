@@ -1,10 +1,13 @@
 import type { Product } from '../types/product';
 import catalogue from './catalogue.json';
 import { regionForCountry } from './regions';
-// Slugs of pieces whose photo is an AI illustration (shown with a label).
 import illustrations from './illustrations.json';
+import photos from './photos.json';
 
+// Slugs of pieces whose photo is an AI illustration (shown with a label).
 const illustrated = new Set<string>(illustrations);
+// Slugs that have a photo (written by scripts/gen-photo-index.mjs).
+const photographed = new Set<string>(photos);
 
 // Turn a country + garment name into a stable image filename slug,
 // e.g. "Nigeria" + "Grand Boubou" -> "nigeria-grand-boubou".
@@ -34,6 +37,7 @@ export const sampleProducts: Product[] = catalogue.map((item, index) => {
   region: regionForCountry(item.country)?.slug ?? '',
   image: `/products/${slug}.jpg`,
   illustration: illustrated.has(slug),
+  hasPhoto: photographed.has(slug),
   };
 });
 
