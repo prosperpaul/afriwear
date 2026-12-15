@@ -8,6 +8,7 @@ import Header from './Header';
 import Footer from './Footer';
 import CartSidebar from './CartSidebar';
 import CheckoutHeader from './checkout/CheckoutHeader';
+import WishlistSync from './wishlist/WishlistSync';
 
 // Frame shared by every page: header, footer and the bag drawer.
 // Checkout gets a simpler header and a slim footer so customers stay focused.
@@ -32,6 +33,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
         <Footer />
       )}
       {cartOpen && <CartSidebar onClose={close} />}
+      <WishlistSync />
     </div>
   );
 }

@@ -12,6 +12,8 @@ export interface Product {
   category: string;
   description: string;
   region: string; // region slug, e.g. "west" (see data/regions.ts)
+  // True when the photo is an AI illustration, not a photo of the real piece.
+  illustration?: boolean;
 }
 
 // A product once it's in the cart, plus how many the buyer wants.

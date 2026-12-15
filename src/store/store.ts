@@ -1,6 +1,7 @@
 import { configureStore } from '@reduxjs/toolkit';
 import cartReducer from './cartSlice';
 import uiReducer from './uiSlice';
+import wishlistReducer from './wishlistSlice';
 
 // A factory instead of a singleton: with Next.js, each request on the server
 // must get its own store. The client creates one in StoreProvider.
@@ -9,6 +10,7 @@ export const makeStore = () =>
     reducer: {
       cart: cartReducer,
       ui: uiReducer,
+      wishlist: wishlistReducer,
     },
   });
 

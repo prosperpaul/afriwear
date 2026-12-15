@@ -8,6 +8,7 @@ import { useAppDispatch } from '@/store/hooks';
 import { addToCart } from '@/store/cartSlice';
 import { openCart } from '@/store/uiSlice';
 import ProductImage from '../ProductImage';
+import WishlistButton from '../wishlist/WishlistButton';
 
 interface Props {
   product: Product;
@@ -38,6 +39,12 @@ export default function ShopProductCard({ product, onAdded }: Props) {
           <BadgeCheck size={14} className="text-secondary-container" />
           {product.country}
         </span>
+        <WishlistButton slug={product.slug} name={product.name} className="absolute top-3 right-3" />
+        {product.illustration && (
+          <span className="absolute bottom-3 right-3 px-2 py-0.5 rounded-sm bg-inverse-surface/80 backdrop-blur-md text-surface-container-lowest font-label-sm text-label-sm">
+            Illustration
+          </span>
+        )}
         {regionName && (
           <span className="absolute bottom-3 left-3 px-2 py-0.5 rounded-sm bg-tertiary text-on-tertiary font-label-sm text-label-sm uppercase tracking-wider">
             {regionName}

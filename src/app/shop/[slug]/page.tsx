@@ -6,6 +6,15 @@ import { BadgeCheck, MapPin, MessageCircleHeart, Ruler, Sparkles, Truck, Shirt, 
 import { sampleProducts, getProductBySlug, relatedProducts } from '@/data/products';
 import { regionForCountry } from '@/data/regions';
 import { storyFor } from '@/data/garmentStories';
+import photoCredits from '@/data/photoCredits.json';
+
+interface PhotoCredit {
+  author: string;
+  licence: string;
+  licenceUrl?: string;
+  source: string;
+}
+const credits: Record<string, PhotoCredit> = photoCredits;
 import ProductImage from '@/components/ProductImage';
 import ProductPurchase from '@/components/product/ProductPurchase';
 import ShopProductCard from '@/components/shop/ShopProductCard';
@@ -124,7 +133,14 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
                 </span>
               )}
             </div>
+            {product.illustration && (
+              <p className="absolute bottom-0 inset-x-0 px-space-md py-space-sm bg-inverse-surface/80 backdrop-blur-md text-surface font-body-sm text-body-sm flex items-start gap-2">
+                <Sparkles size={16} className="shrink-0 mt-0.5 text-secondary-container" />
+                Illustration. Your piece is handmade to order, so colours and patterns may differ slightly.
+              </p>
+            )}
           </div>
+          {credits[product.slug] && <PhotoCreditLine credit={credits[product.slug]} />}
         </div>
 
         <div className="lg:col-span-5 flex flex-col gap-space-md">
@@ -319,5 +335,25 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
         </div>
       </section>
     </div>
+  );
+}
+
+// Photographer credit, required by the photo's licence (e.g. Wikimedia CC BY-SA).
+function PhotoCreditLine({ credit }: { credit: PhotoCredit }) {
+  return (
+    <p className="mt-2 font-body-sm text-body-sm text-on-surface-variant">
+      Photo:{' '}
+      <a href={credit.source} target="_blank" rel="noopener noreferrer" className="underline hover:text-primary">
+        {credit.author}, Wikimedia Commons
+      </a>
+      {', '}
+      {credit.licenceUrl ? (
+        <a href={credit.licenceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-primary">
+          {credit.licence}
+        </a>
+      ) : (
+        credit.licence
+      )}
+    </p>
   );
 }

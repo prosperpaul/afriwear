@@ -8,6 +8,9 @@ import { mailto } from '@/data/site';
 import { useAppDispatch } from '@/store/hooks';
 import { addToCart } from '@/store/cartSlice';
 import { openCart } from '@/store/uiSlice';
+import { useUser } from '../account/useUser';
+import { preferencesOf } from '../account/preferences';
+import WishlistButton from '../wishlist/WishlistButton';
 
 // Approximate body measurements for standard sizes (bust/chest and waist, cm).
 const sizeChart = [
@@ -19,6 +22,13 @@ const sizeChart = [
   { size: 'XXL', chest: '112–122', waist: '97–107' },
 ];
 
+// "81–86" (cm) -> "32–34" (inches).
+const toInches = (range: string) =>
+  range
+    .split('–')
+    .map((cm) => Math.round(Number(cm) / 2.54))
+    .join('–');
+
 export default function ProductPurchase({ product }: { product: Product }) {
   const dispatch = useAppDispatch();
   const [size, setSize] = useState<string | null>(null);
@@ -26,6 +36,10 @@ export default function ProductPurchase({ product }: { product: Product }) {
   const [needSize, setNeedSize] = useState(false);
   const [showGuide, setShowGuide] = useState(false);
   const [added, setAdded] = useState(false);
+  const { user } = useUser();
+  const [unitChoice, setUnitChoice] = useState<'cm' | 'in' | null>(null);
+  const units = unitChoice ?? preferencesOf(user).units;
+  const show = (range: string) => (units === 'cm' ? range : toInches(range));
 
   const add = () => {
     if (!size) {
@@ -130,12 +144,15 @@ export default function ProductPurchase({ product }: { product: Product }) {
             {added ? 'Added to Bag' : `Add to Bag — $${product.price * quantity}`}
           </button>
         </div>
-        <a
-          href={mailto(`Question about ${product.name} (${product.country})`)}
-          className="h-11 px-4 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-secondary font-label-md text-label-md flex items-center justify-center gap-2 transition-all"
-        >
-          <Mail size={18} /> Ask us about this piece
-        </a>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+          <WishlistButton slug={product.slug} name={product.name} variant="pill" />
+          <a
+            href={mailto(`Question about ${product.name} (${product.country})`)}
+            className="h-11 px-4 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-secondary font-label-md text-label-md flex items-center justify-center gap-2 transition-all"
+          >
+            <Mail size={18} /> Ask us about this piece
+          </a>
+        </div>
       </div>
 
       {/* Sticky add-to-bag bar on phones */}
@@ -185,24 +202,40 @@ export default function ProductPurchase({ product }: { product: Product }) {
               </button>
             </div>
             <p className="font-body-md text-body-md text-on-surface-variant mt-space-sm">
-              Approximate body measurements in centimetres. Traditional garments are often cut
+              Approximate body measurements in {units === 'cm' ? 'centimetres' : 'inches'}. Traditional garments are often cut
               loose, and each maker&apos;s sizing can vary slightly. If you&apos;re between sizes or
               want a perfect fit, choose <strong>Made to measure</strong>.
             </p>
+            <div role="radiogroup" aria-label="Measurement units" className="inline-flex mt-space-md p-1 rounded-full bg-surface-container">
+              {(['cm', 'in'] as const).map((u) => (
+                <button
+                  key={u}
+                  type="button"
+                  role="radio"
+                  aria-checked={units === u}
+                  onClick={() => setUnitChoice(u)}
+                  className={`px-space-md h-9 rounded-full font-label-md text-label-md ${
+                    units === u ? 'bg-primary text-on-primary shadow-sm' : 'text-on-surface-variant hover:text-on-surface'
+                  }`}
+                >
+                  {u === 'cm' ? 'Centimetres' : 'Inches'}
+                </button>
+              ))}
+            </div>
             <table className="w-full mt-space-md text-left font-body-sm text-body-sm">
               <thead className="bg-surface-container font-label-md text-label-md uppercase tracking-wider text-on-surface">
                 <tr>
                   <th className="p-space-sm rounded-l-sm">Size</th>
-                  <th className="p-space-sm">Chest / bust (cm)</th>
-                  <th className="p-space-sm rounded-r-sm">Waist (cm)</th>
+                  <th className="p-space-sm">Chest / bust ({units})</th>
+                  <th className="p-space-sm rounded-r-sm">Waist ({units})</th>
                 </tr>
               </thead>
               <tbody>
                 {sizeChart.map((r) => (
                   <tr key={r.size} className="border-b border-outline-variant/40 last:border-0">
                     <td className="p-space-sm font-semibold text-on-surface">{r.size}</td>
-                    <td className="p-space-sm text-on-surface-variant">{r.chest}</td>
-                    <td className="p-space-sm text-on-surface-variant">{r.waist}</td>
+                    <td className="p-space-sm text-on-surface-variant">{show(r.chest)}</td>
+                    <td className="p-space-sm text-on-surface-variant">{show(r.waist)}</td>
                   </tr>
                 ))}
               </tbody>

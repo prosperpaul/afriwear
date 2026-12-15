@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { Menu, Search, ShoppingBag, UserRound, X } from 'lucide-react';
+import { Heart, Menu, Search, ShoppingBag, UserRound, X } from 'lucide-react';
 import { useAppDispatch, useAppSelector } from '@/store/hooks';
 import { openCart } from '@/store/uiSlice';
 import { accountsEnabled } from '@/lib/supabase/client';
@@ -27,6 +27,7 @@ export default function Header() {
   const cartItemCount = useAppSelector((state) =>
     state.cart.items.reduce((sum, item) => sum + item.quantity, 0),
   );
+  const wishlistCount = useAppSelector((state) => state.wishlist.slugs.length);
 
   const search = (e: React.FormEvent) => {
     e.preventDefault();
@@ -95,7 +96,19 @@ export default function Header() {
 
         <div className="hidden md:flex flex-1 max-w-md">{searchBox}</div>
 
-        <div className="flex items-center gap-space-sm">
+        <div className="flex items-center gap-space-xs sm:gap-space-sm">
+          <Link
+            href="/wishlist"
+            aria-label={`Wishlist (${wishlistCount} saved)`}
+            className="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors"
+          >
+            <Heart size={22} className={pathname === '/wishlist' ? 'fill-primary text-primary' : ''} />
+            {wishlistCount > 0 && (
+              <span className="absolute top-1 right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-primary text-on-primary font-label-sm text-[10px] flex items-center justify-center">
+                {wishlistCount}
+              </span>
+            )}
+          </Link>
           {accountsEnabled && (
             <Link
               href={user ? '/account' : '/account/sign-in'}

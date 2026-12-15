@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { MapPin, Pencil, Plus, Star, Trash2 } from 'lucide-react';
+import { MapPin, Pencil, Phone, Plus, Star, Trash2 } from 'lucide-react';
 import {
   MAX_ADDRESSES, addressLines, emptyAddress, newAddressId, saveAddresses, type SavedAddress,
 } from './addresses';
@@ -141,23 +141,27 @@ export default function AddressesPanel({ addresses }: { addresses: SavedAddress[
       ) : (
         <ul className="grid grid-cols-1 md:grid-cols-2 gap-space-md">
           {addresses.map((a, i) => (
-            <li key={a.id} className="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex flex-col gap-2">
+            <li key={a.id} className="bg-surface-container-low rounded-2xl p-space-md shadow-sm flex flex-col gap-space-sm">
               <div className="flex items-center justify-between gap-2">
-                <span className="font-label-md text-label-md text-on-surface">{a.label}</span>
+                <span className="px-2.5 py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1">
+                  <MapPin size={12} /> {a.label}
+                </span>
                 {i === 0 && (
-                  <span className="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+                  <span className="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
                     Default
                   </span>
                 )}
               </div>
-              <p className="font-body-sm text-body-sm text-on-surface">
+              <p className="font-headline-sm text-headline-sm text-on-surface">
                 {a.firstName} {a.lastName}
               </p>
-              <address className="not-italic font-body-sm text-body-sm text-on-surface-variant">
+              <address className="not-italic font-body-sm text-body-sm text-on-surface bg-surface-container-lowest rounded-2xl p-space-md shadow-sm">
                 {addressLines(a).map((l) => (
                   <span key={l} className="block">{l}</span>
                 ))}
-                <span className="block">{a.phone}</span>
+                <span className="flex items-center gap-1.5 mt-space-sm text-on-surface-variant">
+                  <Phone size={14} /> {a.phone}
+                </span>
               </address>
               <div className="flex flex-wrap gap-2 pt-2 mt-auto border-t border-outline-variant/30">
                 <SmallButton onClick={() => setDraft(a)} disabled={busy}>

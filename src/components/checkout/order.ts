@@ -15,6 +15,9 @@ export interface CheckoutForm {
   payment: 'card' | 'bank' | 'mobile' | 'paypal';
   notes: string;
   updates: boolean;
+  // From account preferences (optional; not shown on the checkout form).
+  currency?: string;
+  contact?: 'email' | 'whatsapp';
 }
 
 export const emptyForm: CheckoutForm = {
@@ -97,6 +100,8 @@ export function orderEmail(ref: string, form: CheckoutForm, items: CartItem[]): 
     '',
     `Delivery: ${delivery}`,
     `Preferred payment: ${payment}`,
+    ...(form.currency && form.currency !== 'USD' ? [`Would like to pay in: ${form.currency}`] : []),
+    ...(form.contact === 'whatsapp' ? ['Prefers order updates by: WhatsApp'] : []),
     `Wants AfriWear updates: ${form.updates ? 'Yes' : 'No'}`,
     ...(form.notes.trim() ? ['', 'NOTES', form.notes.trim()] : []),
   ].join('\n');

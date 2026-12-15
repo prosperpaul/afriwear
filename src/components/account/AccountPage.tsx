@@ -3,10 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import {
-  Check, Globe2, History, LayoutDashboard, LogOut, Mail, MapPin, Store, User as UserIcon, UserCog,
-} from 'lucide-react';
-import type { User } from '@supabase/supabase-js';
+import { Heart, History, LayoutDashboard, Mail, MapPin, SlidersHorizontal, Store, User as UserIcon } from 'lucide-react';
 import { accountsEnabled, getSupabase } from '@/lib/supabase/client';
 import { contactEmail } from '@/data/site';
 import { getProductBySlug, relatedProducts } from '@/data/products';
@@ -18,20 +15,20 @@ import { displayName, initials, useUser } from './useUser';
 import { addressLines, addressesOf } from './addresses';
 import AddressesPanel from './AddressesPanel';
 import { LatestOrder, NoOrders, OrderRow, OrdersNote } from './OrdersPanel';
-
-const field =
-  'w-full h-12 rounded-full bg-surface-container-low px-space-md text-on-surface font-body-md text-body-md ' +
-  'focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary';
+import SettingsPanel from './SettingsPanel';
+import WishlistView from '../wishlist/WishlistView';
 
 const tabs = [
   { id: 'overview', label: 'Overview', icon: LayoutDashboard },
   { id: 'orders', label: 'Orders', icon: History },
   { id: 'addresses', label: 'Addresses', icon: MapPin },
-  { id: 'details', label: 'Your details', icon: UserCog },
+  { id: 'wishlist', label: 'Wishlist', icon: Heart },
+  { id: 'settings', label: 'Settings', icon: SlidersHorizontal },
 ] as const;
 type Tab = (typeof tabs)[number]['id'];
 
 const isTab = (s: string): s is Tab => tabs.some((t) => t.id === s);
+const tabFromHash = (h: string): Tab | null => (h === 'details' ? 'settings' : isTab(h) ? h : null);
 
 const featuredSlugs = ['ghana-kente-cloth', 'nigeria-agbada', 'ethiopia-habesha-kemis', 'senegal-grand-boubou'];
 
@@ -39,6 +36,7 @@ export default function AccountPage() {
   const router = useRouter();
   const { user, loading } = useUser();
   const bagCount = useAppSelector((s) => s.cart.items.reduce((n, i) => n + i.quantity, 0));
+  const wishlistCount = useAppSelector((s) => s.wishlist.slugs.length);
   const [tab, setTab] = useState<Tab>('overview');
   const [orders, setOrders] = useState<PlacedOrder[]>([]);
 
@@ -52,8 +50,8 @@ export default function AccountPage() {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setOrders(loadOrderHistory());
     const fromHash = () => {
-      const h = window.location.hash.slice(1);
-      if (isTab(h)) setTab(h);
+      const t = tabFromHash(window.location.hash.slice(1));
+      if (t) setTab(t);
     };
     fromHash();
     window.addEventListener('hashchange', fromHash);
@@ -92,7 +90,6 @@ export default function AccountPage() {
   const country = (user.user_metadata?.country as string | undefined)?.trim();
   const joined = new Date(user.created_at).toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
   const addresses = addressesOf(user);
-  const piecesOrdered = orders.reduce((n, o) => n + o.items.reduce((m, i) => m + i.quantity, 0), 0);
   const awaitingSend = orders.filter((o) => !o.emailSent).length;
 
   const lastItem = orders[0]?.items[0];
@@ -107,7 +104,7 @@ export default function AccountPage() {
 
   const stats = [
     { label: 'Orders', value: orders.length, note: 'On this device' },
-    { label: 'Pieces ordered', value: piecesOrdered, note: 'Across your orders', highlight: true },
+    { label: 'Wishlist', value: wishlistCount, note: wishlistCount ? 'Pieces saved' : 'Nothing saved yet', highlight: true },
     { label: 'In your bag', value: bagCount, note: bagCount ? 'Ready for checkout' : 'Bag is empty' },
     { label: 'Addresses', value: addresses.length, note: addresses.length ? 'Saved to account' : 'None saved yet', gold: true },
   ];
@@ -169,7 +166,8 @@ export default function AccountPage() {
         {/* Tabs */}
         <nav aria-label="Account sections" className="flex items-center gap-space-sm overflow-x-auto pb-2 -mx-margin-mobile px-margin-mobile lg:mx-0 lg:px-0">
           {tabs.map(({ id, label, icon: Icon }) => {
-            const count = id === 'orders' ? orders.length : id === 'addresses' ? addresses.length : null;
+            const count =
+              id === 'orders' ? orders.length : id === 'addresses' ? addresses.length : id === 'wishlist' ? wishlistCount : null;
             const active = tab === id;
             return (
               <button
@@ -228,7 +226,9 @@ export default function AccountPage() {
 
             {tab === 'addresses' && <AddressesPanel addresses={addresses} />}
 
-            {tab === 'details' && <DetailsPanel user={user} onSignOut={signOut} />}
+            {tab === 'wishlist' && <WishlistView compact />}
+
+            {tab === 'settings' && <SettingsPanel user={user} onSignOut={signOut} />}
           </div>
 
           {/* Side column */}
@@ -313,93 +313,5 @@ export default function AccountPage() {
         </div>
       </div>
     </div>
-  );
-}
-
-function DetailsPanel({ user, onSignOut }: { user: User; onSignOut: () => void }) {
-  const [profile, setProfile] = useState({
-    name: (user.user_metadata?.full_name as string) ?? '',
-    country: (user.user_metadata?.country as string) ?? '',
-  });
-  const [saving, setSaving] = useState(false);
-  const [saved, setSaved] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  const provider = user.app_metadata?.provider === 'google' ? 'Google' : 'Email and password';
-
-  const save = async (e: React.FormEvent) => {
-    e.preventDefault();
-    const supabase = getSupabase();
-    if (!supabase) return;
-    setSaving(true);
-    setError(null);
-    const { error } = await supabase.auth.updateUser({
-      data: { full_name: profile.name.trim(), country: profile.country.trim() },
-    });
-    setSaving(false);
-    if (error) setError(error.message);
-    else setSaved(true);
-  };
-
-  const edit = (key: 'name' | 'country') => (e: React.ChangeEvent<HTMLInputElement>) => {
-    setProfile((p) => ({ ...p, [key]: e.target.value }));
-    setSaved(false);
-  };
-
-  return (
-    <section className="bg-surface-container-lowest rounded-2xl p-space-md lg:p-space-lg shadow-md">
-      <h2 className="font-headline-md text-headline-md text-on-surface">Your details</h2>
-      <p className="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Used to fill in checkout for you.</p>
-      <form onSubmit={save} className="space-y-space-md">
-        <label className="block">
-          <span className="block font-label-md text-label-md text-on-surface mb-1">Full name</span>
-          <input required autoComplete="name" value={profile.name} onChange={edit('name')} className={field} />
-        </label>
-        <label className="block">
-          <span className="block font-label-md text-label-md text-on-surface mb-1">Country you live in</span>
-          <input autoComplete="country-name" value={profile.country} onChange={edit('country')} className={field} />
-        </label>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-md font-body-sm text-body-sm">
-          <div className="p-space-sm rounded bg-surface-container-low">
-            <span className="flex items-center gap-1 font-label-sm text-label-sm text-secondary uppercase">
-              <Mail size={14} /> Email
-            </span>
-            <p className="text-on-surface mt-0.5 break-all">{user.email}</p>
-          </div>
-          <div className="p-space-sm rounded bg-surface-container-low">
-            <span className="flex items-center gap-1 font-label-sm text-label-sm text-secondary uppercase">
-              <Globe2 size={14} /> Signs in with
-            </span>
-            <p className="text-on-surface mt-0.5">{provider}</p>
-          </div>
-        </div>
-        {error && (
-          <p role="alert" className="p-space-sm rounded bg-error-container text-on-error-container font-body-sm text-body-sm">
-            {error}
-          </p>
-        )}
-        <div className="flex flex-wrap items-center gap-space-sm">
-          <button
-            type="submit"
-            disabled={saving}
-            className="h-12 px-space-lg rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center gap-2 disabled:opacity-60"
-          >
-            {saved ? <Check size={18} /> : null}
-            {saving ? 'Saving…' : saved ? 'Saved' : 'Save changes'}
-          </button>
-          {user.app_metadata?.provider !== 'google' && (
-            <Link href="/account/reset-password" className="h-12 px-space-md rounded-full text-primary hover:bg-surface-container font-label-md text-label-md flex items-center">
-              Change password
-            </Link>
-          )}
-          <button
-            type="button"
-            onClick={onSignOut}
-            className="h-12 px-space-md rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center gap-2 sm:ml-auto"
-          >
-            <LogOut size={18} /> Sign out
-          </button>
-        </div>
-      </form>
-    </section>
   );
 }

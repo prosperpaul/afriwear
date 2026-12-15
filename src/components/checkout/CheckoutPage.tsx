@@ -10,6 +10,7 @@ import { useAppSelector } from '@/store/hooks';
 import ProductImage from '../ProductImage';
 import { useUser } from '../account/useUser';
 import { defaultAddress } from '../account/addresses';
+import { preferencesOf } from '../account/preferences';
 import {
   deliveryOptions,
   emptyForm,
@@ -85,6 +86,7 @@ export default function CheckoutPage() {
     const fullName = ((user.user_metadata?.full_name as string) ?? '').trim();
     const [first = '', ...rest] = fullName.split(/\s+/);
     const saved = defaultAddress(user);
+    const prefs = preferencesOf(user);
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setForm((f) => ({
       ...f,
@@ -98,6 +100,9 @@ export default function CheckoutPage() {
       city: f.city || saved?.city || '',
       state: f.state || saved?.state || '',
       postcode: f.postcode || saved?.postcode || '',
+      updates: f.updates || prefs.news,
+      currency: prefs.currency,
+      contact: prefs.contact,
     }));
   }, [user]);
 
