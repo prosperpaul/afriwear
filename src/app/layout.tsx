@@ -29,7 +29,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable} scroll-smooth`}>
+    // suppressHydrationWarning: browser extensions (e.g. QuillBot) add attributes
+    // to <html> before React loads; ignore those on this tag only.
+    <html lang="en" className={`${display.variable} ${sans.variable} scroll-smooth`} suppressHydrationWarning>
       <body>
         <StoreProvider>
           <SiteShell>{children}</SiteShell>
